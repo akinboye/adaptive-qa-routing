@@ -1,0 +1,1043 @@
+{
+  "meta": {
+    "timestamp": "2026-12-09T23:34:17",
+    "questions": 500,
+    "python": "3.12.0",
+    "postgresql": "18.0",
+    "neo4j": "2026.10.2",
+    "chromadb": "0.5.5",
+    "neo4j_driver": "5.23.0",
+    "sentence_transformers": "3.0.1",
+    "embedding_backend": "sentence-transformers",
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "systems": {
+    "adaptive": {
+      "exact": {
+        "correct": 499,
+        "n": 500,
+        "accuracy": 0.998,
+        "ci95": [
+          0.9887590072528046,
+          0.9996468726904154
+        ]
+      },
+      "substring": {
+        "correct": 499,
+        "n": 500,
+        "accuracy": 0.998,
+        "ci95": [
+          0.9887590072528046,
+          0.9996468726904154
+        ]
+      },
+      "mean_f1": 0.998,
+      "mean_f1_ci95": [
+        0.994,
+        1.0
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 189,
+          "n": 189,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9800789871065165,
+            1.0
+          ]
+        },
+        "graph": {
+          "correct": 113,
+          "n": 113,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9671212992632762,
+            1.0
+          ]
+        },
+        "vector": {
+          "correct": 102,
+          "n": 103,
+          "accuracy": 0.9902912621359223,
+          "ci95": [
+            0.9470405148534974,
+            0.9982841526917287
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.298,
+          "p95_ms": 0.48039999999999994
+        },
+        "graph": {
+          "median_ms": 2.336,
+          "p95_ms": 5.7548
+        },
+        "vector": {
+          "median_ms": 10.036,
+          "p95_ms": 11.796200000000002
+        },
+        "hybrid": {
+          "median_ms": 2.615,
+          "p95_ms": 3.8112999999999997
+        }
+      },
+      "routing": {
+        "correct": 500,
+        "n": 500,
+        "accuracy": 1.0,
+        "ci95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ]
+      },
+      "error_types": {
+        "wrong_result": 1
+      },
+      "retrieval": {
+        "hit_at_1": 0.9902912621359223,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9935275080906149
+      }
+    },
+    "oracle": {
+      "exact": {
+        "correct": 499,
+        "n": 500,
+        "accuracy": 0.998,
+        "ci95": [
+          0.9887590072528046,
+          0.9996468726904154
+        ]
+      },
+      "substring": {
+        "correct": 499,
+        "n": 500,
+        "accuracy": 0.998,
+        "ci95": [
+          0.9887590072528046,
+          0.9996468726904154
+        ]
+      },
+      "mean_f1": 0.998,
+      "mean_f1_ci95": [
+        0.994,
+        1.0
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 189,
+          "n": 189,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9800789871065165,
+            1.0
+          ]
+        },
+        "graph": {
+          "correct": 113,
+          "n": 113,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9671212992632762,
+            1.0
+          ]
+        },
+        "vector": {
+          "correct": 102,
+          "n": 103,
+          "accuracy": 0.9902912621359223,
+          "ci95": [
+            0.9470405148534974,
+            0.9982841526917287
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.311,
+          "p95_ms": 0.42479999999999996
+        },
+        "graph": {
+          "median_ms": 1.919,
+          "p95_ms": 4.8408
+        },
+        "vector": {
+          "median_ms": 10.938,
+          "p95_ms": 11.9715
+        },
+        "hybrid": {
+          "median_ms": 2.128,
+          "p95_ms": 2.7933999999999997
+        }
+      },
+      "routing": {
+        "correct": 500,
+        "n": 500,
+        "accuracy": 1.0,
+        "ci95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ]
+      },
+      "error_types": {
+        "wrong_result": 1
+      },
+      "retrieval": {
+        "hit_at_1": 0.9902912621359223,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9935275080906149
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 0,
+        "only_this_correct": 0,
+        "p_value": 1.0
+      }
+    },
+    "sql_only": {
+      "exact": {
+        "correct": 499,
+        "n": 500,
+        "accuracy": 0.998,
+        "ci95": [
+          0.9887590072528046,
+          0.9996468726904154
+        ]
+      },
+      "substring": {
+        "correct": 499,
+        "n": 500,
+        "accuracy": 0.998,
+        "ci95": [
+          0.9887590072528046,
+          0.9996468726904154
+        ]
+      },
+      "mean_f1": 0.998,
+      "mean_f1_ci95": [
+        0.994,
+        1.0
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 189,
+          "n": 189,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9800789871065165,
+            1.0
+          ]
+        },
+        "graph": {
+          "correct": 113,
+          "n": 113,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9671212992632762,
+            1.0
+          ]
+        },
+        "vector": {
+          "correct": 102,
+          "n": 103,
+          "accuracy": 0.9902912621359223,
+          "ci95": [
+            0.9470405148534974,
+            0.9982841526917287
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.168,
+          "p95_ms": 0.6033999999999997
+        },
+        "graph": {
+          "median_ms": 0.565,
+          "p95_ms": 1.887
+        },
+        "vector": {
+          "median_ms": 0.616,
+          "p95_ms": 1.6085
+        },
+        "hybrid": {
+          "median_ms": 1.126,
+          "p95_ms": 2.0202
+        }
+      },
+      "retrieval": {
+        "hit_at_1": 0.9902912621359223,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9951456310679612
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 1,
+        "only_this_correct": 1,
+        "p_value": 1.0
+      }
+    },
+    "graph_only": {
+      "exact": {
+        "correct": 440,
+        "n": 500,
+        "accuracy": 0.88,
+        "ci95": [
+          0.848579770224084,
+          0.9056255196924294
+        ]
+      },
+      "substring": {
+        "correct": 440,
+        "n": 500,
+        "accuracy": 0.88,
+        "ci95": [
+          0.848579770224084,
+          0.9056255196924294
+        ]
+      },
+      "mean_f1": 0.88,
+      "mean_f1_ci95": [
+        0.85,
+        0.906
+      ],
+      "unsupported": 30,
+      "by_category": {
+        "sql": {
+          "correct": 159,
+          "n": 189,
+          "accuracy": 0.8412698412698413,
+          "ci95": [
+            0.7824486248440552,
+            0.8864941758794402
+          ]
+        },
+        "graph": {
+          "correct": 113,
+          "n": 113,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9671212992632762,
+            1.0
+          ]
+        },
+        "vector": {
+          "correct": 73,
+          "n": 103,
+          "accuracy": 0.7087378640776699,
+          "ci95": [
+            0.6147531128118702,
+            0.7877118446578795
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.92,
+          "p95_ms": 2.239999999999998
+        },
+        "graph": {
+          "median_ms": 1.979,
+          "p95_ms": 3.597000000000001
+        },
+        "vector": {
+          "median_ms": 1.382,
+          "p95_ms": 2.6273000000000004
+        },
+        "hybrid": {
+          "median_ms": 1.022,
+          "p95_ms": 1.6431999999999998
+        }
+      },
+      "retrieval": {
+        "hit_at_1": 0.7087378640776699,
+        "hit_at_3": 0.7475728155339806,
+        "mrr_at_3": 0.7249190938511327
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 59,
+        "only_this_correct": 0,
+        "p_value": 3.469446951953614e-18
+      }
+    },
+    "vector_only": {
+      "exact": {
+        "correct": 100,
+        "n": 500,
+        "accuracy": 0.2,
+        "ci95": [
+          0.16728494139259462,
+          0.23728982972594745
+        ]
+      },
+      "substring": {
+        "correct": 100,
+        "n": 500,
+        "accuracy": 0.2,
+        "ci95": [
+          0.16728494139259462,
+          0.23728982972594745
+        ]
+      },
+      "mean_f1": 0.2,
+      "mean_f1_ci95": [
+        0.166,
+        0.234
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 0,
+          "n": 189,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.019921012893483563
+          ]
+        },
+        "graph": {
+          "correct": 0,
+          "n": 113,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.03287870073672391
+          ]
+        },
+        "vector": {
+          "correct": 100,
+          "n": 103,
+          "accuracy": 0.970873786407767,
+          "ci95": [
+            0.9178402543112528,
+            0.9900458125391126
+          ]
+        },
+        "hybrid": {
+          "correct": 0,
+          "n": 95,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.038866226366226365
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 10.287,
+          "p95_ms": 12.048399999999999
+        },
+        "graph": {
+          "median_ms": 9.783,
+          "p95_ms": 10.7508
+        },
+        "vector": {
+          "median_ms": 10.012,
+          "p95_ms": 11.858200000000002
+        },
+        "hybrid": {
+          "median_ms": 10.608,
+          "p95_ms": 11.6809
+        }
+      },
+      "retrieval": {
+        "hit_at_1": 0.970873786407767,
+        "hit_at_3": 0.9902912621359223,
+        "mrr_at_3": 0.9805825242718447
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 399,
+        "only_this_correct": 0,
+        "p_value": 1.5490367659397273e-120
+      }
+    },
+    "no_area_synonyms": {
+      "exact": {
+        "correct": 491,
+        "n": 500,
+        "accuracy": 0.982,
+        "ci95": [
+          0.9661479527879661,
+          0.9905019149482431
+        ]
+      },
+      "substring": {
+        "correct": 491,
+        "n": 500,
+        "accuracy": 0.982,
+        "ci95": [
+          0.9661479527879661,
+          0.9905019149482431
+        ]
+      },
+      "mean_f1": 0.982,
+      "mean_f1_ci95": [
+        0.97,
+        0.994
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 186,
+          "n": 189,
+          "accuracy": 0.9841269841269841,
+          "ci95": [
+            0.9543779603454307,
+            0.9945874081227836
+          ]
+        },
+        "graph": {
+          "correct": 108,
+          "n": 113,
+          "accuracy": 0.9557522123893806,
+          "ci95": [
+            0.90058093130631,
+            0.9809544122699507
+          ]
+        },
+        "vector": {
+          "correct": 102,
+          "n": 103,
+          "accuracy": 0.9902912621359223,
+          "ci95": [
+            0.9470405148534974,
+            0.9982841526917287
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.282,
+          "p95_ms": 0.3828
+        },
+        "graph": {
+          "median_ms": 1.871,
+          "p95_ms": 4.673200000000001
+        },
+        "vector": {
+          "median_ms": 10.401,
+          "p95_ms": 11.6523
+        },
+        "hybrid": {
+          "median_ms": 1.615,
+          "p95_ms": 2.3876999999999993
+        }
+      },
+      "routing": {
+        "correct": 500,
+        "n": 500,
+        "accuracy": 1.0,
+        "ci95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ]
+      },
+      "error_types": {
+        "wrong_parameters": 8,
+        "wrong_result": 1
+      },
+      "retrieval": {
+        "hit_at_1": 0.9902912621359223,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9935275080906149
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 8,
+        "only_this_correct": 0,
+        "p_value": 0.0078125
+      }
+    },
+    "no_area_suffix_stripping": {
+      "exact": {
+        "correct": 474,
+        "n": 500,
+        "accuracy": 0.948,
+        "ci95": [
+          0.9248983617059371,
+          0.9642699800903735
+        ]
+      },
+      "substring": {
+        "correct": 474,
+        "n": 500,
+        "accuracy": 0.948,
+        "ci95": [
+          0.9248983617059371,
+          0.9642699800903735
+        ]
+      },
+      "mean_f1": 0.948,
+      "mean_f1_ci95": [
+        0.928,
+        0.966
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 189,
+          "n": 189,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9800789871065165,
+            1.0
+          ]
+        },
+        "graph": {
+          "correct": 88,
+          "n": 113,
+          "accuracy": 0.7787610619469026,
+          "ci95": [
+            0.693775256933706,
+            0.8454162638944921
+          ]
+        },
+        "vector": {
+          "correct": 102,
+          "n": 103,
+          "accuracy": 0.9902912621359223,
+          "ci95": [
+            0.9470405148534974,
+            0.9982841526917287
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.3,
+          "p95_ms": 0.41159999999999997
+        },
+        "graph": {
+          "median_ms": 1.48,
+          "p95_ms": 4.487000000000001
+        },
+        "vector": {
+          "median_ms": 10.679,
+          "p95_ms": 11.8759
+        },
+        "hybrid": {
+          "median_ms": 1.6,
+          "p95_ms": 2.0274999999999994
+        }
+      },
+      "routing": {
+        "correct": 500,
+        "n": 500,
+        "accuracy": 1.0,
+        "ci95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ]
+      },
+      "error_types": {
+        "wrong_parameters": 25,
+        "wrong_result": 1
+      },
+      "retrieval": {
+        "hit_at_1": 0.9902912621359223,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9935275080906149
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 25,
+        "only_this_correct": 0,
+        "p_value": 5.960464477539063e-08
+      }
+    },
+    "no_title_stripping": {
+      "exact": {
+        "correct": 474,
+        "n": 500,
+        "accuracy": 0.948,
+        "ci95": [
+          0.9248983617059371,
+          0.9642699800903735
+        ]
+      },
+      "substring": {
+        "correct": 474,
+        "n": 500,
+        "accuracy": 0.948,
+        "ci95": [
+          0.9248983617059371,
+          0.9642699800903735
+        ]
+      },
+      "mean_f1": 0.948,
+      "mean_f1_ci95": [
+        0.926,
+        0.966
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 164,
+          "n": 189,
+          "accuracy": 0.8677248677248677,
+          "ci95": [
+            0.8120241674472897,
+            0.9087746643400425
+          ]
+        },
+        "graph": {
+          "correct": 113,
+          "n": 113,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9671212992632762,
+            1.0
+          ]
+        },
+        "vector": {
+          "correct": 102,
+          "n": 103,
+          "accuracy": 0.9902912621359223,
+          "ci95": [
+            0.9470405148534974,
+            0.9982841526917287
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.309,
+          "p95_ms": 0.416
+        },
+        "graph": {
+          "median_ms": 1.813,
+          "p95_ms": 5.231400000000004
+        },
+        "vector": {
+          "median_ms": 10.785,
+          "p95_ms": 12.4518
+        },
+        "hybrid": {
+          "median_ms": 1.562,
+          "p95_ms": 1.8869999999999998
+        }
+      },
+      "routing": {
+        "correct": 500,
+        "n": 500,
+        "accuracy": 1.0,
+        "ci95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ]
+      },
+      "error_types": {
+        "wrong_parameters": 25,
+        "wrong_result": 1
+      },
+      "retrieval": {
+        "hit_at_1": 0.9902912621359223,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9935275080906149
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 25,
+        "only_this_correct": 0,
+        "p_value": 5.960464477539063e-08
+      }
+    },
+    "no_students_guard": {
+      "exact": {
+        "correct": 487,
+        "n": 500,
+        "accuracy": 0.974,
+        "ci95": [
+          0.9560280989556288,
+          0.9847437626770749
+        ]
+      },
+      "substring": {
+        "correct": 487,
+        "n": 500,
+        "accuracy": 0.974,
+        "ci95": [
+          0.9560280989556288,
+          0.9847437626770749
+        ]
+      },
+      "mean_f1": 0.974,
+      "mean_f1_ci95": [
+        0.96,
+        0.988
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 189,
+          "n": 189,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9800789871065165,
+            1.0
+          ]
+        },
+        "graph": {
+          "correct": 101,
+          "n": 113,
+          "accuracy": 0.8938053097345132,
+          "ci95": [
+            0.8235128799466425,
+            0.9382021256677961
+          ]
+        },
+        "vector": {
+          "correct": 102,
+          "n": 103,
+          "accuracy": 0.9902912621359223,
+          "ci95": [
+            0.9470405148534974,
+            0.9982841526917287
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.304,
+          "p95_ms": 0.41839999999999994
+        },
+        "graph": {
+          "median_ms": 1.38,
+          "p95_ms": 4.397800000000001
+        },
+        "vector": {
+          "median_ms": 10.42,
+          "p95_ms": 12.164299999999999
+        },
+        "hybrid": {
+          "median_ms": 1.527,
+          "p95_ms": 1.7671999999999999
+        }
+      },
+      "routing": {
+        "correct": 488,
+        "n": 500,
+        "accuracy": 0.976,
+        "ci95": [
+          0.9585225403081018,
+          0.9862188228504781
+        ]
+      },
+      "error_types": {
+        "wrong_result": 1,
+        "wrong_route": 12
+      },
+      "retrieval": {
+        "hit_at_1": 0.9902912621359223,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9935275080906149
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 12,
+        "only_this_correct": 0,
+        "p_value": 0.00048828125
+      }
+    },
+    "no_doc_type_filter": {
+      "exact": {
+        "correct": 498,
+        "n": 500,
+        "accuracy": 0.996,
+        "ci95": [
+          0.9855339859585811,
+          0.9989023924587627
+        ]
+      },
+      "substring": {
+        "correct": 498,
+        "n": 500,
+        "accuracy": 0.996,
+        "ci95": [
+          0.9855339859585811,
+          0.9989023924587627
+        ]
+      },
+      "mean_f1": 0.996,
+      "mean_f1_ci95": [
+        0.99,
+        1.0
+      ],
+      "unsupported": 0,
+      "by_category": {
+        "sql": {
+          "correct": 189,
+          "n": 189,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9800789871065165,
+            1.0
+          ]
+        },
+        "graph": {
+          "correct": 113,
+          "n": 113,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9671212992632762,
+            1.0
+          ]
+        },
+        "vector": {
+          "correct": 101,
+          "n": 103,
+          "accuracy": 0.9805825242718447,
+          "ci95": [
+            0.9319464805299941,
+            0.9946588866678016
+          ]
+        },
+        "hybrid": {
+          "correct": 95,
+          "n": 95,
+          "accuracy": 1.0,
+          "ci95": [
+            0.9611337736337738,
+            1.0
+          ]
+        }
+      },
+      "latency_by_category": {
+        "sql": {
+          "median_ms": 0.298,
+          "p95_ms": 0.3956
+        },
+        "graph": {
+          "median_ms": 1.91,
+          "p95_ms": 5.219000000000008
+        },
+        "vector": {
+          "median_ms": 8.431,
+          "p95_ms": 10.6132
+        },
+        "hybrid": {
+          "median_ms": 1.504,
+          "p95_ms": 1.8586
+        }
+      },
+      "routing": {
+        "correct": 500,
+        "n": 500,
+        "accuracy": 1.0,
+        "ci95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ]
+      },
+      "error_types": {
+        "wrong_parameters": 2
+      },
+      "retrieval": {
+        "hit_at_1": 0.9805825242718447,
+        "hit_at_3": 0.9902912621359223,
+        "mrr_at_3": 0.9854368932038835
+      },
+      "mcnemar_vs_adaptive": {
+        "only_adaptive_correct": 1,
+        "only_this_correct": 0,
+        "p_value": 1.0
+      }
+    }
+  },
+  "end_to_end_latency": {
+    "all": {
+      "median_ms": 30.78,
+      "p95_ms": 2071.5951
+    },
+    "by_backend": {
+      "graph": {
+        "median_ms": 2051.319,
+        "p95_ms": 2078.629
+      },
+      "hybrid": {
+        "median_ms": 2055.756,
+        "p95_ms": 2079.0729
+      },
+      "sql": {
+        "median_ms": 22.377,
+        "p95_ms": 133.2302
+      },
+      "vector": {
+        "median_ms": 12.027,
+        "p95_ms": 13.111699999999999
+      }
+    }
+  }
+}

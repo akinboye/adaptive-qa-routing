@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Local settings and secrets
+.env
+
+# Built data (re-create with the scripts in app/scripts or database/)
+chroma_data/
+
+# Node (benchmark/report)
+node_modules/
+
+# Generated charts
+benchmark/report/charts/
+benchmark/report/figures/
+
+# The paper and other write-ups are kept out of this repository
+paper/
+*.tex
+*.docx
+*.pptx
+*.pdf
+
+# Editors and OS
+.vscode/
+.idea/
+~$*
+.DS_Store
+Thumbs.db

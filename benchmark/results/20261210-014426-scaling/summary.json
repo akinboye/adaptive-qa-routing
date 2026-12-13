@@ -1,0 +1,768 @@
+{
+ "meta": {
+  "timestamp": "2026-12-10T01:44:26",
+  "reps": 15,
+  "warmup": 3,
+  "seed": 42,
+  "timeout_s": 120,
+  "loads": [
+   {
+    "scale": 1,
+    "sizes": {
+     "professor": 25,
+     "course": 40,
+     "project": 30,
+     "student": 150,
+     "works_on": 90,
+     "enrollment": 450
+    },
+    "postgres_load_s": 0.2040170999825932,
+    "neo4j_load_s": 0.8945558000123128
+   },
+   {
+    "scale": 10,
+    "sizes": {
+     "professor": 250,
+     "course": 400,
+     "project": 300,
+     "student": 1500,
+     "works_on": 900,
+     "enrollment": 4500
+    },
+    "postgres_load_s": 0.2599429000110831,
+    "neo4j_load_s": 0.9981857000093441
+   },
+   {
+    "scale": 100,
+    "sizes": {
+     "professor": 2500,
+     "course": 4000,
+     "project": 3000,
+     "student": 15000,
+     "works_on": 9000,
+     "enrollment": 45000
+    },
+    "postgres_load_s": 0.8774200000043493,
+    "neo4j_load_s": 2.187222999986261
+   },
+   {
+    "scale": 1000,
+    "sizes": {
+     "professor": 25000,
+     "course": 40000,
+     "project": 30000,
+     "student": 150000,
+     "works_on": 90000,
+     "enrollment": 450000
+    },
+    "postgres_load_s": 13.178396400006022,
+    "neo4j_load_s": 12.861996799998451
+   }
+  ],
+  "profs_per_project": 3,
+  "courses_per_student": 3,
+  "areas": 12
+ },
+ "results": [
+  {
+   "scale": 1,
+   "query": "Q1 teacher of a course (1 hop)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 1.0,
+   "postgres": {
+    "median_ms": 0.12630000128410757,
+    "p95_ms": 0.18046000041067603,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.818600005004555,
+    "p95_ms": 2.9251399944769263,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.12046255458584472,
+    "ci95": [
+     0.09297126784625233,
+     0.1510121176321873
+    ]
+   }
+  },
+  {
+   "scale": 1,
+   "query": "Q2 students connected to an area (4 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 88.93333333333334,
+   "postgres": {
+    "median_ms": 0.4099000070709735,
+    "p95_ms": 0.5198399914661422,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.828799995360896,
+    "p95_ms": 3.6046999826794544,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.39120970944028827,
+    "ci95": [
+     0.28870525515951007,
+     0.49476536520951664
+    ]
+   }
+  },
+  {
+   "scale": 1,
+   "query": "Q3 course-project paths of a student (3 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 10.933333333333334,
+   "postgres": {
+    "median_ms": 0.28879998717457056,
+    "p95_ms": 0.39567999483551847,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.8584000170230865,
+    "p95_ms": 3.663340007187804,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.2855025031898718,
+    "ci95": [
+     0.22598110337362623,
+     0.34425883413813185
+    ]
+   }
+  },
+  {
+   "scale": 1,
+   "query": "Q4 professors within 2 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 19.266666666666666,
+   "postgres": {
+    "median_ms": 0.33939999411813915,
+    "p95_ms": 0.4165700083831326,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.7464000082109123,
+    "p95_ms": 3.0531800031894867,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.3722426527365875,
+    "ci95": [
+     0.28365587596617436,
+     0.45046975230040803
+    ]
+   }
+  },
+  {
+   "scale": 1,
+   "query": "Q4 professors within 4 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 19.066666666666666,
+   "postgres": {
+    "median_ms": 0.41640002746134996,
+    "p95_ms": 0.5346500111045317,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.7975999906193465,
+    "p95_ms": 3.199129996937704,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.43221213796365443,
+    "ci95": [
+     0.3261839283403893,
+     0.5366635713694461
+    ]
+   }
+  },
+  {
+   "scale": 1,
+   "query": "Q4 professors within 6 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 20.533333333333335,
+   "postgres": {
+    "median_ms": 0.5440000095404685,
+    "p95_ms": 0.6447100109653547,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.8964999869931489,
+    "p95_ms": 2.8744500013999685,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.5419453963719129,
+    "ci95": [
+     0.4140979137980521,
+     0.659149068047039
+    ]
+   }
+  },
+  {
+   "scale": 1,
+   "query": "Q5 shortest collaboration path (up to 6 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 1.2,
+   "postgres": {
+    "median_ms": 0.5315000016707927,
+    "p95_ms": 0.8076799858827145,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.2189999979455024,
+    "p95_ms": 6.6503700014436715,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.36870127650058027,
+    "ci95": [
+     0.2728488987374749,
+     0.47681146759570997
+    ]
+   }
+  },
+  {
+   "scale": 10,
+   "query": "Q1 teacher of a course (1 hop)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 1.0,
+   "postgres": {
+    "median_ms": 0.11530000483617187,
+    "p95_ms": 0.16932999424170708,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.5791000148747116,
+    "p95_ms": 2.4603600089903956,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.16286375521658158,
+    "ci95": [
+     0.1287688452978885,
+     0.19871078996231883
+    ]
+   }
+  },
+  {
+   "scale": 10,
+   "query": "Q2 students connected to an area (4 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 861.1333333333333,
+   "postgres": {
+    "median_ms": 0.7720000285189599,
+    "p95_ms": 0.8818800008157269,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.5122000186238438,
+    "p95_ms": 6.152340001426647,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.4387546466289169,
+    "ci95": [
+     0.3239639075131703,
+     0.5468136438588674
+    ]
+   }
+  },
+  {
+   "scale": 10,
+   "query": "Q3 course-project paths of a student (3 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 11.333333333333334,
+   "postgres": {
+    "median_ms": 0.3558000025805086,
+    "p95_ms": 0.42540002032183116,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.1423999967519194,
+    "p95_ms": 3.8599800056545117,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.2751145136401292,
+    "ci95": [
+     0.2094393240088383,
+     0.343527205883177
+    ]
+   }
+  },
+  {
+   "scale": 10,
+   "query": "Q4 professors within 2 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 45.733333333333334,
+   "postgres": {
+    "median_ms": 0.3480000013951212,
+    "p95_ms": 0.4556300060357899,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.686099985614419,
+    "p95_ms": 2.916869986802344,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.4305307763743321,
+    "ci95": [
+     0.3260121626416617,
+     0.5216955728302543
+    ]
+   }
+  },
+  {
+   "scale": 10,
+   "query": "Q4 professors within 4 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 221.26666666666668,
+   "postgres": {
+    "median_ms": 1.3831999967806041,
+    "p95_ms": 1.7081999976653606,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.0269000194966793,
+    "p95_ms": 3.627120010787627,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 1.0431419170197205,
+    "ci95": [
+     0.7664055872237955,
+     1.350134289875387
+    ]
+   }
+  },
+  {
+   "scale": 10,
+   "query": "Q4 professors within 6 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 243.0,
+   "postgres": {
+    "median_ms": 2.9002000228501856,
+    "p95_ms": 3.505299997050315,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.0181999823544174,
+    "p95_ms": 3.602630001842048,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 2.2081420170894845,
+    "ci95": [
+     1.6480085551106307,
+     2.8707792494493534
+    ]
+   }
+  },
+  {
+   "scale": 10,
+   "query": "Q5 shortest collaboration path (up to 6 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 3.466666666666667,
+   "postgres": {
+    "median_ms": 3.0046000028960407,
+    "p95_ms": 3.4320300008403137,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.2244000099599361,
+    "p95_ms": 3.3039800036931455,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 2.3316912101490086,
+    "ci95": [
+     1.7665970641259094,
+     2.860313588309297
+    ]
+   }
+  },
+  {
+   "scale": 100,
+   "query": "Q1 teacher of a course (1 hop)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 1.0,
+   "postgres": {
+    "median_ms": 0.12290000449866056,
+    "p95_ms": 0.21195000445004553,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.6052999815437943,
+    "p95_ms": 3.030869990470824,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.15727101557085044,
+    "ci95": [
+     0.11234387518713551,
+     0.21246451039374442
+    ]
+   }
+  },
+  {
+   "scale": 100,
+   "query": "Q2 students connected to an area (4 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 9046.533333333333,
+   "postgres": {
+    "median_ms": 8.863199996994808,
+    "p95_ms": 18.4762599907117,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 3.7779000122100115,
+    "p95_ms": 10.040589992422614,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 1.6619387653096118,
+    "ci95": [
+     1.1609682027228345,
+     2.454280961322739
+    ]
+   }
+  },
+  {
+   "scale": 100,
+   "query": "Q3 course-project paths of a student (3 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 11.6,
+   "postgres": {
+    "median_ms": 0.30169999809004366,
+    "p95_ms": 0.4376300115836785,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.787600020179525,
+    "p95_ms": 6.680479992064656,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.14582760379232204,
+    "ci95": [
+     0.11223993985411453,
+     0.18561072991611027
+    ]
+   }
+  },
+  {
+   "scale": 100,
+   "query": "Q4 professors within 2 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 51.13333333333333,
+   "postgres": {
+    "median_ms": 0.4056000034324825,
+    "p95_ms": 0.48306000535376376,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.054599997587502,
+    "p95_ms": 3.9941399969393423,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.3126341214669772,
+    "ci95": [
+     0.2432063702724976,
+     0.38409795184105255
+    ]
+   }
+  },
+  {
+   "scale": 100,
+   "query": "Q4 professors within 4 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 1473.8666666666666,
+   "postgres": {
+    "median_ms": 3.52769999881275,
+    "p95_ms": 12.761389993829654,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 1.8816000083461404,
+    "p95_ms": 6.045310010085821,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 1.4937829080654965,
+    "ci95": [
+     1.0311963142078693,
+     2.243996904593899
+    ]
+   }
+  },
+  {
+   "scale": 100,
+   "query": "Q4 professors within 6 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 2270.4,
+   "postgres": {
+    "median_ms": 64.89760000840761,
+    "p95_ms": 70.72045000677463,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 4.520599992247298,
+    "p95_ms": 10.39015999704134,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 10.074985693142793,
+    "ci95": [
+     6.031384347222615,
+     14.529095062335642
+    ]
+   }
+  },
+  {
+   "scale": 100,
+   "query": "Q5 shortest collaboration path (up to 6 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 4.133333333333334,
+   "postgres": {
+    "median_ms": 56.71540001640096,
+    "p95_ms": 66.94069999211933,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 2.3289000091608614,
+    "p95_ms": 5.9218300099019014,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 22.666144574342468,
+    "ci95": [
+     17.284321723711372,
+     29.628120164134277
+    ]
+   }
+  },
+  {
+   "scale": 1000,
+   "query": "Q1 teacher of a course (1 hop)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 1.0,
+   "postgres": {
+    "median_ms": 0.12059998698532581,
+    "p95_ms": 0.19142999371979388,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.8833000028971583,
+    "p95_ms": 8.524469996336864,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.09794498790803016,
+    "ci95": [
+     0.06726657537560608,
+     0.13020049574326553
+    ]
+   }
+  },
+  {
+   "scale": 1000,
+   "query": "Q2 students connected to an area (4 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 89090.53333333334,
+   "postgres": {
+    "median_ms": 55.21669998415746,
+    "p95_ms": 114.21601999609265,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 37.874900008318946,
+    "p95_ms": 58.74287000333427,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 1.7370066191873201,
+    "ci95": [
+     1.3853855237336792,
+     2.167022203649905
+    ]
+   }
+  },
+  {
+   "scale": 1000,
+   "query": "Q3 course-project paths of a student (3 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 11.4,
+   "postgres": {
+    "median_ms": 0.2539000124670565,
+    "p95_ms": 0.38079000660218304,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.6852000078652054,
+    "p95_ms": 5.470190016785647,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.30826111203319434,
+    "ci95": [
+     0.21016578184057408,
+     0.4117183456858671
+    ]
+   }
+  },
+  {
+   "scale": 1000,
+   "query": "Q4 professors within 2 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 59.733333333333334,
+   "postgres": {
+    "median_ms": 0.48439999227412045,
+    "p95_ms": 0.6046699971193448,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 0.7591000176034868,
+    "p95_ms": 3.638780000619596,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 0.5468438672284084,
+    "ci95": [
+     0.3941428105502154,
+     0.6837969169981712
+    ]
+   }
+  },
+  {
+   "scale": 1000,
+   "query": "Q4 professors within 4 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 2851.133333333333,
+   "postgres": {
+    "median_ms": 4.5455000072252005,
+    "p95_ms": 12.775020013214089,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 2.6362999924458563,
+    "p95_ms": 7.371450017672041,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 1.4801511493557964,
+    "ci95": [
+     1.0627801840575228,
+     2.086171155918559
+    ]
+   }
+  },
+  {
+   "scale": 1000,
+   "query": "Q4 professors within 6 collaboration hops",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 23148.866666666665,
+   "postgres": {
+    "median_ms": 272.18629998969845,
+    "p95_ms": 448.1614600110334,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 28.498300001956522,
+    "p95_ms": 63.61673999635971,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 9.081716415798981,
+    "ci95": [
+     6.9980492535359105,
+     11.441143856118284
+    ]
+   }
+  },
+  {
+   "scale": 1000,
+   "query": "Q5 shortest collaboration path (up to 6 hops)",
+   "n": 15,
+   "both_completed": 15,
+   "answers_differ": 0,
+   "mean_result": 4.066666666666666,
+   "postgres": {
+    "median_ms": 280.8659999864176,
+    "p95_ms": 381.19310999463784,
+    "failed": 0
+   },
+   "neo4j": {
+    "median_ms": 2.296799997566268,
+    "p95_ms": 6.598499993560843,
+    "failed": 0
+   },
+   "pg_over_neo4j": {
+    "geo_mean": 115.6204768575678,
+    "ci95": [
+     82.89499680740032,
+     155.07551195507062
+    ]
+   }
+  }
+ ]
+}

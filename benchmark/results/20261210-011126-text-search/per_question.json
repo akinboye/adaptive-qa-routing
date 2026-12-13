@@ -1,0 +1,5936 @@
+[
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 14,
+  "question": "What research is related to computer vision?",
+  "expected": "Federated Learning for Edge AI",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Machine Learning",
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 15,
+  "question": "What courses are similar to Machine Learning?",
+  "expected": "Machine Learning",
+  "names_title": true,
+  "ranking": [
+   "Machine Learning",
+   "Explainable Models for Clinical Decision Support",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 306,
+  "question": "What courses are similar to Database Systems?",
+  "expected": "Database Systems",
+  "names_title": true,
+  "ranking": [
+   "Database Systems",
+   "Embedded Systems",
+   "Operating Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 307,
+  "question": "What courses are similar to Robotics Fundamentals?",
+  "expected": "Robotics Fundamentals",
+  "names_title": true,
+  "ranking": [
+   "Robotics Fundamentals",
+   "Soft Robotic Grippers",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 308,
+  "question": "What courses are similar to Deep Learning?",
+  "expected": "Deep Learning",
+  "names_title": true,
+  "ranking": [
+   "Deep Learning",
+   "Machine Learning",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 309,
+  "question": "What courses are similar to Distributed Data Management?",
+  "expected": "Distributed Data Management",
+  "names_title": true,
+  "ranking": [
+   "Distributed Data Management",
+   "Query Optimization in Distributed Databases",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 310,
+  "question": "What courses are similar to Network Protocols?",
+  "expected": "Network Protocols",
+  "names_title": true,
+  "ranking": [
+   "Network Protocols",
+   "Software-Defined Campus Networks",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 311,
+  "question": "What courses are similar to Wireless Networking?",
+  "expected": "Wireless Networking",
+  "names_title": true,
+  "ranking": [
+   "Wireless Networking",
+   "Network Protocols",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 312,
+  "question": "What courses are similar to Computer Security?",
+  "expected": "Computer Security",
+  "names_title": true,
+  "ranking": [
+   "Computer Security",
+   "Cloud Computing",
+   "Computational Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 313,
+  "question": "What courses are similar to Applied Cryptography?",
+  "expected": "Applied Cryptography",
+  "names_title": true,
+  "ranking": [
+   "Applied Cryptography",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 314,
+  "question": "What courses are similar to Interaction Design?",
+  "expected": "Interaction Design",
+  "names_title": true,
+  "ranking": [
+   "Interaction Design",
+   "Algorithm Design and Analysis",
+   "Biomechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 315,
+  "question": "What courses are similar to Cloud Computing?",
+  "expected": "Cloud Computing",
+  "names_title": true,
+  "ranking": [
+   "Cloud Computing",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 316,
+  "question": "What courses are similar to Natural Language Processing?",
+  "expected": "Natural Language Processing",
+  "names_title": true,
+  "ranking": [
+   "Natural Language Processing",
+   "Low-Resource Machine Translation",
+   "Digital Signal Processing"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 317,
+  "question": "What courses are similar to Information Retrieval?",
+  "expected": "Information Retrieval",
+  "names_title": true,
+  "ranking": [
+   "Information Retrieval"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 318,
+  "question": "What courses are similar to Algorithm Design and Analysis?",
+  "expected": "Algorithm Design and Analysis",
+  "names_title": true,
+  "ranking": [
+   "Algorithm Design and Analysis",
+   "Biomechanics",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 319,
+  "question": "What courses are similar to Operating Systems?",
+  "expected": "Operating Systems",
+  "names_title": true,
+  "ranking": [
+   "Embedded Systems",
+   "Operating Systems",
+   "Autonomous Drone Navigation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 320,
+  "question": "What courses are similar to Software Testing?",
+  "expected": "Software Testing",
+  "names_title": true,
+  "ranking": [
+   "Software Testing",
+   "Computer Security",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 321,
+  "question": "What courses are similar to Compiler Construction?",
+  "expected": "Compiler Construction",
+  "names_title": true,
+  "ranking": [
+   "Compiler Construction"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 322,
+  "question": "What courses are similar to Control Systems Engineering?",
+  "expected": "Control Systems Engineering",
+  "names_title": true,
+  "ranking": [
+   "Control Systems Engineering",
+   "Robotics Fundamentals",
+   "Intrusion Detection for Industrial Control"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 323,
+  "question": "What courses are similar to Digital Signal Processing?",
+  "expected": "Digital Signal Processing",
+  "names_title": true,
+  "ranking": [
+   "Digital Signal Processing",
+   "Applied Cryptography",
+   "Gravitational Wave Signal Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 324,
+  "question": "What courses are similar to Electromagnetics?",
+  "expected": "Electromagnetics",
+  "names_title": true,
+  "ranking": [
+   "Electromagnetics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 325,
+  "question": "What courses are similar to Embedded Systems?",
+  "expected": "Embedded Systems",
+  "names_title": true,
+  "ranking": [
+   "Embedded Systems",
+   "Operating Systems",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 326,
+  "question": "What courses are similar to VLSI Design?",
+  "expected": "VLSI Design",
+  "names_title": true,
+  "ranking": [
+   "VLSI Design",
+   "Interaction Design",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 327,
+  "question": "What courses are similar to Circuit Analysis?",
+  "expected": "Circuit Analysis",
+  "names_title": true,
+  "ranking": [
+   "Circuit Analysis",
+   "Algorithm Design and Analysis",
+   "Bioinformatics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 328,
+  "question": "What courses are similar to Power Electronics?",
+  "expected": "Power Electronics",
+  "names_title": true,
+  "ranking": [
+   "Power Electronics",
+   "Embedded Systems",
+   "Solar Energy Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 329,
+  "question": "What courses are similar to Linear Algebra?",
+  "expected": "Linear Algebra",
+  "names_title": true,
+  "ranking": [
+   "Linear Algebra",
+   "Large-Scale Linear Programming"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 330,
+  "question": "What courses are similar to Discrete Mathematics?",
+  "expected": "Discrete Mathematics",
+  "names_title": true,
+  "ranking": [
+   "Discrete Mathematics",
+   "Digital Signal Processing"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 331,
+  "question": "What courses are similar to Probability Theory?",
+  "expected": "Probability Theory",
+  "names_title": true,
+  "ranking": [
+   "Probability Theory",
+   "Discrete Mathematics",
+   "Solid State Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 332,
+  "question": "What courses are similar to Statistical Inference?",
+  "expected": "Statistical Inference",
+  "names_title": true,
+  "ranking": [
+   "Statistical Inference",
+   "Statistical Learning for Epidemic Forecasting"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 333,
+  "question": "What courses are similar to Numerical Methods?",
+  "expected": "Numerical Methods",
+  "names_title": true,
+  "ranking": [
+   "Numerical Methods",
+   "Algorithm Design and Analysis",
+   "Computational Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 334,
+  "question": "What courses are similar to Convex Optimization?",
+  "expected": "Convex Optimization",
+  "names_title": true,
+  "ranking": [
+   "Convex Optimization",
+   "Database Systems",
+   "Gradient-Free Optimization"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 335,
+  "question": "What courses are similar to Thermodynamics?",
+  "expected": "Thermodynamics",
+  "names_title": true,
+  "ranking": [
+   "Thermodynamics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 336,
+  "question": "What courses are similar to Solar Energy Systems?",
+  "expected": "Solar Energy Systems",
+  "names_title": true,
+  "ranking": [
+   "Solar Energy Systems",
+   "Embedded Systems",
+   "Operating Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 337,
+  "question": "What courses are similar to Fluid Mechanics?",
+  "expected": "Fluid Mechanics",
+  "names_title": true,
+  "ranking": [
+   "Fluid Mechanics",
+   "Biomechanics",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 338,
+  "question": "What courses are similar to Mechatronics?",
+  "expected": "Mechatronics",
+  "names_title": true,
+  "ranking": [
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 339,
+  "question": "What courses are similar to Biomechanics?",
+  "expected": "Biomechanics",
+  "names_title": true,
+  "ranking": [
+   "Biomechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 340,
+  "question": "What courses are similar to Medical Imaging?",
+  "expected": "Medical Imaging",
+  "names_title": true,
+  "ranking": [
+   "Medical Imaging"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 341,
+  "question": "What courses are similar to Bioinformatics?",
+  "expected": "Bioinformatics",
+  "names_title": true,
+  "ranking": [
+   "Bioinformatics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 342,
+  "question": "What courses are similar to Quantum Mechanics?",
+  "expected": "Quantum Mechanics",
+  "names_title": true,
+  "ranking": [
+   "Quantum Mechanics",
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Algorithms for Chemistry"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 343,
+  "question": "What courses are similar to Solid State Physics?",
+  "expected": "Solid State Physics",
+  "names_title": true,
+  "ranking": [
+   "Solid State Physics",
+   "Computational Physics",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 344,
+  "question": "What courses are similar to Computational Physics?",
+  "expected": "Computational Physics",
+  "names_title": true,
+  "ranking": [
+   "Computational Physics",
+   "Cloud Computing",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 345,
+  "question": "What courses are similar to Astrophysics?",
+  "expected": "Astrophysics",
+  "names_title": true,
+  "ranking": [
+   "Astrophysics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 346,
+  "question": "Which research projects are about privacy-preserving model training on edge devices?",
+  "expected": "Federated Learning for Edge AI",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Learned Index Structures",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 347,
+  "question": "What research is related to cost-based query planning?",
+  "expected": "Query Optimization in Distributed Databases",
+  "names_title": false,
+  "ranking": [
+   "Query Optimization in Distributed Databases",
+   "Database Systems",
+   "Information Retrieval"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 348,
+  "question": "Which research projects are about indexing strategies for distributed data stores?",
+  "expected": "Query Optimization in Distributed Databases",
+  "names_title": false,
+  "ranking": [
+   "Query Optimization in Distributed Databases",
+   "Distributed Data Management",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 349,
+  "question": "What research is related to drones flying in unmapped outdoor areas?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 350,
+  "question": "Which research projects are about perception and control for UAVs?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Intrusion Detection for Industrial Control",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 351,
+  "question": "What research is related to interpretable diagnosis models for doctors?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 352,
+  "question": "Which research projects are about explaining AI recommendations to physicians?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Federated Learning for Edge AI",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 353,
+  "question": "What research is related to translating languages with little training data?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Low-Resource Machine Translation",
+   "Natural Language Processing",
+   "Query Optimization in Distributed Databases"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 354,
+  "question": "Which research projects are about machine translation for rare languages?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Low-Resource Machine Translation",
+   "Natural Language Processing",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 355,
+  "question": "What research is related to replacing B-trees with learned models?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Explainable Models for Clinical Decision Support",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 356,
+  "question": "Which research projects are about predicting record positions in sorted storage?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Interaction Design",
+   "Protein Folding Simulation"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 357,
+  "question": "What research is related to data lineage for reproducible science?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Provenance Tracking for Scientific Data",
+   "Query Optimization in Distributed Databases",
+   "Distributed Data Management"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 358,
+  "question": "Which research projects are about auditing scientific workflow steps?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Provenance Tracking for Scientific Data",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 359,
+  "question": "What research is related to grasping fragile objects like fruit?",
+  "expected": "Soft Robotic Grippers",
+  "names_title": false,
+  "ranking": [
+   "Soft Robotic Grippers",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 360,
+  "question": "Which research projects are about pneumatic robot fingers?",
+  "expected": "Soft Robotic Grippers",
+  "names_title": false,
+  "ranking": [
+   "Soft Robotic Grippers",
+   "Robotics Fundamentals",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 361,
+  "question": "What research is related to robot-assisted minimally invasive surgery?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Robotics Fundamentals",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 362,
+  "question": "Which research projects are about haptic feedback for teleoperated instruments?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Control Systems Engineering",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 363,
+  "question": "What research is related to centrally programmed network switches?",
+  "expected": "Software-Defined Campus Networks",
+  "names_title": false,
+  "ranking": [
+   "Software-Defined Campus Networks",
+   "Network Protocols",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 364,
+  "question": "Which research projects are about rerouting congested university network traffic?",
+  "expected": "Software-Defined Campus Networks",
+  "names_title": false,
+  "ranking": [
+   "Software-Defined Campus Networks",
+   "Network Protocols",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 365,
+  "question": "What research is related to low-earth-orbit satellite internet?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Accessible Interfaces for Low-Vision Users",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 366,
+  "question": "Which research projects are about reducing internet delay through satellites?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Interaction Design",
+   "Smart Grid Load Forecasting"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 367,
+  "question": "What research is related to detecting fraudulent emails?",
+  "expected": "Phishing Detection with Email Forensics",
+  "names_title": false,
+  "ranking": [
+   "Phishing Detection with Email Forensics",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 368,
+  "question": "Which research projects are about phishing links and email header anomalies?",
+  "expected": "Phishing Detection with Email Forensics",
+  "names_title": false,
+  "ranking": [
+   "Phishing Detection with Email Forensics",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 369,
+  "question": "What research is related to lattice-based key exchange?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Query Optimization in Distributed Databases",
+   "Applied Cryptography"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 370,
+  "question": "Which research projects are about encryption that resists quantum computer attacks?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Applied Cryptography",
+   "Quantum Algorithms for Chemistry"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 371,
+  "question": "What research is related to sabotage of programmable logic controllers?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Control Systems Engineering",
+   "Autonomous Drone Navigation"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 372,
+  "question": "Which research projects are about securing factory control networks?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Computer Security",
+   "Network Protocols"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 373,
+  "question": "What research is related to screen magnification for people with impaired eyesight?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 374,
+  "question": "Which research projects are about accessibility for blind and low-vision users?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Interaction Design",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 375,
+  "question": "What research is related to immersive headsets for training nurses?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Virtual Reality Training Simulators",
+   "Database Systems",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 376,
+  "question": "Which research projects are about virtual reality skill training?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Virtual Reality Training Simulators",
+   "Cloud Computing",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 377,
+  "question": "What research is related to removing background noise from speech recordings?",
+  "expected": "Speech Enhancement in Noisy Environments",
+  "names_title": false,
+  "ranking": [
+   "Speech Enhancement in Noisy Environments",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 378,
+  "question": "Which research projects are about speech enhancement?",
+  "expected": "Speech Enhancement in Noisy Environments",
+  "names_title": false,
+  "ranking": [
+   "Speech Enhancement in Noisy Environments",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 379,
+  "question": "What research is related to touchless control using hand gestures?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Radar Gesture Recognition",
+   "Intrusion Detection for Industrial Control",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 380,
+  "question": "Which research projects are about millimetre-wave radar sensing?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Radar Gesture Recognition",
+   "Gravitational Wave Signal Analysis",
+   "Astrophysics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 381,
+  "question": "What research is related to detecting irregular heartbeats with wrist sensors?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Wearable Heart Monitoring",
+   "Phishing Detection with Email Forensics",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 382,
+  "question": "Which research projects are about wearable cardiac monitoring?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Wearable Heart Monitoring",
+   "Battery Health Monitoring",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 383,
+  "question": "What research is related to black hole mergers in interferometer data?",
+  "expected": "Gravitational Wave Signal Analysis",
+  "names_title": false,
+  "ranking": [
+   "Gravitational Wave Signal Analysis",
+   "Query Optimization in Distributed Databases",
+   "Distributed Data Management"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 384,
+  "question": "Which research projects are about gravitational-wave detection?",
+  "expected": "Gravitational Wave Signal Analysis",
+  "names_title": false,
+  "ranking": [
+   "Gravitational Wave Signal Analysis",
+   "Astrophysics",
+   "Phishing Detection with Email Forensics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 385,
+  "question": "What research is related to forecasting electricity demand?",
+  "expected": "Smart Grid Load Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Smart Grid Load Forecasting",
+   "Statistical Learning for Epidemic Forecasting",
+   "Battery Health Monitoring"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 386,
+  "question": "Which research projects are about preventing blackouts on the power grid?",
+  "expected": "Smart Grid Load Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Smart Grid Load Forecasting",
+   "Solar Energy Systems",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 387,
+  "question": "What research is related to lithium-ion battery lifetime in electric vehicles?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 388,
+  "question": "Which research projects are about battery degradation estimation?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Interaction Design",
+   "Quantum Algorithms for Chemistry"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 389,
+  "question": "What research is related to predicting protein shapes from amino-acid sequences?",
+  "expected": "Protein Folding Simulation",
+  "names_title": false,
+  "ranking": [
+   "Protein Folding Simulation",
+   "Bioinformatics",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 390,
+  "question": "Which research projects are about protein structure simulation?",
+  "expected": "Protein Folding Simulation",
+  "names_title": false,
+  "ranking": [
+   "Protein Folding Simulation",
+   "Astrophysics",
+   "Computational Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 391,
+  "question": "What research is related to finding tumour mutations in patient genomes?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Cancer Genomics Pipelines",
+   "Bioinformatics",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 392,
+  "question": "Which research projects are about cancer genome sequencing?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Cancer Genomics Pipelines",
+   "Bioinformatics",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 393,
+  "question": "What research is related to surface codes for qubit errors?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Superconducting Qubit Error Correction",
+   "Compiler Construction",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 394,
+  "question": "Which research projects are about protecting qubits from decoherence?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Superconducting Qubit Error Correction",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 395,
+  "question": "What research is related to variational quantum circuits for molecules?",
+  "expected": "Quantum Algorithms for Chemistry",
+  "names_title": false,
+  "ranking": [
+   "Quantum Algorithms for Chemistry",
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Mechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 396,
+  "question": "Which research projects are about estimating molecular energies with quantum computers?",
+  "expected": "Quantum Algorithms for Chemistry",
+  "names_title": false,
+  "ranking": [
+   "Quantum Algorithms for Chemistry",
+   "Post-Quantum Cryptographic Protocols",
+   "Computational Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 397,
+  "question": "What research is related to airline crew scheduling?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 398,
+  "question": "Which research projects are about logistics problems with millions of constraints?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 399,
+  "question": "What research is related to evolutionary search for black-box models?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Gravitational Wave Signal Analysis",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 400,
+  "question": "Which research projects are about optimization without derivatives?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Convex Optimization",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 401,
+  "question": "What research is related to floating wind turbines at sea?",
+  "expected": "Offshore Wind Turbine Aerodynamics",
+  "names_title": false,
+  "ranking": [
+   "Offshore Wind Turbine Aerodynamics",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 402,
+  "question": "Which research projects are about blade loads and airflow on wind turbines?",
+  "expected": "Offshore Wind Turbine Aerodynamics",
+  "names_title": false,
+  "ranking": [
+   "Offshore Wind Turbine Aerodynamics",
+   "Interaction Design",
+   "Smart Grid Load Forecasting"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 403,
+  "question": "What research is related to perovskite photovoltaic materials?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Perovskite Solar Cells",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 404,
+  "question": "Which research projects are about low-cost high-efficiency solar cells?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Perovskite Solar Cells",
+   "Solar Energy Systems",
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 405,
+  "question": "What research is related to predicting influenza outbreaks?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Statistical Learning for Epidemic Forecasting",
+   "Database Systems",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "postgres_full_text",
+  "id": 406,
+  "question": "Which research projects are about forecasting disease spread from mobility data?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Statistical Learning for Epidemic Forecasting",
+   "Distributed Data Management",
+   "Gravitational Wave Signal Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 14,
+  "question": "What research is related to computer vision?",
+  "expected": "Federated Learning for Edge AI",
+  "names_title": false,
+  "ranking": [
+   "Machine Learning",
+   "Accessible Interfaces for Low-Vision Users",
+   "Deep Learning"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 15,
+  "question": "What courses are similar to Machine Learning?",
+  "expected": "Machine Learning",
+  "names_title": true,
+  "ranking": [
+   "Deep Learning",
+   "Machine Learning",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 306,
+  "question": "What courses are similar to Database Systems?",
+  "expected": "Database Systems",
+  "names_title": true,
+  "ranking": [
+   "Database Systems",
+   "Learned Index Structures",
+   "Operating Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 307,
+  "question": "What courses are similar to Robotics Fundamentals?",
+  "expected": "Robotics Fundamentals",
+  "names_title": true,
+  "ranking": [
+   "Robotics Fundamentals",
+   "Biomechanics",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 308,
+  "question": "What courses are similar to Deep Learning?",
+  "expected": "Deep Learning",
+  "names_title": true,
+  "ranking": [
+   "Deep Learning",
+   "Machine Learning",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 309,
+  "question": "What courses are similar to Distributed Data Management?",
+  "expected": "Distributed Data Management",
+  "names_title": true,
+  "ranking": [
+   "Distributed Data Management",
+   "Database Systems",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 310,
+  "question": "What courses are similar to Network Protocols?",
+  "expected": "Network Protocols",
+  "names_title": true,
+  "ranking": [
+   "Network Protocols",
+   "Software-Defined Campus Networks",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 311,
+  "question": "What courses are similar to Wireless Networking?",
+  "expected": "Wireless Networking",
+  "names_title": true,
+  "ranking": [
+   "Wireless Networking",
+   "Software-Defined Campus Networks",
+   "Network Protocols"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 312,
+  "question": "What courses are similar to Computer Security?",
+  "expected": "Computer Security",
+  "names_title": true,
+  "ranking": [
+   "Computer Security",
+   "Applied Cryptography",
+   "Intrusion Detection for Industrial Control"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 313,
+  "question": "What courses are similar to Applied Cryptography?",
+  "expected": "Applied Cryptography",
+  "names_title": true,
+  "ranking": [
+   "Applied Cryptography",
+   "Computer Security",
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 314,
+  "question": "What courses are similar to Interaction Design?",
+  "expected": "Interaction Design",
+  "names_title": true,
+  "ranking": [
+   "Interaction Design",
+   "Accessible Interfaces for Low-Vision Users",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 315,
+  "question": "What courses are similar to Cloud Computing?",
+  "expected": "Cloud Computing",
+  "names_title": true,
+  "ranking": [
+   "Cloud Computing",
+   "Software-Defined Campus Networks",
+   "Network Protocols"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 316,
+  "question": "What courses are similar to Natural Language Processing?",
+  "expected": "Natural Language Processing",
+  "names_title": true,
+  "ranking": [
+   "Natural Language Processing",
+   "Compiler Construction",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 317,
+  "question": "What courses are similar to Information Retrieval?",
+  "expected": "Information Retrieval",
+  "names_title": true,
+  "ranking": [
+   "Information Retrieval",
+   "Learned Index Structures",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 318,
+  "question": "What courses are similar to Algorithm Design and Analysis?",
+  "expected": "Algorithm Design and Analysis",
+  "names_title": true,
+  "ranking": [
+   "Algorithm Design and Analysis",
+   "Discrete Mathematics",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 319,
+  "question": "What courses are similar to Operating Systems?",
+  "expected": "Operating Systems",
+  "names_title": true,
+  "ranking": [
+   "Operating Systems",
+   "Embedded Systems",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 320,
+  "question": "What courses are similar to Software Testing?",
+  "expected": "Software Testing",
+  "names_title": true,
+  "ranking": [
+   "Software Testing",
+   "Software-Defined Campus Networks",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 321,
+  "question": "What courses are similar to Compiler Construction?",
+  "expected": "Compiler Construction",
+  "names_title": true,
+  "ranking": [
+   "Compiler Construction",
+   "Deep Learning",
+   "Software Testing"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 322,
+  "question": "What courses are similar to Control Systems Engineering?",
+  "expected": "Control Systems Engineering",
+  "names_title": true,
+  "ranking": [
+   "Control Systems Engineering",
+   "Computer Security",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 323,
+  "question": "What courses are similar to Digital Signal Processing?",
+  "expected": "Digital Signal Processing",
+  "names_title": true,
+  "ranking": [
+   "Digital Signal Processing",
+   "Deep Learning",
+   "Numerical Methods"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 324,
+  "question": "What courses are similar to Electromagnetics?",
+  "expected": "Electromagnetics",
+  "names_title": true,
+  "ranking": [
+   "Electromagnetics",
+   "Power Electronics",
+   "Astrophysics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 325,
+  "question": "What courses are similar to Embedded Systems?",
+  "expected": "Embedded Systems",
+  "names_title": true,
+  "ranking": [
+   "Embedded Systems",
+   "Operating Systems",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 326,
+  "question": "What courses are similar to VLSI Design?",
+  "expected": "VLSI Design",
+  "names_title": true,
+  "ranking": [
+   "VLSI Design",
+   "Deep Learning",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 327,
+  "question": "What courses are similar to Circuit Analysis?",
+  "expected": "Circuit Analysis",
+  "names_title": true,
+  "ranking": [
+   "Circuit Analysis",
+   "Statistical Inference",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 328,
+  "question": "What courses are similar to Power Electronics?",
+  "expected": "Power Electronics",
+  "names_title": true,
+  "ranking": [
+   "Power Electronics",
+   "Deep Learning",
+   "Solar Energy Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 329,
+  "question": "What courses are similar to Linear Algebra?",
+  "expected": "Linear Algebra",
+  "names_title": true,
+  "ranking": [
+   "Linear Algebra",
+   "Deep Learning",
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 330,
+  "question": "What courses are similar to Discrete Mathematics?",
+  "expected": "Discrete Mathematics",
+  "names_title": true,
+  "ranking": [
+   "Discrete Mathematics",
+   "Probability Theory",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 331,
+  "question": "What courses are similar to Probability Theory?",
+  "expected": "Probability Theory",
+  "names_title": true,
+  "ranking": [
+   "Probability Theory",
+   "Statistical Inference",
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 332,
+  "question": "What courses are similar to Statistical Inference?",
+  "expected": "Statistical Inference",
+  "names_title": true,
+  "ranking": [
+   "Statistical Inference",
+   "Probability Theory",
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 333,
+  "question": "What courses are similar to Numerical Methods?",
+  "expected": "Numerical Methods",
+  "names_title": true,
+  "ranking": [
+   "Numerical Methods",
+   "Statistical Inference",
+   "Convex Optimization"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 334,
+  "question": "What courses are similar to Convex Optimization?",
+  "expected": "Convex Optimization",
+  "names_title": true,
+  "ranking": [
+   "Convex Optimization",
+   "Gradient-Free Optimization",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 335,
+  "question": "What courses are similar to Thermodynamics?",
+  "expected": "Thermodynamics",
+  "names_title": true,
+  "ranking": [
+   "Thermodynamics",
+   "Deep Learning",
+   "Astrophysics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 336,
+  "question": "What courses are similar to Solar Energy Systems?",
+  "expected": "Solar Energy Systems",
+  "names_title": true,
+  "ranking": [
+   "Solar Energy Systems",
+   "Power Electronics",
+   "Thermodynamics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 337,
+  "question": "What courses are similar to Fluid Mechanics?",
+  "expected": "Fluid Mechanics",
+  "names_title": true,
+  "ranking": [
+   "Fluid Mechanics",
+   "Biomechanics",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 338,
+  "question": "What courses are similar to Mechatronics?",
+  "expected": "Mechatronics",
+  "names_title": true,
+  "ranking": [
+   "Mechatronics",
+   "Deep Learning",
+   "Power Electronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 339,
+  "question": "What courses are similar to Biomechanics?",
+  "expected": "Biomechanics",
+  "names_title": true,
+  "ranking": [
+   "Biomechanics",
+   "Mechatronics",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 340,
+  "question": "What courses are similar to Medical Imaging?",
+  "expected": "Medical Imaging",
+  "names_title": true,
+  "ranking": [
+   "Medical Imaging",
+   "Deep Learning",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 341,
+  "question": "What courses are similar to Bioinformatics?",
+  "expected": "Bioinformatics",
+  "names_title": true,
+  "ranking": [
+   "Bioinformatics",
+   "Deep Learning",
+   "Cancer Genomics Pipelines"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 342,
+  "question": "What courses are similar to Quantum Mechanics?",
+  "expected": "Quantum Mechanics",
+  "names_title": true,
+  "ranking": [
+   "Quantum Mechanics",
+   "Quantum Algorithms for Chemistry",
+   "Astrophysics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 343,
+  "question": "What courses are similar to Solid State Physics?",
+  "expected": "Solid State Physics",
+  "names_title": true,
+  "ranking": [
+   "Solid State Physics",
+   "Deep Learning",
+   "Computational Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 344,
+  "question": "What courses are similar to Computational Physics?",
+  "expected": "Computational Physics",
+  "names_title": true,
+  "ranking": [
+   "Computational Physics",
+   "Deep Learning",
+   "Numerical Methods"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 345,
+  "question": "What courses are similar to Astrophysics?",
+  "expected": "Astrophysics",
+  "names_title": true,
+  "ranking": [
+   "Astrophysics",
+   "Electromagnetics",
+   "Gravitational Wave Signal Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 346,
+  "question": "Which research projects are about privacy-preserving model training on edge devices?",
+  "expected": "Federated Learning for Edge AI",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Computer Security",
+   "Applied Cryptography"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 347,
+  "question": "What research is related to cost-based query planning?",
+  "expected": "Query Optimization in Distributed Databases",
+  "names_title": false,
+  "ranking": [
+   "Query Optimization in Distributed Databases",
+   "Database Systems",
+   "Information Retrieval"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 348,
+  "question": "Which research projects are about indexing strategies for distributed data stores?",
+  "expected": "Query Optimization in Distributed Databases",
+  "names_title": false,
+  "ranking": [
+   "Query Optimization in Distributed Databases",
+   "Distributed Data Management",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 349,
+  "question": "What research is related to drones flying in unmapped outdoor areas?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Robotics Fundamentals",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 350,
+  "question": "Which research projects are about perception and control for UAVs?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Robotics Fundamentals",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 351,
+  "question": "What research is related to interpretable diagnosis models for doctors?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Statistical Inference",
+   "Statistical Learning for Epidemic Forecasting"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 352,
+  "question": "Which research projects are about explaining AI recommendations to physicians?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Surgical Robot Assistance",
+   "Statistical Inference"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 353,
+  "question": "What research is related to translating languages with little training data?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Low-Resource Machine Translation",
+   "Learned Index Structures",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 354,
+  "question": "Which research projects are about machine translation for rare languages?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Low-Resource Machine Translation",
+   "Compiler Construction",
+   "Natural Language Processing"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 355,
+  "question": "What research is related to replacing B-trees with learned models?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Gradient-Free Optimization",
+   "Numerical Methods"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 356,
+  "question": "Which research projects are about predicting record positions in sorted storage?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Database Systems",
+   "Query Optimization in Distributed Databases"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 357,
+  "question": "What research is related to data lineage for reproducible science?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Provenance Tracking for Scientific Data",
+   "Distributed Data Management",
+   "Learned Index Structures"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 358,
+  "question": "Which research projects are about auditing scientific workflow steps?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Provenance Tracking for Scientific Data",
+   "Astrophysics",
+   "Distributed Data Management"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 359,
+  "question": "What research is related to grasping fragile objects like fruit?",
+  "expected": "Soft Robotic Grippers",
+  "names_title": false,
+  "ranking": [
+   "Soft Robotic Grippers",
+   "Interaction Design",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 360,
+  "question": "Which research projects are about pneumatic robot fingers?",
+  "expected": "Soft Robotic Grippers",
+  "names_title": false,
+  "ranking": [
+   "Soft Robotic Grippers",
+   "Surgical Robot Assistance",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 361,
+  "question": "What research is related to robot-assisted minimally invasive surgery?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Robotics Fundamentals",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 362,
+  "question": "Which research projects are about haptic feedback for teleoperated instruments?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Virtual Reality Training Simulators",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 363,
+  "question": "What research is related to centrally programmed network switches?",
+  "expected": "Software-Defined Campus Networks",
+  "names_title": false,
+  "ranking": [
+   "Software-Defined Campus Networks",
+   "Network Protocols",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 364,
+  "question": "Which research projects are about rerouting congested university network traffic?",
+  "expected": "Software-Defined Campus Networks",
+  "names_title": false,
+  "ranking": [
+   "Software-Defined Campus Networks",
+   "Network Protocols",
+   "Satellite Internet Latency"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 365,
+  "question": "What research is related to low-earth-orbit satellite internet?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Network Protocols",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 366,
+  "question": "Which research projects are about reducing internet delay through satellites?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Network Protocols",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 367,
+  "question": "What research is related to detecting fraudulent emails?",
+  "expected": "Phishing Detection with Email Forensics",
+  "names_title": false,
+  "ranking": [
+   "Phishing Detection with Email Forensics",
+   "Intrusion Detection for Industrial Control",
+   "Provenance Tracking for Scientific Data"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 368,
+  "question": "Which research projects are about phishing links and email header anomalies?",
+  "expected": "Phishing Detection with Email Forensics",
+  "names_title": false,
+  "ranking": [
+   "Phishing Detection with Email Forensics",
+   "Computer Security",
+   "Applied Cryptography"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 369,
+  "question": "What research is related to lattice-based key exchange?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Database Systems",
+   "Applied Cryptography"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 370,
+  "question": "Which research projects are about encryption that resists quantum computer attacks?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Mechanics",
+   "Quantum Algorithms for Chemistry"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 371,
+  "question": "What research is related to sabotage of programmable logic controllers?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Computer Security",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 372,
+  "question": "Which research projects are about securing factory control networks?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Computer Security",
+   "Power Electronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 373,
+  "question": "What research is related to screen magnification for people with impaired eyesight?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Medical Imaging",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 374,
+  "question": "Which research projects are about accessibility for blind and low-vision users?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Interaction Design",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 375,
+  "question": "What research is related to immersive headsets for training nurses?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Virtual Reality Training Simulators",
+   "Surgical Robot Assistance",
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 376,
+  "question": "Which research projects are about virtual reality skill training?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Virtual Reality Training Simulators",
+   "Interaction Design",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 377,
+  "question": "What research is related to removing background noise from speech recordings?",
+  "expected": "Speech Enhancement in Noisy Environments",
+  "names_title": false,
+  "ranking": [
+   "Speech Enhancement in Noisy Environments",
+   "Digital Signal Processing",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 378,
+  "question": "Which research projects are about speech enhancement?",
+  "expected": "Speech Enhancement in Noisy Environments",
+  "names_title": false,
+  "ranking": [
+   "Speech Enhancement in Noisy Environments",
+   "Accessible Interfaces for Low-Vision Users",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 379,
+  "question": "What research is related to touchless control using hand gestures?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Radar Gesture Recognition",
+   "Interaction Design",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 380,
+  "question": "Which research projects are about millimetre-wave radar sensing?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Radar Gesture Recognition",
+   "Gravitational Wave Signal Analysis",
+   "Electromagnetics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 381,
+  "question": "What research is related to detecting irregular heartbeats with wrist sensors?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Wearable Heart Monitoring",
+   "Battery Health Monitoring",
+   "Statistical Inference"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 382,
+  "question": "Which research projects are about wearable cardiac monitoring?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Wearable Heart Monitoring",
+   "Battery Health Monitoring",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 383,
+  "question": "What research is related to black hole mergers in interferometer data?",
+  "expected": "Gravitational Wave Signal Analysis",
+  "names_title": false,
+  "ranking": [
+   "Gravitational Wave Signal Analysis",
+   "Astrophysics",
+   "Provenance Tracking for Scientific Data"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 384,
+  "question": "Which research projects are about gravitational-wave detection?",
+  "expected": "Gravitational Wave Signal Analysis",
+  "names_title": false,
+  "ranking": [
+   "Gravitational Wave Signal Analysis",
+   "Astrophysics",
+   "Quantum Mechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 385,
+  "question": "What research is related to forecasting electricity demand?",
+  "expected": "Smart Grid Load Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Smart Grid Load Forecasting",
+   "Thermodynamics",
+   "Statistical Learning for Epidemic Forecasting"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 386,
+  "question": "Which research projects are about preventing blackouts on the power grid?",
+  "expected": "Smart Grid Load Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Smart Grid Load Forecasting",
+   "Power Electronics",
+   "Solar Energy Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 387,
+  "question": "What research is related to lithium-ion battery lifetime in electric vehicles?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Thermodynamics",
+   "Power Electronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 388,
+  "question": "Which research projects are about battery degradation estimation?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Power Electronics",
+   "Statistical Inference"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 389,
+  "question": "What research is related to predicting protein shapes from amino-acid sequences?",
+  "expected": "Protein Folding Simulation",
+  "names_title": false,
+  "ranking": [
+   "Protein Folding Simulation",
+   "Bioinformatics",
+   "Cancer Genomics Pipelines"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 390,
+  "question": "Which research projects are about protein structure simulation?",
+  "expected": "Protein Folding Simulation",
+  "names_title": false,
+  "ranking": [
+   "Protein Folding Simulation",
+   "Computational Physics",
+   "Gradient-Free Optimization"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 391,
+  "question": "What research is related to finding tumour mutations in patient genomes?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Cancer Genomics Pipelines",
+   "Bioinformatics",
+   "Provenance Tracking for Scientific Data"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 392,
+  "question": "Which research projects are about cancer genome sequencing?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Cancer Genomics Pipelines",
+   "Bioinformatics",
+   "Provenance Tracking for Scientific Data"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 393,
+  "question": "What research is related to surface codes for qubit errors?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Superconducting Qubit Error Correction",
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Algorithms for Chemistry"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 394,
+  "question": "Which research projects are about protecting qubits from decoherence?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Superconducting Qubit Error Correction",
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Mechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 395,
+  "question": "What research is related to variational quantum circuits for molecules?",
+  "expected": "Quantum Algorithms for Chemistry",
+  "names_title": false,
+  "ranking": [
+   "Quantum Algorithms for Chemistry",
+   "Quantum Mechanics",
+   "Computational Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 396,
+  "question": "Which research projects are about estimating molecular energies with quantum computers?",
+  "expected": "Quantum Algorithms for Chemistry",
+  "names_title": false,
+  "ranking": [
+   "Quantum Algorithms for Chemistry",
+   "Computational Physics",
+   "Quantum Mechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 397,
+  "question": "What research is related to airline crew scheduling?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Thermodynamics",
+   "Satellite Internet Latency"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 398,
+  "question": "Which research projects are about logistics problems with millions of constraints?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Algorithm Design and Analysis",
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 399,
+  "question": "What research is related to evolutionary search for black-box models?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Information Retrieval",
+   "Learned Index Structures"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 400,
+  "question": "Which research projects are about optimization without derivatives?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Convex Optimization",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 401,
+  "question": "What research is related to floating wind turbines at sea?",
+  "expected": "Offshore Wind Turbine Aerodynamics",
+  "names_title": false,
+  "ranking": [
+   "Offshore Wind Turbine Aerodynamics",
+   "Fluid Mechanics",
+   "Power Electronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 402,
+  "question": "Which research projects are about blade loads and airflow on wind turbines?",
+  "expected": "Offshore Wind Turbine Aerodynamics",
+  "names_title": false,
+  "ranking": [
+   "Offshore Wind Turbine Aerodynamics",
+   "Fluid Mechanics",
+   "Power Electronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 403,
+  "question": "What research is related to perovskite photovoltaic materials?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Perovskite Solar Cells",
+   "Solar Energy Systems",
+   "Solid State Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 404,
+  "question": "Which research projects are about low-cost high-efficiency solar cells?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Solar Energy Systems",
+   "Perovskite Solar Cells",
+   "Power Electronics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 405,
+  "question": "What research is related to predicting influenza outbreaks?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Statistical Learning for Epidemic Forecasting",
+   "Statistical Inference",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "template",
+  "search": "embeddings",
+  "id": 406,
+  "question": "Which research projects are about forecasting disease spread from mobility data?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Statistical Learning for Epidemic Forecasting",
+   "Smart Grid Load Forecasting",
+   "Statistical Inference"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 4,
+  "question": "Which courses cover topics comparable to those in Machine Learning?",
+  "expected": "Machine Learning",
+  "names_title": true,
+  "ranking": [
+   "Machine Learning",
+   "Explainable Models for Clinical Decision Support",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 137,
+  "question": "Can you suggest courses that cover topics comparable to those in Network Protocols?",
+  "expected": "Network Protocols",
+  "names_title": true,
+  "ranking": [
+   "Network Protocols",
+   "Software-Defined Campus Networks",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 138,
+  "question": "Could you recommend courses that have a focus similar to that of Wireless Networking?",
+  "expected": "Wireless Networking",
+  "names_title": true,
+  "ranking": [
+   "Wireless Networking",
+   "Network Protocols",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 139,
+  "question": "Could you suggest courses that have a focus similar to Interaction Design?",
+  "expected": "Interaction Design",
+  "names_title": true,
+  "ranking": [
+   "Interaction Design",
+   "Algorithm Design and Analysis",
+   "Biomechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 140,
+  "question": "Could you recommend other courses that cover topics similar to those in Information Retrieval?",
+  "expected": "Information Retrieval",
+  "names_title": true,
+  "ranking": [
+   "Information Retrieval",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 141,
+  "question": "Could you suggest courses that have a focus similar to Software Testing?",
+  "expected": "Software Testing",
+  "names_title": true,
+  "ranking": [
+   "Software Testing",
+   "Computer Security",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 142,
+  "question": "Could you suggest other courses that cover topics similar to those in Control Systems Engineering?",
+  "expected": "Control Systems Engineering",
+  "names_title": true,
+  "ranking": [
+   "Control Systems Engineering",
+   "Robotics Fundamentals",
+   "Intrusion Detection for Industrial Control"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 143,
+  "question": "Could you suggest other courses that cover topics similar to those in Digital Signal Processing?",
+  "expected": "Digital Signal Processing",
+  "names_title": true,
+  "ranking": [
+   "Digital Signal Processing",
+   "Applied Cryptography",
+   "Gravitational Wave Signal Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 144,
+  "question": "Which courses cover topics related to VLSI Design?",
+  "expected": "VLSI Design",
+  "names_title": true,
+  "ranking": [
+   "Database Systems",
+   "VLSI Design",
+   "Interaction Design"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 145,
+  "question": "Which courses cover topics comparable to those in Circuit Analysis?",
+  "expected": "Circuit Analysis",
+  "names_title": true,
+  "ranking": [
+   "Circuit Analysis",
+   "Algorithm Design and Analysis",
+   "Bioinformatics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 146,
+  "question": "Which other courses cover topics related to Numerical Methods?",
+  "expected": "Numerical Methods",
+  "names_title": true,
+  "ranking": [
+   "Numerical Methods",
+   "Algorithm Design and Analysis",
+   "Computational Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 147,
+  "question": "Could you recommend courses that cover topics comparable to those in Fluid Mechanics?",
+  "expected": "Fluid Mechanics",
+  "names_title": true,
+  "ranking": [
+   "Fluid Mechanics",
+   "Biomechanics",
+   "Cancer Genomics Pipelines"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 148,
+  "question": "Could you recommend courses that share significant overlap with Biomechanics?",
+  "expected": "Biomechanics",
+  "names_title": true,
+  "ranking": [
+   "Biomechanics",
+   "Explainable Models for Clinical Decision Support",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 149,
+  "question": "Could you suggest courses that have a focus similar to that of Medical Imaging?",
+  "expected": "Medical Imaging",
+  "names_title": true,
+  "ranking": [
+   "Medical Imaging"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 150,
+  "question": "Which other courses cover topics comparable to those in Computational Physics?",
+  "expected": "Computational Physics",
+  "names_title": true,
+  "ranking": [
+   "Computational Physics",
+   "Cancer Genomics Pipelines",
+   "Cloud Computing"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 151,
+  "question": "Could you provide information on studies concerning the autonomous navigation of drones in unknown outdoor environments?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Robotics Fundamentals",
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 152,
+  "question": "Could you provide examples of research focused on making diagnosis models understandable for medical professionals?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 153,
+  "question": "What are the research projects focused on making AI recommendation systems understandable for medical professionals?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Embedded Systems",
+   "Operating Systems",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 154,
+  "question": "What machine translation studies are focused on less commonly taught languages?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Low-Resource Machine Translation",
+   "Natural Language Processing",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 155,
+  "question": "Are there any studies exploring the use of machine learning models as an alternative to B-trees?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Explainable Models for Clinical Decision Support",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 156,
+  "question": "Could you provide information on studies focusing on data lineage in the context of reproducible scientific research?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Provenance Tracking for Scientific Data",
+   "Distributed Data Management",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 157,
+  "question": "What are some research initiatives focused on haptic feedback in the context of remotely operated surgical instruments?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Autonomous Drone Navigation",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 158,
+  "question": "Can you identify any research areas focused on internet services provided by satellites in low Earth orbit?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Accessible Interfaces for Low-Vision Users",
+   "Cancer Genomics Pipelines"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 159,
+  "question": "What research studies focus on minimizing internet latency via satellite technology?",
+  "expected": "Satellite Internet Latency",
+  "names_title": true,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Federated Learning for Edge AI",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 160,
+  "question": "Could you identify any research focused on lattice-based key exchange mechanisms?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Applied Cryptography",
+   "Biomechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 161,
+  "question": "What are the research initiatives focused on the security of factory control systems?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Computer Security",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 162,
+  "question": "Could you provide information on studies focusing on screen magnification techniques designed to assist individuals with vision impairments?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Federated Learning for Edge AI",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 163,
+  "question": "What research initiatives focus on improving accessibility for individuals with blindness and low vision?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Interaction Design",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 164,
+  "question": "What virtual reality skill training research projects are available?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Virtual Reality Training Simulators",
+   "Cloud Computing",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 165,
+  "question": "Could you provide information on studies involving gesture-based control without physical contact?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Radar Gesture Recognition",
+   "Protein Folding Simulation",
+   "Intrusion Detection for Industrial Control"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 166,
+  "question": "What are some research initiatives focused on wearable technology for heart monitoring?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": true,
+  "ranking": [
+   "Wearable Heart Monitoring",
+   "Battery Health Monitoring",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 167,
+  "question": "What research studies focus on predicting battery deterioration?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Federated Learning for Edge AI",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 168,
+  "question": "Can you identify any research focused on detecting cancer-related mutations within individual genetic profiles?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Cancer Genomics Pipelines",
+   "Phishing Detection with Email Forensics",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 169,
+  "question": "What are some research initiatives focused on safeguarding qubits against decoherence?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Superconducting Qubit Error Correction",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 170,
+  "question": "What logistics research projects involve dealing with extremely large constraint sets?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Convex Optimization",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 171,
+  "question": "Could you provide examples of research that explores evolutionary algorithms in the context of black-box model optimization?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Convex Optimization",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 172,
+  "question": "Can you identify any studies focused on perovskite photovoltaic materials?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Perovskite Solar Cells",
+   "Cancer Genomics Pipelines",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 173,
+  "question": "What are some research initiatives focused on developing affordable and highly efficient solar cells?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Perovskite Solar Cells",
+   "Solar Energy Systems",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "postgres_full_text",
+  "id": 174,
+  "question": "What research initiatives focus on predicting disease spread using mobility data?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Statistical Learning for Epidemic Forecasting",
+   "Protein Folding Simulation",
+   "Distributed Data Management"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 4,
+  "question": "Which courses cover topics comparable to those in Machine Learning?",
+  "expected": "Machine Learning",
+  "names_title": true,
+  "ranking": [
+   "Deep Learning",
+   "Machine Learning",
+   "Convex Optimization"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 137,
+  "question": "Can you suggest courses that cover topics comparable to those in Network Protocols?",
+  "expected": "Network Protocols",
+  "names_title": true,
+  "ranking": [
+   "Network Protocols",
+   "Software-Defined Campus Networks",
+   "Wireless Networking"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 138,
+  "question": "Could you recommend courses that have a focus similar to that of Wireless Networking?",
+  "expected": "Wireless Networking",
+  "names_title": true,
+  "ranking": [
+   "Wireless Networking",
+   "Software-Defined Campus Networks",
+   "Network Protocols"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 139,
+  "question": "Could you suggest courses that have a focus similar to Interaction Design?",
+  "expected": "Interaction Design",
+  "names_title": true,
+  "ranking": [
+   "Interaction Design",
+   "Virtual Reality Training Simulators",
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 140,
+  "question": "Could you recommend other courses that cover topics similar to those in Information Retrieval?",
+  "expected": "Information Retrieval",
+  "names_title": true,
+  "ranking": [
+   "Information Retrieval",
+   "Natural Language Processing",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 141,
+  "question": "Could you suggest courses that have a focus similar to Software Testing?",
+  "expected": "Software Testing",
+  "names_title": true,
+  "ranking": [
+   "Software Testing",
+   "Software-Defined Campus Networks",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 142,
+  "question": "Could you suggest other courses that cover topics similar to those in Control Systems Engineering?",
+  "expected": "Control Systems Engineering",
+  "names_title": true,
+  "ranking": [
+   "Control Systems Engineering",
+   "Power Electronics",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 143,
+  "question": "Could you suggest other courses that cover topics similar to those in Digital Signal Processing?",
+  "expected": "Digital Signal Processing",
+  "names_title": true,
+  "ranking": [
+   "Digital Signal Processing",
+   "Deep Learning",
+   "Linear Algebra"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 144,
+  "question": "Which courses cover topics related to VLSI Design?",
+  "expected": "VLSI Design",
+  "names_title": true,
+  "ranking": [
+   "VLSI Design",
+   "Deep Learning",
+   "Linear Algebra"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 145,
+  "question": "Which courses cover topics comparable to those in Circuit Analysis?",
+  "expected": "Circuit Analysis",
+  "names_title": true,
+  "ranking": [
+   "Circuit Analysis",
+   "Power Electronics",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 146,
+  "question": "Which other courses cover topics related to Numerical Methods?",
+  "expected": "Numerical Methods",
+  "names_title": true,
+  "ranking": [
+   "Numerical Methods",
+   "Statistical Inference",
+   "Convex Optimization"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 147,
+  "question": "Could you recommend courses that cover topics comparable to those in Fluid Mechanics?",
+  "expected": "Fluid Mechanics",
+  "names_title": true,
+  "ranking": [
+   "Fluid Mechanics",
+   "Deep Learning",
+   "Biomechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 148,
+  "question": "Could you recommend courses that share significant overlap with Biomechanics?",
+  "expected": "Biomechanics",
+  "names_title": true,
+  "ranking": [
+   "Biomechanics",
+   "Mechatronics",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 149,
+  "question": "Could you suggest courses that have a focus similar to that of Medical Imaging?",
+  "expected": "Medical Imaging",
+  "names_title": true,
+  "ranking": [
+   "Medical Imaging",
+   "Explainable Models for Clinical Decision Support",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 150,
+  "question": "Which other courses cover topics comparable to those in Computational Physics?",
+  "expected": "Computational Physics",
+  "names_title": true,
+  "ranking": [
+   "Computational Physics",
+   "Deep Learning",
+   "Astrophysics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 151,
+  "question": "Could you provide information on studies concerning the autonomous navigation of drones in unknown outdoor environments?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Robotics Fundamentals",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 152,
+  "question": "Could you provide examples of research focused on making diagnosis models understandable for medical professionals?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Statistical Learning for Epidemic Forecasting",
+   "Statistical Inference"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 153,
+  "question": "What are the research projects focused on making AI recommendation systems understandable for medical professionals?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Surgical Robot Assistance",
+   "Statistical Learning for Epidemic Forecasting"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 154,
+  "question": "What machine translation studies are focused on less commonly taught languages?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Low-Resource Machine Translation",
+   "Natural Language Processing",
+   "Compiler Construction"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 155,
+  "question": "Are there any studies exploring the use of machine learning models as an alternative to B-trees?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Machine Learning",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 156,
+  "question": "Could you provide information on studies focusing on data lineage in the context of reproducible scientific research?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Provenance Tracking for Scientific Data",
+   "Distributed Data Management",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 157,
+  "question": "What are some research initiatives focused on haptic feedback in the context of remotely operated surgical instruments?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Virtual Reality Training Simulators",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 158,
+  "question": "Can you identify any research areas focused on internet services provided by satellites in low Earth orbit?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Embedded Systems",
+   "Cloud Computing"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 159,
+  "question": "What research studies focus on minimizing internet latency via satellite technology?",
+  "expected": "Satellite Internet Latency",
+  "names_title": true,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Network Protocols",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 160,
+  "question": "Could you identify any research focused on lattice-based key exchange mechanisms?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Database Systems",
+   "Applied Cryptography"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 161,
+  "question": "What are the research initiatives focused on the security of factory control systems?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Computer Security",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 162,
+  "question": "Could you provide information on studies focusing on screen magnification techniques designed to assist individuals with vision impairments?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Medical Imaging",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 163,
+  "question": "What research initiatives focus on improving accessibility for individuals with blindness and low vision?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Interaction Design",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 164,
+  "question": "What virtual reality skill training research projects are available?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Virtual Reality Training Simulators",
+   "Interaction Design",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 165,
+  "question": "Could you provide information on studies involving gesture-based control without physical contact?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Radar Gesture Recognition",
+   "Surgical Robot Assistance",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 166,
+  "question": "What are some research initiatives focused on wearable technology for heart monitoring?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": true,
+  "ranking": [
+   "Wearable Heart Monitoring",
+   "Battery Health Monitoring",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 167,
+  "question": "What research studies focus on predicting battery deterioration?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Smart Grid Load Forecasting",
+   "Statistical Inference"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 168,
+  "question": "Can you identify any research focused on detecting cancer-related mutations within individual genetic profiles?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Cancer Genomics Pipelines",
+   "Provenance Tracking for Scientific Data",
+   "Bioinformatics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 169,
+  "question": "What are some research initiatives focused on safeguarding qubits against decoherence?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Superconducting Qubit Error Correction",
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Mechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 170,
+  "question": "What logistics research projects involve dealing with extremely large constraint sets?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Algorithm Design and Analysis",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 171,
+  "question": "Could you provide examples of research that explores evolutionary algorithms in the context of black-box model optimization?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Algorithm Design and Analysis",
+   "Convex Optimization"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 172,
+  "question": "Can you identify any studies focused on perovskite photovoltaic materials?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Perovskite Solar Cells",
+   "Solar Energy Systems",
+   "Solid State Physics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 173,
+  "question": "What are some research initiatives focused on developing affordable and highly efficient solar cells?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Solar Energy Systems",
+   "Perovskite Solar Cells",
+   "Power Electronics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "reworded",
+  "search": "embeddings",
+  "id": 174,
+  "question": "What research initiatives focus on predicting disease spread using mobility data?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Statistical Learning for Epidemic Forecasting",
+   "Statistical Inference",
+   "Distributed Data Management"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 1,
+  "question": "Which course teaches how to keep records in tables, make commits atomic and make lookups fast?",
+  "expected": "Database Systems",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Provenance Tracking for Scientific Data",
+   "Speech Enhancement in Noisy Environments"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 2,
+  "question": "Which course covers teaching software to spot patterns from labelled and unlabelled examples?",
+  "expected": "Machine Learning",
+  "names_title": false,
+  "ranking": [
+   "Computer Security",
+   "Network Protocols",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 3,
+  "question": "Which course explains how self-driving machines move their joints, perceive their surroundings and find their way?",
+  "expected": "Robotics Fundamentals",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Biomechanics",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 4,
+  "question": "Which course goes into many-layered brain-inspired models, attention architectures and graphics-card acceleration?",
+  "expected": "Deep Learning",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 5,
+  "question": "Which course is about keeping copies of information in sync on many machines and getting servers to agree?",
+  "expected": "Distributed Data Management",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Information Retrieval",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 6,
+  "question": "Which course explains the rules computers follow to exchange packets over the internet and avoid traffic jams?",
+  "expected": "Network Protocols",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Satellite Internet Latency",
+   "Cloud Computing"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 7,
+  "question": "Which course covers how phones connect through radio towers and hotspots?",
+  "expected": "Wireless Networking",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 8,
+  "question": "Which course teaches defending programs against hackers and viruses?",
+  "expected": "Computer Security",
+  "names_title": false,
+  "ranking": [
+   "Algorithm Design and Analysis",
+   "Large-Scale Linear Programming",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 9,
+  "question": "Which course teaches how to scramble messages so only the intended reader can unlock them?",
+  "expected": "Applied Cryptography",
+  "names_title": false,
+  "ranking": [],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 10,
+  "question": "Which course is about making apps easy and pleasant for people to operate?",
+  "expected": "Interaction Design",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Autonomous Drone Navigation",
+   "Embedded Systems"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 11,
+  "question": "Which course covers renting remote servers on demand and scaling them automatically?",
+  "expected": "Cloud Computing",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Smart Grid Load Forecasting"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 12,
+  "question": "Which course teaches software to understand human speech and writing, such as telling whether a review is positive?",
+  "expected": "Natural Language Processing",
+  "names_title": false,
+  "ranking": [
+   "Speech Enhancement in Noisy Environments",
+   "Computer Security",
+   "Learned Index Structures"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 13,
+  "question": "Which course explains how web lookup tools find the most useful pages and put them in order?",
+  "expected": "Information Retrieval",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Gradient-Free Optimization",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 14,
+  "question": "Which course teaches efficient step-by-step procedures for solving computational problems and measuring their running time?",
+  "expected": "Algorithm Design and Analysis",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Numerical Methods",
+   "Cloud Computing"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 15,
+  "question": "Which course explains the software layer that shares a computer's CPU and RAM between running programs?",
+  "expected": "Operating Systems",
+  "names_title": false,
+  "ranking": [
+   "Computer Security",
+   "Software-Defined Campus Networks",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 16,
+  "question": "Which course teaches checking that code works correctly by writing automatic checks?",
+  "expected": "Software Testing",
+  "names_title": false,
+  "ranking": [
+   "Compiler Construction",
+   "Superconducting Qubit Error Correction"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 17,
+  "question": "Which course shows how to turn source programs into machine instructions?",
+  "expected": "Compiler Construction",
+  "names_title": false,
+  "ranking": [
+   "Algorithm Design and Analysis",
+   "Explainable Models for Clinical Decision Support",
+   "Large-Scale Linear Programming"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 18,
+  "question": "Which course teaches how to regulate machines automatically so that they settle smoothly at a target value?",
+  "expected": "Control Systems Engineering",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Learned Index Structures",
+   "Linear Algebra"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 19,
+  "question": "Which course covers cleaning up audio waveforms and breaking them into frequencies on a computer?",
+  "expected": "Digital Signal Processing",
+  "names_title": false,
+  "ranking": [
+   "Cloud Computing",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 20,
+  "question": "Which course is about how electric and magnetic fields travel through space and cables?",
+  "expected": "Electromagnetics",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Control Systems Engineering",
+   "Linear Algebra"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 21,
+  "question": "Which course teaches programming tiny chips inside appliances that must respond instantly and save battery?",
+  "expected": "Embedded Systems",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Algorithm Design and Analysis",
+   "Large-Scale Linear Programming"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 22,
+  "question": "Which course teaches creating integrated circuits with billions of transistors?",
+  "expected": "VLSI Design",
+  "names_title": false,
+  "ranking": [
+   "Software Testing",
+   "Circuit Analysis",
+   "Mechatronics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 23,
+  "question": "Which course teaches calculating currents and voltages in electrical networks of resistors and capacitors?",
+  "expected": "Circuit Analysis",
+  "names_title": false,
+  "ranking": [
+   "Network Protocols",
+   "Software-Defined Campus Networks",
+   "Wireless Networking"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 24,
+  "question": "Which course covers semiconductor devices that turn direct current into alternating current and step voltages up or down?",
+  "expected": "Power Electronics",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Provenance Tracking for Scientific Data",
+   "Radar Gesture Recognition"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 25,
+  "question": "Which course teaches working with grids of numbers, solving simultaneous equations and finding characteristic directions?",
+  "expected": "Linear Algebra",
+  "names_title": false,
+  "ranking": [
+   "Numerical Methods",
+   "Smart Grid Load Forecasting",
+   "Electromagnetics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 26,
+  "question": "Which course covers counting arrangements, sets and rigorous reasoning for computer scientists?",
+  "expected": "Discrete Mathematics",
+  "names_title": false,
+  "ranking": [
+   "Cloud Computing",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 27,
+  "question": "Which course teaches the mathematics of chance and uncertain outcomes?",
+  "expected": "Probability Theory",
+  "names_title": false,
+  "ranking": [
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 28,
+  "question": "Which course teaches drawing conclusions about a population from a sample of data?",
+  "expected": "Statistical Inference",
+  "names_title": false,
+  "ranking": [
+   "Distributed Data Management",
+   "Cancer Genomics Pipelines",
+   "Digital Signal Processing"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 29,
+  "question": "Which course teaches approximating answers to maths problems with algorithms when exact formulas are impractical?",
+  "expected": "Numerical Methods",
+  "names_title": false,
+  "ranking": [
+   "Algorithm Design and Analysis",
+   "Autonomous Drone Navigation",
+   "Convex Optimization"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 30,
+  "question": "Which course covers finding the best solution to bowl-shaped minimisation problems?",
+  "expected": "Convex Optimization",
+  "names_title": false,
+  "ranking": [
+   "Computational Physics",
+   "Large-Scale Linear Programming",
+   "Numerical Methods"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 31,
+  "question": "Which course studies temperature and work, and how fridges and car motors turn fuel into motion?",
+  "expected": "Thermodynamics",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Power Electronics",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 32,
+  "question": "Which course covers turning sunlight into electricity and hot water for homes?",
+  "expected": "Solar Energy Systems",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Smart Grid Load Forecasting"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 33,
+  "question": "Which course explains how water and air move, swirl and push on surfaces?",
+  "expected": "Fluid Mechanics",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Superconducting Qubit Error Correction"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 34,
+  "question": "Which course combines electronics, motors and programming to build smart machines?",
+  "expected": "Mechatronics",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Power Electronics",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 35,
+  "question": "Which course studies how the human body walks and moves, and how artificial limbs are built?",
+  "expected": "Biomechanics",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 36,
+  "question": "Which course explains how hospital scanners see inside the body?",
+  "expected": "Medical Imaging",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Statistical Learning for Epidemic Forecasting"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 37,
+  "question": "Which course teaches using software to compare DNA and trace evolutionary relationships between species?",
+  "expected": "Bioinformatics",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Cancer Genomics Pipelines",
+   "Computer Security"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 38,
+  "question": "Which course covers the physics of atoms and subatomic particles behaving probabilistically?",
+  "expected": "Quantum Mechanics",
+  "names_title": false,
+  "ranking": [
+   "Computational Physics",
+   "Medical Imaging",
+   "Protein Folding Simulation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 39,
+  "question": "Which course explains why some materials conduct electricity and others insulate?",
+  "expected": "Solid State Physics",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Explainable Models for Clinical Decision Support",
+   "Perovskite Solar Cells"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 40,
+  "question": "Which course teaches writing programs that mimic natural phenomena with random sampling and particle motion?",
+  "expected": "Computational Physics",
+  "names_title": false,
+  "ranking": [
+   "Algorithm Design and Analysis",
+   "Cancer Genomics Pipelines",
+   "Digital Signal Processing"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 41,
+  "question": "Which course is about stars, the origin of the universe and black holes?",
+  "expected": "Astrophysics",
+  "names_title": false,
+  "ranking": [
+   "Gravitational Wave Signal Analysis",
+   "Gradient-Free Optimization",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 42,
+  "question": "Which project lets phones and sensors jointly build a shared predictor without sending their raw information to a central server?",
+  "expected": "Federated Learning for Edge AI",
+  "names_title": false,
+  "ranking": [
+   "Biomechanics",
+   "Explainable Models for Clinical Decision Support",
+   "Information Retrieval"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 43,
+  "question": "Which project makes questions asked of many different storage engines run faster by picking cheaper ways to execute them?",
+  "expected": "Query Optimization in Distributed Databases",
+  "names_title": false,
+  "ranking": [
+   "Control Systems Engineering",
+   "Information Retrieval",
+   "Learned Index Structures"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 44,
+  "question": "Which project teaches flying robots to steer themselves through unfamiliar countryside?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Robotics Fundamentals",
+   "Soft Robotic Grippers",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 45,
+  "question": "Which project makes AI suggestions in hospitals understandable to doctors?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Statistical Learning for Epidemic Forecasting"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 46,
+  "question": "Which project converts sentences between rarely spoken tongues where few bilingual documents exist?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Power Electronics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 47,
+  "question": "Which project uses AI to guess where an entry sits in an ordered file instead of the usual lookup scheme?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Federated Learning for Edge AI",
+   "Gradient-Free Optimization",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 48,
+  "question": "Which project keeps a history of where every file came from so experiments can be checked and repeated?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Compiler Construction",
+   "Operating Systems"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 49,
+  "question": "Which project builds squishy air-powered mechanical hands that pick up delicate food without crushing it?",
+  "expected": "Soft Robotic Grippers",
+  "names_title": false,
+  "ranking": [
+   "Biomechanics",
+   "Embedded Systems",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 50,
+  "question": "Which project lets doctors operate remotely through keyhole incisions while feeling touch through the tools?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Embedded Systems",
+   "Operating Systems"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 51,
+  "question": "Which project manages a college's internet equipment from a single controller to avoid jams?",
+  "expected": "Software-Defined Campus Networks",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Control Systems Engineering",
+   "Satellite Internet Latency"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 52,
+  "question": "Which project makes web access from space-based providers like Starlink less sluggish?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Computer Security",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 53,
+  "question": "Which project spots scam messages that trick people into handing over passwords?",
+  "expected": "Phishing Detection with Email Forensics",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Radar Gesture Recognition"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 54,
+  "question": "Which project prepares secure communication for the day new kinds of machines can break today's ciphers?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Computer Security",
+   "Explainable Models for Clinical Decision Support",
+   "Low-Resource Machine Translation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 55,
+  "question": "Which project watches plant machinery networks for hackers trying to cause physical damage?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Computational Physics",
+   "Network Protocols",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 56,
+  "question": "Which project helps partially sighted computer owners read their displays?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Cloud Computing",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 57,
+  "question": "Which project uses 3D goggles to teach practical jobs so staff remember them longer?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Low-Resource Machine Translation",
+   "Protein Folding Simulation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 58,
+  "question": "Which project cleans up voice audio captured in loud places?",
+  "expected": "Speech Enhancement in Noisy Environments",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 59,
+  "question": "Which project lets you operate gadgets by moving your fingers in the air?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Embedded Systems",
+   "Operating Systems"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 60,
+  "question": "Which project uses smartwatches to catch an abnormal pulse as it happens?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Low-Resource Machine Translation",
+   "Protein Folding Simulation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 61,
+  "question": "Which project looks for tiny ripples in spacetime produced when collapsed stars collide?",
+  "expected": "Gravitational Wave Signal Analysis",
+  "names_title": false,
+  "ranking": [],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 62,
+  "question": "Which project estimates how much power a city will need tomorrow so utilities can avoid outages?",
+  "expected": "Smart Grid Load Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Embedded Systems",
+   "Power Electronics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 63,
+  "question": "Which project works out how long a car's rechargeable cells will last?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Perovskite Solar Cells",
+   "Solar Energy Systems"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 64,
+  "question": "Which project computes how biological chains of molecules twist into their final form?",
+  "expected": "Protein Folding Simulation",
+  "names_title": false,
+  "ranking": [
+   "Cloud Computing",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 65,
+  "question": "Which project finds DNA changes that cause malignant growths in individual people?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Numerical Methods"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 66,
+  "question": "Which project keeps a quantum computer's memory bits from losing information?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Algorithms for Chemistry",
+   "Quantum Mechanics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 67,
+  "question": "Which project runs on next-generation computers to calculate how stable chemical compounds are?",
+  "expected": "Quantum Algorithms for Chemistry",
+  "names_title": false,
+  "ranking": [
+   "Cloud Computing",
+   "Compiler Construction",
+   "Computational Physics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 68,
+  "question": "Which project plans flight staff rosters and deliveries with enormous optimisation models?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Computational Physics",
+   "Computer Security"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 69,
+  "question": "Which project improves opaque programs by trial and error inspired by natural selection?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Algorithm Design and Analysis",
+   "Large-Scale Linear Programming",
+   "Natural Language Processing"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 70,
+  "question": "Which project studies how gusts strain the rotors of power generators anchored in the ocean?",
+  "expected": "Offshore Wind Turbine Aerodynamics",
+  "names_title": false,
+  "ranking": [
+   "Compiler Construction",
+   "Embedded Systems",
+   "Federated Learning for Edge AI"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 71,
+  "question": "Which project makes cheaper crystals that turn sunlight into electricity more effectively?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Smart Grid Load Forecasting",
+   "Solid State Physics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "postgres_full_text",
+  "id": 72,
+  "question": "Which project predicts where the flu will go next from people's movement patterns?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Learned Index Structures",
+   "Protein Folding Simulation"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 1,
+  "question": "Which course teaches how to keep records in tables, make commits atomic and make lookups fast?",
+  "expected": "Database Systems",
+  "names_title": false,
+  "ranking": [
+   "Database Systems",
+   "Learned Index Structures",
+   "Provenance Tracking for Scientific Data"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 2,
+  "question": "Which course covers teaching software to spot patterns from labelled and unlabelled examples?",
+  "expected": "Machine Learning",
+  "names_title": false,
+  "ranking": [
+   "Machine Learning",
+   "Provenance Tracking for Scientific Data",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 3,
+  "question": "Which course explains how self-driving machines move their joints, perceive their surroundings and find their way?",
+  "expected": "Robotics Fundamentals",
+  "names_title": false,
+  "ranking": [
+   "Robotics Fundamentals",
+   "Biomechanics",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 4,
+  "question": "Which course goes into many-layered brain-inspired models, attention architectures and graphics-card acceleration?",
+  "expected": "Deep Learning",
+  "names_title": false,
+  "ranking": [
+   "Deep Learning",
+   "Virtual Reality Training Simulators",
+   "Machine Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 5,
+  "question": "Which course is about keeping copies of information in sync on many machines and getting servers to agree?",
+  "expected": "Distributed Data Management",
+  "names_title": false,
+  "ranking": [
+   "Distributed Data Management",
+   "Software-Defined Campus Networks",
+   "Operating Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 6,
+  "question": "Which course explains the rules computers follow to exchange packets over the internet and avoid traffic jams?",
+  "expected": "Network Protocols",
+  "names_title": false,
+  "ranking": [
+   "Network Protocols",
+   "Software-Defined Campus Networks",
+   "Applied Cryptography"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 7,
+  "question": "Which course covers how phones connect through radio towers and hotspots?",
+  "expected": "Wireless Networking",
+  "names_title": false,
+  "ranking": [
+   "Wireless Networking",
+   "Electromagnetics",
+   "Software-Defined Campus Networks"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 8,
+  "question": "Which course teaches defending programs against hackers and viruses?",
+  "expected": "Computer Security",
+  "names_title": false,
+  "ranking": [
+   "Computer Security",
+   "Intrusion Detection for Industrial Control",
+   "Operating Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 9,
+  "question": "Which course teaches how to scramble messages so only the intended reader can unlock them?",
+  "expected": "Applied Cryptography",
+  "names_title": false,
+  "ranking": [
+   "Applied Cryptography",
+   "Computer Security",
+   "Probability Theory"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 10,
+  "question": "Which course is about making apps easy and pleasant for people to operate?",
+  "expected": "Interaction Design",
+  "names_title": false,
+  "ranking": [
+   "Interaction Design",
+   "Accessible Interfaces for Low-Vision Users",
+   "Virtual Reality Training Simulators"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 11,
+  "question": "Which course covers renting remote servers on demand and scaling them automatically?",
+  "expected": "Cloud Computing",
+  "names_title": false,
+  "ranking": [
+   "Software-Defined Campus Networks",
+   "Cloud Computing",
+   "Large-Scale Linear Programming"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 12,
+  "question": "Which course teaches software to understand human speech and writing, such as telling whether a review is positive?",
+  "expected": "Natural Language Processing",
+  "names_title": false,
+  "ranking": [
+   "Natural Language Processing",
+   "Compiler Construction",
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 13,
+  "question": "Which course explains how web lookup tools find the most useful pages and put them in order?",
+  "expected": "Information Retrieval",
+  "names_title": false,
+  "ranking": [
+   "Information Retrieval",
+   "Algorithm Design and Analysis",
+   "Learned Index Structures"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 14,
+  "question": "Which course teaches efficient step-by-step procedures for solving computational problems and measuring their running time?",
+  "expected": "Algorithm Design and Analysis",
+  "names_title": false,
+  "ranking": [
+   "Numerical Methods",
+   "Algorithm Design and Analysis",
+   "Computational Physics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 15,
+  "question": "Which course explains the software layer that shares a computer's CPU and RAM between running programs?",
+  "expected": "Operating Systems",
+  "names_title": false,
+  "ranking": [
+   "Operating Systems",
+   "Computer Security",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 16,
+  "question": "Which course teaches checking that code works correctly by writing automatic checks?",
+  "expected": "Software Testing",
+  "names_title": false,
+  "ranking": [
+   "Compiler Construction",
+   "Discrete Mathematics",
+   "Software Testing"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 17,
+  "question": "Which course shows how to turn source programs into machine instructions?",
+  "expected": "Compiler Construction",
+  "names_title": false,
+  "ranking": [
+   "Compiler Construction",
+   "Operating Systems",
+   "Computer Security"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 18,
+  "question": "Which course teaches how to regulate machines automatically so that they settle smoothly at a target value?",
+  "expected": "Control Systems Engineering",
+  "names_title": false,
+  "ranking": [
+   "Thermodynamics",
+   "Machine Learning",
+   "Control Systems Engineering"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 19,
+  "question": "Which course covers cleaning up audio waveforms and breaking them into frequencies on a computer?",
+  "expected": "Digital Signal Processing",
+  "names_title": false,
+  "ranking": [
+   "Digital Signal Processing",
+   "Speech Enhancement in Noisy Environments",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 20,
+  "question": "Which course is about how electric and magnetic fields travel through space and cables?",
+  "expected": "Electromagnetics",
+  "names_title": false,
+  "ranking": [
+   "Electromagnetics",
+   "Astrophysics",
+   "Power Electronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 21,
+  "question": "Which course teaches programming tiny chips inside appliances that must respond instantly and save battery?",
+  "expected": "Embedded Systems",
+  "names_title": false,
+  "ranking": [
+   "Mechatronics",
+   "Power Electronics",
+   "Embedded Systems"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 22,
+  "question": "Which course teaches creating integrated circuits with billions of transistors?",
+  "expected": "VLSI Design",
+  "names_title": false,
+  "ranking": [
+   "VLSI Design",
+   "Power Electronics",
+   "Numerical Methods"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 23,
+  "question": "Which course teaches calculating currents and voltages in electrical networks of resistors and capacitors?",
+  "expected": "Circuit Analysis",
+  "names_title": false,
+  "ranking": [
+   "Circuit Analysis",
+   "Numerical Methods",
+   "Electromagnetics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 24,
+  "question": "Which course covers semiconductor devices that turn direct current into alternating current and step voltages up or down?",
+  "expected": "Power Electronics",
+  "names_title": false,
+  "ranking": [
+   "Power Electronics",
+   "Solar Energy Systems",
+   "Circuit Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 25,
+  "question": "Which course teaches working with grids of numbers, solving simultaneous equations and finding characteristic directions?",
+  "expected": "Linear Algebra",
+  "names_title": false,
+  "ranking": [
+   "Discrete Mathematics",
+   "Numerical Methods",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 26,
+  "question": "Which course covers counting arrangements, sets and rigorous reasoning for computer scientists?",
+  "expected": "Discrete Mathematics",
+  "names_title": false,
+  "ranking": [
+   "Discrete Mathematics",
+   "Algorithm Design and Analysis",
+   "Statistical Inference"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 27,
+  "question": "Which course teaches the mathematics of chance and uncertain outcomes?",
+  "expected": "Probability Theory",
+  "names_title": false,
+  "ranking": [
+   "Probability Theory",
+   "Statistical Inference",
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 28,
+  "question": "Which course teaches drawing conclusions about a population from a sample of data?",
+  "expected": "Statistical Inference",
+  "names_title": false,
+  "ranking": [
+   "Statistical Inference",
+   "Discrete Mathematics",
+   "Provenance Tracking for Scientific Data"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 29,
+  "question": "Which course teaches approximating answers to maths problems with algorithms when exact formulas are impractical?",
+  "expected": "Numerical Methods",
+  "names_title": false,
+  "ranking": [
+   "Numerical Methods",
+   "Algorithm Design and Analysis",
+   "Discrete Mathematics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 30,
+  "question": "Which course covers finding the best solution to bowl-shaped minimisation problems?",
+  "expected": "Convex Optimization",
+  "names_title": false,
+  "ranking": [
+   "Convex Optimization",
+   "Numerical Methods",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 31,
+  "question": "Which course studies temperature and work, and how fridges and car motors turn fuel into motion?",
+  "expected": "Thermodynamics",
+  "names_title": false,
+  "ranking": [
+   "Thermodynamics",
+   "Power Electronics",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 32,
+  "question": "Which course covers turning sunlight into electricity and hot water for homes?",
+  "expected": "Solar Energy Systems",
+  "names_title": false,
+  "ranking": [
+   "Solar Energy Systems",
+   "Power Electronics",
+   "Thermodynamics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 33,
+  "question": "Which course explains how water and air move, swirl and push on surfaces?",
+  "expected": "Fluid Mechanics",
+  "names_title": false,
+  "ranking": [
+   "Fluid Mechanics",
+   "Astrophysics",
+   "Offshore Wind Turbine Aerodynamics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 34,
+  "question": "Which course combines electronics, motors and programming to build smart machines?",
+  "expected": "Mechatronics",
+  "names_title": false,
+  "ranking": [
+   "Mechatronics",
+   "Power Electronics",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 35,
+  "question": "Which course studies how the human body walks and moves, and how artificial limbs are built?",
+  "expected": "Biomechanics",
+  "names_title": false,
+  "ranking": [
+   "Biomechanics",
+   "Robotics Fundamentals",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 36,
+  "question": "Which course explains how hospital scanners see inside the body?",
+  "expected": "Medical Imaging",
+  "names_title": false,
+  "ranking": [
+   "Medical Imaging",
+   "Explainable Models for Clinical Decision Support",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 37,
+  "question": "Which course teaches using software to compare DNA and trace evolutionary relationships between species?",
+  "expected": "Bioinformatics",
+  "names_title": false,
+  "ranking": [
+   "Bioinformatics",
+   "Provenance Tracking for Scientific Data",
+   "Numerical Methods"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 38,
+  "question": "Which course covers the physics of atoms and subatomic particles behaving probabilistically?",
+  "expected": "Quantum Mechanics",
+  "names_title": false,
+  "ranking": [
+   "Quantum Mechanics",
+   "Computational Physics",
+   "Quantum Algorithms for Chemistry"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 39,
+  "question": "Which course explains why some materials conduct electricity and others insulate?",
+  "expected": "Solid State Physics",
+  "names_title": false,
+  "ranking": [
+   "Electromagnetics",
+   "Solid State Physics",
+   "Thermodynamics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 40,
+  "question": "Which course teaches writing programs that mimic natural phenomena with random sampling and particle motion?",
+  "expected": "Computational Physics",
+  "names_title": false,
+  "ranking": [
+   "Probability Theory",
+   "Computational Physics",
+   "Astrophysics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 41,
+  "question": "Which course is about stars, the origin of the universe and black holes?",
+  "expected": "Astrophysics",
+  "names_title": false,
+  "ranking": [
+   "Astrophysics",
+   "Gravitational Wave Signal Analysis",
+   "Electromagnetics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 42,
+  "question": "Which project lets phones and sensors jointly build a shared predictor without sending their raw information to a central server?",
+  "expected": "Federated Learning for Edge AI",
+  "names_title": false,
+  "ranking": [
+   "Wireless Networking",
+   "Federated Learning for Edge AI",
+   "Distributed Data Management"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 43,
+  "question": "Which project makes questions asked of many different storage engines run faster by picking cheaper ways to execute them?",
+  "expected": "Query Optimization in Distributed Databases",
+  "names_title": false,
+  "ranking": [
+   "Operating Systems",
+   "Database Systems",
+   "Query Optimization in Distributed Databases"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 44,
+  "question": "Which project teaches flying robots to steer themselves through unfamiliar countryside?",
+  "expected": "Autonomous Drone Navigation",
+  "names_title": false,
+  "ranking": [
+   "Autonomous Drone Navigation",
+   "Robotics Fundamentals",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 45,
+  "question": "Which project makes AI suggestions in hospitals understandable to doctors?",
+  "expected": "Explainable Models for Clinical Decision Support",
+  "names_title": false,
+  "ranking": [
+   "Explainable Models for Clinical Decision Support",
+   "Statistical Learning for Epidemic Forecasting",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 46,
+  "question": "Which project converts sentences between rarely spoken tongues where few bilingual documents exist?",
+  "expected": "Low-Resource Machine Translation",
+  "names_title": false,
+  "ranking": [
+   "Low-Resource Machine Translation",
+   "Natural Language Processing",
+   "Compiler Construction"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 47,
+  "question": "Which project uses AI to guess where an entry sits in an ordered file instead of the usual lookup scheme?",
+  "expected": "Learned Index Structures",
+  "names_title": false,
+  "ranking": [
+   "Learned Index Structures",
+   "Information Retrieval",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 48,
+  "question": "Which project keeps a history of where every file came from so experiments can be checked and repeated?",
+  "expected": "Provenance Tracking for Scientific Data",
+  "names_title": false,
+  "ranking": [
+   "Provenance Tracking for Scientific Data",
+   "Learned Index Structures",
+   "Cancer Genomics Pipelines"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 49,
+  "question": "Which project builds squishy air-powered mechanical hands that pick up delicate food without crushing it?",
+  "expected": "Soft Robotic Grippers",
+  "names_title": false,
+  "ranking": [
+   "Soft Robotic Grippers",
+   "Mechatronics",
+   "Surgical Robot Assistance"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 50,
+  "question": "Which project lets doctors operate remotely through keyhole incisions while feeling touch through the tools?",
+  "expected": "Surgical Robot Assistance",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Interaction Design",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 51,
+  "question": "Which project manages a college's internet equipment from a single controller to avoid jams?",
+  "expected": "Software-Defined Campus Networks",
+  "names_title": false,
+  "ranking": [
+   "Software-Defined Campus Networks",
+   "Wireless Networking",
+   "Embedded Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 52,
+  "question": "Which project makes web access from space-based providers like Starlink less sluggish?",
+  "expected": "Satellite Internet Latency",
+  "names_title": false,
+  "ranking": [
+   "Satellite Internet Latency",
+   "Software-Defined Campus Networks",
+   "Database Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 53,
+  "question": "Which project spots scam messages that trick people into handing over passwords?",
+  "expected": "Phishing Detection with Email Forensics",
+  "names_title": false,
+  "ranking": [
+   "Phishing Detection with Email Forensics",
+   "Computer Security",
+   "Intrusion Detection for Industrial Control"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 54,
+  "question": "Which project prepares secure communication for the day new kinds of machines can break today's ciphers?",
+  "expected": "Post-Quantum Cryptographic Protocols",
+  "names_title": false,
+  "ranking": [
+   "Applied Cryptography",
+   "Computer Security",
+   "Post-Quantum Cryptographic Protocols"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 55,
+  "question": "Which project watches plant machinery networks for hackers trying to cause physical damage?",
+  "expected": "Intrusion Detection for Industrial Control",
+  "names_title": false,
+  "ranking": [
+   "Intrusion Detection for Industrial Control",
+   "Embedded Systems",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 56,
+  "question": "Which project helps partially sighted computer owners read their displays?",
+  "expected": "Accessible Interfaces for Low-Vision Users",
+  "names_title": false,
+  "ranking": [
+   "Accessible Interfaces for Low-Vision Users",
+   "Interaction Design",
+   "Medical Imaging"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 57,
+  "question": "Which project uses 3D goggles to teach practical jobs so staff remember them longer?",
+  "expected": "Virtual Reality Training Simulators",
+  "names_title": false,
+  "ranking": [
+   "Virtual Reality Training Simulators",
+   "Accessible Interfaces for Low-Vision Users",
+   "Deep Learning"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 58,
+  "question": "Which project cleans up voice audio captured in loud places?",
+  "expected": "Speech Enhancement in Noisy Environments",
+  "names_title": false,
+  "ranking": [
+   "Speech Enhancement in Noisy Environments",
+   "Digital Signal Processing",
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 59,
+  "question": "Which project lets you operate gadgets by moving your fingers in the air?",
+  "expected": "Radar Gesture Recognition",
+  "names_title": false,
+  "ranking": [
+   "Surgical Robot Assistance",
+   "Mechatronics",
+   "Soft Robotic Grippers"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 60,
+  "question": "Which project uses smartwatches to catch an abnormal pulse as it happens?",
+  "expected": "Wearable Heart Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Wearable Heart Monitoring",
+   "Surgical Robot Assistance",
+   "Mechatronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 61,
+  "question": "Which project looks for tiny ripples in spacetime produced when collapsed stars collide?",
+  "expected": "Gravitational Wave Signal Analysis",
+  "names_title": false,
+  "ranking": [
+   "Gravitational Wave Signal Analysis",
+   "Astrophysics",
+   "Provenance Tracking for Scientific Data"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 62,
+  "question": "Which project estimates how much power a city will need tomorrow so utilities can avoid outages?",
+  "expected": "Smart Grid Load Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Smart Grid Load Forecasting",
+   "Power Electronics",
+   "Solar Energy Systems"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 63,
+  "question": "Which project works out how long a car's rechargeable cells will last?",
+  "expected": "Battery Health Monitoring",
+  "names_title": false,
+  "ranking": [
+   "Battery Health Monitoring",
+   "Thermodynamics",
+   "Power Electronics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 64,
+  "question": "Which project computes how biological chains of molecules twist into their final form?",
+  "expected": "Protein Folding Simulation",
+  "names_title": false,
+  "ranking": [
+   "Protein Folding Simulation",
+   "Computational Physics",
+   "Quantum Algorithms for Chemistry"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 65,
+  "question": "Which project finds DNA changes that cause malignant growths in individual people?",
+  "expected": "Cancer Genomics Pipelines",
+  "names_title": false,
+  "ranking": [
+   "Cancer Genomics Pipelines",
+   "Provenance Tracking for Scientific Data",
+   "Bioinformatics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 66,
+  "question": "Which project keeps a quantum computer's memory bits from losing information?",
+  "expected": "Superconducting Qubit Error Correction",
+  "names_title": false,
+  "ranking": [
+   "Superconducting Qubit Error Correction",
+   "Post-Quantum Cryptographic Protocols",
+   "Quantum Mechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 67,
+  "question": "Which project runs on next-generation computers to calculate how stable chemical compounds are?",
+  "expected": "Quantum Algorithms for Chemistry",
+  "names_title": false,
+  "ranking": [
+   "Quantum Algorithms for Chemistry",
+   "Computational Physics",
+   "Numerical Methods"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 68,
+  "question": "Which project plans flight staff rosters and deliveries with enormous optimisation models?",
+  "expected": "Large-Scale Linear Programming",
+  "names_title": false,
+  "ranking": [
+   "Large-Scale Linear Programming",
+   "Gradient-Free Optimization",
+   "Algorithm Design and Analysis"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 69,
+  "question": "Which project improves opaque programs by trial and error inspired by natural selection?",
+  "expected": "Gradient-Free Optimization",
+  "names_title": false,
+  "ranking": [
+   "Gradient-Free Optimization",
+   "Federated Learning for Edge AI",
+   "Interaction Design"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 70,
+  "question": "Which project studies how gusts strain the rotors of power generators anchored in the ocean?",
+  "expected": "Offshore Wind Turbine Aerodynamics",
+  "names_title": false,
+  "ranking": [
+   "Offshore Wind Turbine Aerodynamics",
+   "Power Electronics",
+   "Fluid Mechanics"
+  ],
+  "hit_at_1": true
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 71,
+  "question": "Which project makes cheaper crystals that turn sunlight into electricity more effectively?",
+  "expected": "Perovskite Solar Cells",
+  "names_title": false,
+  "ranking": [
+   "Solar Energy Systems",
+   "Perovskite Solar Cells",
+   "Power Electronics"
+  ],
+  "hit_at_1": false
+ },
+ {
+  "set": "no_shared_words",
+  "search": "embeddings",
+  "id": 72,
+  "question": "Which project predicts where the flu will go next from people's movement patterns?",
+  "expected": "Statistical Learning for Epidemic Forecasting",
+  "names_title": false,
+  "ranking": [
+   "Statistical Learning for Epidemic Forecasting",
+   "Statistical Inference",
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "hit_at_1": true
+ }
+]

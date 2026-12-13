@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Rule-Based Question Routing over Replicated Relational, Graph and Vector Stores: An Empirical Study"
+type: software
+authors:
+  - family-names: Yusuff
+    given-names: Akinboye
+    affiliation: "Department of Computer Science, North Dakota State University"
+repository-code: "https://github.com/akinboye/adaptive-qa-routing"
+license: MIT
+date-released: "2026-12-12"
+keywords:
+  - natural-language interfaces to databases
+  - query routing
+  - polystore
+  - knowledge graphs
+  - vector databases

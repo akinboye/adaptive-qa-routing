@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="475.2pt" height="176.4pt" viewBox="0 0 475.2 176.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T23:55:05.863376</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 176.4 
+L 475.2 176.4 
+L 475.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.72 88.56 
+L 76.32 88.56 
+Q 86.4 88.56 86.4 78.48 
+L 86.4 68.4 
+Q 86.4 58.32 76.32 58.32 
+L 18.72 58.32 
+Q 8.64 58.32 8.64 68.4 
+L 8.64 78.48 
+Q 8.64 88.56 18.72 88.56 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #2a9d8f; stroke: #2a9d8f; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 113.76 88.56 
+L 171.36 88.56 
+Q 181.44 88.56 181.44 78.48 
+L 181.44 68.4 
+Q 181.44 58.32 171.36 58.32 
+L 113.76 58.32 
+Q 103.68 58.32 103.68 68.4 
+L 103.68 78.48 
+Q 103.68 88.56 113.76 88.56 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #2a9d8f; stroke: #2a9d8f; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 208.8 88.56 
+L 266.4 88.56 
+Q 276.48 88.56 276.48 78.48 
+L 276.48 68.4 
+Q 276.48 58.32 266.4 58.32 
+L 208.8 58.32 
+Q 198.72 58.32 198.72 68.4 
+L 198.72 78.48 
+Q 198.72 88.56 208.8 88.56 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #2a9d8f; stroke: #2a9d8f; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 303.84 88.56 
+L 361.44 88.56 
+Q 371.52 88.56 371.52 78.48 
+L 371.52 68.4 
+Q 371.52 58.32 361.44 58.32 
+L 303.84 58.32 
+Q 293.76 58.32 293.76 68.4 
+L 293.76 78.48 
+Q 293.76 88.56 303.84 88.56 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #2a9d8f; stroke: #2a9d8f; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 398.88 88.56 
+L 456.48 88.56 
+Q 466.56 88.56 466.56 78.48 
+L 466.56 68.4 
+Q 466.56 58.32 456.48 58.32 
+L 398.88 58.32 
+Q 388.8 58.32 388.8 68.4 
+L 388.8 78.48 
+Q 388.8 88.56 398.88 88.56 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #2a9d8f; stroke: #2a9d8f; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 88.403906 73.44 
+Q 95.040578 73.44 100.67102 73.44 
+" clip-path="url(#p762642dbf7)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 97.47102 71.84 
+L 100.67102 73.44 
+L 97.47102 75.04 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 183.443906 73.44 
+Q 190.080578 73.44 195.71102 73.44 
+" clip-path="url(#p762642dbf7)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 192.51102 71.84 
+L 195.71102 73.44 
+L 192.51102 75.04 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 278.483906 73.44 
+Q 285.120578 73.44 290.75102 73.44 
+" clip-path="url(#p762642dbf7)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 287.55102 71.84 
+L 290.75102 73.44 
+L 287.55102 75.04 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 373.523906 73.44 
+Q 380.160578 73.44 385.79102 73.44 
+" clip-path="url(#p762642dbf7)" style="fill: none; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 382.59102 71.84 
+L 385.79102 73.44 
+L 382.59102 75.04 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #666666; stroke: #666666; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 18.72 144.72 
+L 76.32 144.72 
+Q 86.4 144.72 86.4 134.64 
+L 86.4 131.76 
+Q 86.4 121.68 76.32 121.68 
+L 18.72 121.68 
+Q 8.64 121.68 8.64 131.76 
+L 8.64 134.64 
+Q 8.64 144.72 18.72 144.72 
+z
+" clip-path="url(#p762642dbf7)" style="fill: #ffffff; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #666666; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="8.64" y="15.192246" transform="rotate(-0 8.64 15.192246)">Neo4j property graph</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="8.64" y="29.288719" transform="rotate(-0 8.64 29.288719)">6 node labels, 4 relationship types; built from PostgreSQL by app/scripts/sync_to_neo4j.py</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="47.52" y="75.303281" transform="rotate(-0 47.52 75.303281)">Student</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(22.972 100.899063)">student_id, name</text>
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(32.5745 107.864688)">145 nodes</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="142.56" y="75.303281" transform="rotate(-0 142.56 75.303281)">Course</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(121.9285 100.899063)">course_id, title</text>
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(129.394 107.864688)">41 nodes</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="237.6" y="75.303281" transform="rotate(-0 237.6 75.303281)">Professor</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(210.21 100.899063)">professor_id, name</text>
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(224.434 107.864688)">25 nodes</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="332.64" y="75.303211" transform="rotate(-0 332.64 75.303211)">ResearchProject</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(312.0085 100.899063)">project_id, title</text>
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(319.474 107.864813)">31 nodes</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="427.68" y="75.303281" transform="rotate(-0 427.68 75.303281)">ResearchArea</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(419.676 100.899063)">name</text>
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(414.514 107.864688)">12 nodes</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #f47230" x="95.04" y="42.531035" transform="rotate(-0 95.04 42.531035)">ENROLLED_IN</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="95.04" y="51.975215" transform="rotate(-0 95.04 51.975215)">361</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #f47230" x="190.08" y="42.531035" transform="rotate(-0 190.08 42.531035)">TAUGHT_BY</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="190.08" y="51.975215" transform="rotate(-0 190.08 51.975215)">41</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #f47230" x="285.12" y="42.531035" transform="rotate(-0 285.12 42.531035)">WORKS_ON</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="285.12" y="51.975215" transform="rotate(-0 285.12 51.975215)">51</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #f47230" x="380.16" y="42.531035" transform="rotate(-0 380.16 42.531035)">HAS_AREA</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="380.16" y="51.975215" transform="rotate(-0 380.16 51.975215)">31</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="47.52" y="135.063281" transform="rotate(-0 47.52 135.063281)">Department</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="95.04" y="134.856188" transform="rotate(-0 95.04 134.856188)">department_id, name; 6 nodes, no relationships. Programs are not in the graph.</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="8.64" y="160.006248" transform="rotate(-0 8.64 160.006248)">Relationships come from:  ENROLLED_IN ← enrollment table;  TAUGHT_BY ← course.professor_id;</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="8.64" y="170.806187" transform="rotate(-0 8.64 170.806187)">WORKS_ON ← professor_project table;  HAS_AREA ← research_project.research_area</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p762642dbf7">
+   <rect x="0" y="0" width="475.2" height="176.4"/>
+  </clipPath>
+ </defs>
+</svg>

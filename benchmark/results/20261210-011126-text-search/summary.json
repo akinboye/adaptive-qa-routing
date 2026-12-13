@@ -1,0 +1,113 @@
+{
+ "template": {
+  "postgres_full_text": {
+   "n": 103,
+   "hit_at_1": 102,
+   "hit_at_1_ci95": [
+    0.9470405148534974,
+    0.9982841526917287
+   ],
+   "hit_at_3": 103,
+   "mrr_at_3": 0.9951456310679612
+  },
+  "embeddings": {
+   "n": 103,
+   "hit_at_1": 100,
+   "hit_at_1_ci95": [
+    0.9178402543112528,
+    0.9900458125391126
+   ],
+   "hit_at_3": 102,
+   "mrr_at_3": 0.9805825242718447
+  },
+  "mcnemar_hit_at_1": {
+   "only_embeddings": 1,
+   "only_full_text": 3,
+   "p_value": 0.625
+  },
+  "names_title": {
+   "n": 41,
+   "postgres_full_text": 40,
+   "embeddings": 40
+  },
+  "describes_only": {
+   "n": 62,
+   "postgres_full_text": 62,
+   "embeddings": 60
+  }
+ },
+ "reworded": {
+  "postgres_full_text": {
+   "n": 39,
+   "hit_at_1": 37,
+   "hit_at_1_ci95": [
+    0.8311406095436208,
+    0.9858223423536004
+   ],
+   "hit_at_3": 38,
+   "mrr_at_3": 0.9615384615384616
+  },
+  "embeddings": {
+   "n": 39,
+   "hit_at_1": 37,
+   "hit_at_1_ci95": [
+    0.8311406095436208,
+    0.9858223423536004
+   ],
+   "hit_at_3": 39,
+   "mrr_at_3": 0.9743589743589743
+  },
+  "mcnemar_hit_at_1": {
+   "only_embeddings": 2,
+   "only_full_text": 2,
+   "p_value": 1.0
+  },
+  "names_title": {
+   "n": 17,
+   "postgres_full_text": 16,
+   "embeddings": 16
+  },
+  "describes_only": {
+   "n": 22,
+   "postgres_full_text": 21,
+   "embeddings": 21
+  }
+ },
+ "no_shared_words": {
+  "postgres_full_text": {
+   "n": 72,
+   "hit_at_1": 0,
+   "hit_at_1_ci95": [
+    0.0,
+    0.05065293981139638
+   ],
+   "hit_at_3": 0,
+   "mrr_at_3": 0.0
+  },
+  "embeddings": {
+   "n": 72,
+   "hit_at_1": 59,
+   "hit_at_1_ci95": [
+    0.7151944298987886,
+    0.8913328585550414
+   ],
+   "hit_at_3": 70,
+   "mrr_at_3": 0.8842592592592592
+  },
+  "mcnemar_hit_at_1": {
+   "only_embeddings": 59,
+   "only_full_text": 0,
+   "p_value": 3.469446951953614e-18
+  },
+  "names_title": {
+   "n": 0,
+   "postgres_full_text": 0,
+   "embeddings": 0
+  },
+  "describes_only": {
+   "n": 72,
+   "postgres_full_text": 0,
+   "embeddings": 59
+  }
+ }
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adaptive Question Answering</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>Adaptive Question Answering</h1>
+    <p class="subtitle">
+      Ask a question about the sample university dataset. It will be routed
+      automatically to PostgreSQL, Neo4j, or the vector store depending on
+      what the question needs.
+    </p>
+
+    <form method="POST" action="{{ url_for('ask_form') }}">
+      <input
+        type="text"
+        name="question"
+        placeholder="e.g. Which professors are researching artificial intelligence?"
+        value="{{ question or '' }}"
+        autofocus
+      >
+      <button type="submit">Ask</button>
+    </form>
+
+    {% if result %}
+      <section class="result">
+        <div class="backend-badge backend-{{ result.backend }}">{{ result.backend }}</div>
+        <h2>{{ result.answer }}</h2>
+
+        {% if result.evidence %}
+          <h3>Evidence</h3>
+          <table>
+            <thead>
+              <tr>
+                {% for key in result.evidence[0].keys() %}
+                  <th>{{ key }}</th>
+                {% endfor %}
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in result.evidence %}
+                <tr>
+                  {% for value in row.values() %}
+                    <td>{{ value }}</td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        {% else %}
+          <p class="muted">No supporting rows were returned for this question.</p>
+        {% endif %}
+      </section>
+    {% endif %}
+
+    <section class="examples">
+      <h3>Try asking:</h3>
+      <ul>
+        <li>How many students are enrolled in the Computer Science program?</li>
+        <li>Who teaches Database Systems?</li>
+        <li>Which professors are researching artificial intelligence?</li>
+        <li>Which students are connected to AI research?</li>
+        <li>What research is related to computer vision?</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

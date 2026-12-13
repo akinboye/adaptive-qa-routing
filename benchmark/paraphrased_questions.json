@@ -1,0 +1,4738 @@
+[
+  {
+    "id": 1,
+    "question": "What is the total number of students registered in the Electrical Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "12 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Electrical Engineering"
+    },
+    "expected_items": [
+      "12"
+    ],
+    "source_id": 2,
+    "source_question": "How many students are enrolled in the Electrical Engineering program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 20
+    }
+  },
+  {
+    "id": 2,
+    "question": "What faculty members are currently engaged in database-related research?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen, Bob Okafor, Isabel Moreno",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Databases"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Bob Okafor",
+      "Isabel Moreno"
+    ],
+    "source_id": 7,
+    "source_question": "Which professors are researching databases?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 70
+    }
+  },
+  {
+    "id": 3,
+    "question": "What professors are involved in robotics-related research projects?",
+    "category": "graph",
+    "expected_answer_contains": "Carol Diaz, Rosa Alvarez, Samuel Adeyemi, Tara Singh",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Robotics"
+    },
+    "expected_items": [
+      "Carol Diaz",
+      "Rosa Alvarez",
+      "Samuel Adeyemi",
+      "Tara Singh"
+    ],
+    "source_id": 11,
+    "source_question": "Which professors are connected to robotics projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 110
+    }
+  },
+  {
+    "id": 4,
+    "question": "Which courses cover topics comparable to those in Machine Learning?",
+    "category": "vector",
+    "expected_answer_contains": "Machine Learning",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Machine Learning",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Machine Learning"
+    ],
+    "source_id": 15,
+    "source_question": "What courses are similar to Machine Learning?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 150
+    }
+  },
+  {
+    "id": 5,
+    "question": "What courses, instructors, and research endeavors are Diana Osei involved in through various connections?",
+    "category": "hybrid",
+    "expected_answer_contains": "Diana Osei is connected to 4 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Diana Osei"
+    },
+    "expected_items": [
+      "Machine Learning -> Federated Learning for Edge AI",
+      "Machine Learning -> Learned Index Structures",
+      "Robotics Fundamentals -> Autonomous Drone Navigation",
+      "Robotics Fundamentals -> Surgical Robot Assistance"
+    ],
+    "source_id": 16,
+    "source_question": "Which courses, professors, and research projects is Diana Osei connected to through multiple relationships?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 160
+    }
+  },
+  {
+    "id": 6,
+    "question": "What is the total enrollment in the Computer Science program?",
+    "category": "sql",
+    "expected_answer_contains": "19 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Computer Science"
+    },
+    "expected_items": [
+      "19"
+    ],
+    "source_id": 17,
+    "source_question": "How many students are in the Computer Science program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 170
+    }
+  },
+  {
+    "id": 7,
+    "question": "How many students are currently studying in the Computer Science program?",
+    "category": "sql",
+    "expected_answer_contains": "19 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Computer Science"
+    },
+    "expected_items": [
+      "19"
+    ],
+    "source_id": 18,
+    "source_question": "What is the number of students enrolled in Computer Science?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 180
+    }
+  },
+  {
+    "id": 8,
+    "question": "What is the total enrollment in the Electrical Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "12 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Electrical Engineering"
+    },
+    "expected_items": [
+      "12"
+    ],
+    "source_id": 19,
+    "source_question": "How many students are in the Electrical Engineering program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 190
+    }
+  },
+  {
+    "id": 9,
+    "question": "What is the current enrollment number for students in the Data Science program?",
+    "category": "sql",
+    "expected_answer_contains": "16 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Data Science"
+    },
+    "expected_items": [
+      "16"
+    ],
+    "source_id": 21,
+    "source_question": "How many students are enrolled in the Data Science program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 210
+    }
+  },
+  {
+    "id": 10,
+    "question": "What is the total number of students enrolled in the Software Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "14 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Software Engineering"
+    },
+    "expected_items": [
+      "14"
+    ],
+    "source_id": 25,
+    "source_question": "How many students are in the Software Engineering program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 250
+    }
+  },
+  {
+    "id": 11,
+    "question": "How many students are currently enrolled in the Software Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "14 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Software Engineering"
+    },
+    "expected_items": [
+      "14"
+    ],
+    "source_id": 26,
+    "source_question": "What is the number of students enrolled in Software Engineering?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 260
+    }
+  },
+  {
+    "id": 12,
+    "question": "What is the current enrollment number for students in the Information Systems program?",
+    "category": "sql",
+    "expected_answer_contains": "15 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Information Systems"
+    },
+    "expected_items": [
+      "15"
+    ],
+    "source_id": 27,
+    "source_question": "How many students are enrolled in the Information Systems program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 270
+    }
+  },
+  {
+    "id": 13,
+    "question": "How many students are currently registered in the Information Systems program?",
+    "category": "sql",
+    "expected_answer_contains": "15 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Information Systems"
+    },
+    "expected_items": [
+      "15"
+    ],
+    "source_id": 29,
+    "source_question": "What is the number of students enrolled in Information Systems?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 290
+    }
+  },
+  {
+    "id": 14,
+    "question": "What is the total number of enrolled students in the Applied Mathematics program?",
+    "category": "sql",
+    "expected_answer_contains": "13 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Applied Mathematics"
+    },
+    "expected_items": [
+      "13"
+    ],
+    "source_id": 31,
+    "source_question": "How many students are in the Applied Mathematics program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 310
+    }
+  },
+  {
+    "id": 15,
+    "question": "How many students are currently studying in the Applied Mathematics program?",
+    "category": "sql",
+    "expected_answer_contains": "13 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Applied Mathematics"
+    },
+    "expected_items": [
+      "13"
+    ],
+    "source_id": 32,
+    "source_question": "What is the number of students enrolled in Applied Mathematics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 320
+    }
+  },
+  {
+    "id": 16,
+    "question": "What is the current enrollment number for students in the Statistics program?",
+    "category": "sql",
+    "expected_answer_contains": "18 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Statistics"
+    },
+    "expected_items": [
+      "18"
+    ],
+    "source_id": 33,
+    "source_question": "How many students are enrolled in the Statistics program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 330
+    }
+  },
+  {
+    "id": 17,
+    "question": "What is the total enrollment in the Statistics program?",
+    "category": "sql",
+    "expected_answer_contains": "18 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Statistics"
+    },
+    "expected_items": [
+      "18"
+    ],
+    "source_id": 34,
+    "source_question": "How many students are in the Statistics program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 340
+    }
+  },
+  {
+    "id": 18,
+    "question": "What is the current enrollment count for the Mechanical Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "11 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Mechanical Engineering"
+    },
+    "expected_items": [
+      "11"
+    ],
+    "source_id": 37,
+    "source_question": "How many students are in the Mechanical Engineering program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 370
+    }
+  },
+  {
+    "id": 19,
+    "question": "How many students are currently studying in the Mechanical Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "11 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Mechanical Engineering"
+    },
+    "expected_items": [
+      "11"
+    ],
+    "source_id": 38,
+    "source_question": "What is the number of students enrolled in Mechanical Engineering?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 380
+    }
+  },
+  {
+    "id": 20,
+    "question": "What is the current enrollment count for students in the Biomedical Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "10 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Biomedical Engineering"
+    },
+    "expected_items": [
+      "10"
+    ],
+    "source_id": 39,
+    "source_question": "How many students are enrolled in the Biomedical Engineering program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 390
+    }
+  },
+  {
+    "id": 21,
+    "question": "What is the enrollment count for students enrolled in the Biomedical Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "10 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Biomedical Engineering"
+    },
+    "expected_items": [
+      "10"
+    ],
+    "source_id": 40,
+    "source_question": "How many students are in the Biomedical Engineering program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 400
+    }
+  },
+  {
+    "id": 22,
+    "question": "How many students are currently registered in the Biomedical Engineering program?",
+    "category": "sql",
+    "expected_answer_contains": "10 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Biomedical Engineering"
+    },
+    "expected_items": [
+      "10"
+    ],
+    "source_id": 41,
+    "source_question": "What is the number of students enrolled in Biomedical Engineering?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 410
+    }
+  },
+  {
+    "id": 23,
+    "question": "What is the total number of students registered in the Physics program?",
+    "category": "sql",
+    "expected_answer_contains": "17 student(s)",
+    "expected_intent": "count_students_in_program",
+    "expected_params": {
+      "program_name_fragment": "Physics"
+    },
+    "expected_items": [
+      "17"
+    ],
+    "source_id": 42,
+    "source_question": "How many students are enrolled in the Physics program?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 420
+    }
+  },
+  {
+    "id": 24,
+    "question": "What is the name of the professor who instructs the Robotics Fundamentals course?",
+    "category": "sql",
+    "expected_answer_contains": "Carol Diaz",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Robotics Fundamentals"
+    },
+    "expected_items": [
+      "Carol Diaz"
+    ],
+    "source_id": 47,
+    "source_question": "Which professor teaches Robotics Fundamentals?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 470
+    }
+  },
+  {
+    "id": 25,
+    "question": "What professors are associated with the deep learning course?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Deep Learning"
+    },
+    "expected_items": [
+      "Alice Chen"
+    ],
+    "source_id": 48,
+    "source_question": "Who teaches Deep Learning?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 480
+    }
+  },
+  {
+    "id": 26,
+    "question": "What professor is associated with the Deep Learning course?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Deep Learning"
+    },
+    "expected_items": [
+      "Alice Chen"
+    ],
+    "source_id": 49,
+    "source_question": "Which professor teaches Deep Learning?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 490
+    }
+  },
+  {
+    "id": 27,
+    "question": "What is the name of the professor who instructs on Network Protocols in the course?",
+    "category": "sql",
+    "expected_answer_contains": "David Nguyen",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Network Protocols"
+    },
+    "expected_items": [
+      "David Nguyen"
+    ],
+    "source_id": 53,
+    "source_question": "Which professor teaches Network Protocols?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 530
+    }
+  },
+  {
+    "id": 28,
+    "question": "What instructors are listed for the Wireless Networking course?",
+    "category": "sql",
+    "expected_answer_contains": "David Nguyen",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Wireless Networking"
+    },
+    "expected_items": [
+      "David Nguyen"
+    ],
+    "source_id": 54,
+    "source_question": "Who teaches Wireless Networking?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 540
+    }
+  },
+  {
+    "id": 29,
+    "question": "What professor is associated with the Computer Security course?",
+    "category": "sql",
+    "expected_answer_contains": "Elena Petrova",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Computer Security"
+    },
+    "expected_items": [
+      "Elena Petrova"
+    ],
+    "source_id": 57,
+    "source_question": "Which professor teaches Computer Security?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 570
+    }
+  },
+  {
+    "id": 30,
+    "question": "What is the name of the professor who instructs the Applied Cryptography course?",
+    "category": "sql",
+    "expected_answer_contains": "Elena Petrova",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Applied Cryptography"
+    },
+    "expected_items": [
+      "Elena Petrova"
+    ],
+    "source_id": 59,
+    "source_question": "Which professor teaches Applied Cryptography?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 590
+    }
+  },
+  {
+    "id": 31,
+    "question": "Which professor is responsible for the Interaction Design course?",
+    "category": "sql",
+    "expected_answer_contains": "Farid Haddad",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Interaction Design"
+    },
+    "expected_items": [
+      "Farid Haddad"
+    ],
+    "source_id": 60,
+    "source_question": "Who teaches Interaction Design?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 600
+    }
+  },
+  {
+    "id": 32,
+    "question": "What is the name of the professor who instructs in the field of Natural Language Processing?",
+    "category": "sql",
+    "expected_answer_contains": "Grace Mensah",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Natural Language Processing"
+    },
+    "expected_items": [
+      "Grace Mensah"
+    ],
+    "source_id": 65,
+    "source_question": "Which professor teaches Natural Language Processing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 650
+    }
+  },
+  {
+    "id": 33,
+    "question": "Which instructor is responsible for the Operating Systems course?",
+    "category": "sql",
+    "expected_answer_contains": "Henry Walsh",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Operating Systems"
+    },
+    "expected_items": [
+      "Henry Walsh"
+    ],
+    "source_id": 70,
+    "source_question": "Who teaches Operating Systems?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 700
+    }
+  },
+  {
+    "id": 34,
+    "question": "What is the name of the professor who instructs in Control Systems Engineering?",
+    "category": "sql",
+    "expected_answer_contains": "Carol Diaz",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Control Systems Engineering"
+    },
+    "expected_items": [
+      "Carol Diaz"
+    ],
+    "source_id": 77,
+    "source_question": "Which professor teaches Control Systems Engineering?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 770
+    }
+  },
+  {
+    "id": 35,
+    "question": "What are the instructors for the Digital Signal Processing course?",
+    "category": "sql",
+    "expected_answer_contains": "Jonas Lindqvist",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Digital Signal Processing"
+    },
+    "expected_items": [
+      "Jonas Lindqvist"
+    ],
+    "source_id": 78,
+    "source_question": "Who teaches Digital Signal Processing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 780
+    }
+  },
+  {
+    "id": 36,
+    "question": "Which instructor is responsible for the Embedded Systems course?",
+    "category": "sql",
+    "expected_answer_contains": "Kavya Reddy",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Embedded Systems"
+    },
+    "expected_items": [
+      "Kavya Reddy"
+    ],
+    "source_id": 82,
+    "source_question": "Who teaches Embedded Systems?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 820
+    }
+  },
+  {
+    "id": 37,
+    "question": "What are the instructors for the Discrete Mathematics course?",
+    "category": "sql",
+    "expected_answer_contains": "Mei Tanaka",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Discrete Mathematics"
+    },
+    "expected_items": [
+      "Mei Tanaka"
+    ],
+    "source_id": 92,
+    "source_question": "Who teaches Discrete Mathematics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 920
+    }
+  },
+  {
+    "id": 38,
+    "question": "What is the instructor for the Probability Theory course?",
+    "category": "sql",
+    "expected_answer_contains": "Nadia Rahman",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Probability Theory"
+    },
+    "expected_items": [
+      "Nadia Rahman"
+    ],
+    "source_id": 94,
+    "source_question": "Who teaches Probability Theory?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 940
+    }
+  },
+  {
+    "id": 39,
+    "question": "Which professor is responsible for the Statistical Inference course?",
+    "category": "sql",
+    "expected_answer_contains": "Nadia Rahman",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Statistical Inference"
+    },
+    "expected_items": [
+      "Nadia Rahman"
+    ],
+    "source_id": 96,
+    "source_question": "Who teaches Statistical Inference?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 960
+    }
+  },
+  {
+    "id": 40,
+    "question": "Which instructor is responsible for the Convex Optimization course in the program?",
+    "category": "sql",
+    "expected_answer_contains": "Oscar Silva",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Convex Optimization"
+    },
+    "expected_items": [
+      "Oscar Silva"
+    ],
+    "source_id": 100,
+    "source_question": "Who teaches Convex Optimization?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1000
+    }
+  },
+  {
+    "id": 41,
+    "question": "What is the name of the professor associated with the Mechatronics course?",
+    "category": "sql",
+    "expected_answer_contains": "Samuel Adeyemi",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Mechatronics"
+    },
+    "expected_items": [
+      "Samuel Adeyemi"
+    ],
+    "source_id": 109,
+    "source_question": "Which professor teaches Mechatronics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1090
+    }
+  },
+  {
+    "id": 42,
+    "question": "What instructors are listed for the Medical Imaging course?",
+    "category": "sql",
+    "expected_answer_contains": "Umar Farouk",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Medical Imaging"
+    },
+    "expected_items": [
+      "Umar Farouk"
+    ],
+    "source_id": 112,
+    "source_question": "Who teaches Medical Imaging?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1120
+    }
+  },
+  {
+    "id": 43,
+    "question": "What is the name of the professor who instructs in the Medical Imaging course?",
+    "category": "sql",
+    "expected_answer_contains": "Umar Farouk",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Medical Imaging"
+    },
+    "expected_items": [
+      "Umar Farouk"
+    ],
+    "source_id": 113,
+    "source_question": "Which professor teaches Medical Imaging?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1130
+    }
+  },
+  {
+    "id": 44,
+    "question": "What are the names of the instructors for the Bioinformatics course?",
+    "category": "sql",
+    "expected_answer_contains": "Vera Ivanova",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Bioinformatics"
+    },
+    "expected_items": [
+      "Vera Ivanova"
+    ],
+    "source_id": 114,
+    "source_question": "Who teaches Bioinformatics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1140
+    }
+  },
+  {
+    "id": 45,
+    "question": "What is the name of the professor who instructs in the Bioinformatics course?",
+    "category": "sql",
+    "expected_answer_contains": "Vera Ivanova",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Bioinformatics"
+    },
+    "expected_items": [
+      "Vera Ivanova"
+    ],
+    "source_id": 115,
+    "source_question": "Which professor teaches Bioinformatics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1150
+    }
+  },
+  {
+    "id": 46,
+    "question": "What professor is responsible for the Quantum Mechanics course?",
+    "category": "sql",
+    "expected_answer_contains": "Walter Brandt",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Quantum Mechanics"
+    },
+    "expected_items": [
+      "Walter Brandt"
+    ],
+    "source_id": 116,
+    "source_question": "Who teaches Quantum Mechanics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1160
+    }
+  },
+  {
+    "id": 47,
+    "question": "Which professor is responsible for the Solid State Physics course in the physics program?",
+    "category": "sql",
+    "expected_answer_contains": "Yuki Sato",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Solid State Physics"
+    },
+    "expected_items": [
+      "Yuki Sato"
+    ],
+    "source_id": 118,
+    "source_question": "Who teaches Solid State Physics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1180
+    }
+  },
+  {
+    "id": 48,
+    "question": "In which course can one find Solid State Physics instruction, and who is the instructor for that course?",
+    "category": "sql",
+    "expected_answer_contains": "Yuki Sato",
+    "expected_intent": "professor_teaching_course",
+    "expected_params": {
+      "course_title_fragment": "Solid State Physics"
+    },
+    "expected_items": [
+      "Yuki Sato"
+    ],
+    "source_id": 119,
+    "source_question": "Which professor teaches Solid State Physics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1190
+    }
+  },
+  {
+    "id": 49,
+    "question": "Which instructors are focusing on artificial intelligence in their research?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen, Grace Mensah, Mei Tanaka, Nadia Rahman, Umar Farouk",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Grace Mensah",
+      "Mei Tanaka",
+      "Nadia Rahman",
+      "Umar Farouk"
+    ],
+    "source_id": 124,
+    "source_question": "What professors are researching artificial intelligence?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1240
+    }
+  },
+  {
+    "id": 50,
+    "question": "Which instructors are currently engaged in database-related research?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen, Bob Okafor, Isabel Moreno",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Databases"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Bob Okafor",
+      "Isabel Moreno"
+    ],
+    "source_id": 125,
+    "source_question": "What professors are researching databases?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1250
+    }
+  },
+  {
+    "id": 51,
+    "question": "What faculty members are currently engaged in robotics-related research?",
+    "category": "sql",
+    "expected_answer_contains": "Carol Diaz, Rosa Alvarez, Samuel Adeyemi, Tara Singh",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Robotics"
+    },
+    "expected_items": [
+      "Carol Diaz",
+      "Rosa Alvarez",
+      "Samuel Adeyemi",
+      "Tara Singh"
+    ],
+    "source_id": 126,
+    "source_question": "Which professors are researching robotics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1260
+    }
+  },
+  {
+    "id": 52,
+    "question": "Which instructors are currently exploring topics in robotics?",
+    "category": "sql",
+    "expected_answer_contains": "Carol Diaz, Rosa Alvarez, Samuel Adeyemi, Tara Singh",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Robotics"
+    },
+    "expected_items": [
+      "Carol Diaz",
+      "Rosa Alvarez",
+      "Samuel Adeyemi",
+      "Tara Singh"
+    ],
+    "source_id": 127,
+    "source_question": "What professors are researching robotics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1270
+    }
+  },
+  {
+    "id": 53,
+    "question": "What professors are currently focused on computer networks in their research?",
+    "category": "sql",
+    "expected_answer_contains": "David Nguyen, Jonas Lindqvist",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Computer Networks"
+    },
+    "expected_items": [
+      "David Nguyen",
+      "Jonas Lindqvist"
+    ],
+    "source_id": 128,
+    "source_question": "Which professors are researching computer networks?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1280
+    }
+  },
+  {
+    "id": 54,
+    "question": "Which faculty members are currently engaged in studies related to computer networks?",
+    "category": "sql",
+    "expected_answer_contains": "David Nguyen, Jonas Lindqvist",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Computer Networks"
+    },
+    "expected_items": [
+      "David Nguyen",
+      "Jonas Lindqvist"
+    ],
+    "source_id": 129,
+    "source_question": "What professors are researching computer networks?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1290
+    }
+  },
+  {
+    "id": 55,
+    "question": "Which instructors are currently focusing their studies on cybersecurity?",
+    "category": "sql",
+    "expected_answer_contains": "Elena Petrova, Kavya Reddy, Walter Brandt",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Cybersecurity"
+    },
+    "expected_items": [
+      "Elena Petrova",
+      "Kavya Reddy",
+      "Walter Brandt"
+    ],
+    "source_id": 131,
+    "source_question": "What professors are researching cybersecurity?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1310
+    }
+  },
+  {
+    "id": 56,
+    "question": "What faculty members are currently involved in studies focused on human-computer interaction?",
+    "category": "sql",
+    "expected_answer_contains": "Farid Haddad, Henry Walsh",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Human-Computer Interaction"
+    },
+    "expected_items": [
+      "Farid Haddad",
+      "Henry Walsh"
+    ],
+    "source_id": 132,
+    "source_question": "Which professors are researching human-computer interaction?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1320
+    }
+  },
+  {
+    "id": 57,
+    "question": "Which instructors are currently focusing on signal processing in their research?",
+    "category": "sql",
+    "expected_answer_contains": "Jonas Lindqvist, Kavya Reddy, Kofi Asante, Liam Murphy, Tara Singh, Umar Farouk",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Signal Processing"
+    },
+    "expected_items": [
+      "Jonas Lindqvist",
+      "Kavya Reddy",
+      "Kofi Asante",
+      "Liam Murphy",
+      "Tara Singh",
+      "Umar Farouk"
+    ],
+    "source_id": 135,
+    "source_question": "What professors are researching signal processing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1350
+    }
+  },
+  {
+    "id": 58,
+    "question": "What faculty members are currently engaged in studies related to power systems?",
+    "category": "sql",
+    "expected_answer_contains": "Liam Murphy, Paul Novak",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Power Systems"
+    },
+    "expected_items": [
+      "Liam Murphy",
+      "Paul Novak"
+    ],
+    "source_id": 136,
+    "source_question": "Which professors are researching power systems?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1360
+    }
+  },
+  {
+    "id": 59,
+    "question": "Which instructors are currently focusing on studies related to power systems?",
+    "category": "sql",
+    "expected_answer_contains": "Liam Murphy, Paul Novak",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Power Systems"
+    },
+    "expected_items": [
+      "Liam Murphy",
+      "Paul Novak"
+    ],
+    "source_id": 137,
+    "source_question": "What professors are researching power systems?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1370
+    }
+  },
+  {
+    "id": 60,
+    "question": "What professors are involved in studies related to computational biology?",
+    "category": "sql",
+    "expected_answer_contains": "Nadia Rahman, Vera Ivanova, Zara Hussein",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Computational Biology"
+    },
+    "expected_items": [
+      "Nadia Rahman",
+      "Vera Ivanova",
+      "Zara Hussein"
+    ],
+    "source_id": 138,
+    "source_question": "Which professors are researching computational biology?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1380
+    }
+  },
+  {
+    "id": 61,
+    "question": "Which instructors are currently focusing on computational biology in their research?",
+    "category": "sql",
+    "expected_answer_contains": "Nadia Rahman, Vera Ivanova, Zara Hussein",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Computational Biology"
+    },
+    "expected_items": [
+      "Nadia Rahman",
+      "Vera Ivanova",
+      "Zara Hussein"
+    ],
+    "source_id": 139,
+    "source_question": "What professors are researching computational biology?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1390
+    }
+  },
+  {
+    "id": 62,
+    "question": "What faculty members are currently investigating topics in quantum computing?",
+    "category": "sql",
+    "expected_answer_contains": "Walter Brandt, Yuki Sato, Zara Hussein",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Walter Brandt",
+      "Yuki Sato",
+      "Zara Hussein"
+    ],
+    "source_id": 140,
+    "source_question": "Which professors are researching quantum computing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1400
+    }
+  },
+  {
+    "id": 63,
+    "question": "Which instructors are currently exploring quantum computing topics in their research?",
+    "category": "sql",
+    "expected_answer_contains": "Walter Brandt, Yuki Sato, Zara Hussein",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Walter Brandt",
+      "Yuki Sato",
+      "Zara Hussein"
+    ],
+    "source_id": 141,
+    "source_question": "What professors are researching quantum computing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1410
+    }
+  },
+  {
+    "id": 64,
+    "question": "What faculty members are currently involved in studies related to renewable energy sources?",
+    "category": "sql",
+    "expected_answer_contains": "Paul Novak, Rosa Alvarez, Yuki Sato",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Renewable Energy"
+    },
+    "expected_items": [
+      "Paul Novak",
+      "Rosa Alvarez",
+      "Yuki Sato"
+    ],
+    "source_id": 144,
+    "source_question": "Which professors are researching renewable energy?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1440
+    }
+  },
+  {
+    "id": 65,
+    "question": "What faculty members are currently focused on artificial intelligence research?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen, Grace Mensah, Mei Tanaka, Nadia Rahman, Umar Farouk",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Grace Mensah",
+      "Mei Tanaka",
+      "Nadia Rahman",
+      "Umar Farouk"
+    ],
+    "source_id": 146,
+    "source_question": "Which professors are researching AI?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1460
+    }
+  },
+  {
+    "id": 66,
+    "question": "What faculty members are currently involved in machine learning research?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen, Grace Mensah, Mei Tanaka, Nadia Rahman, Umar Farouk",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Grace Mensah",
+      "Mei Tanaka",
+      "Nadia Rahman",
+      "Umar Farouk"
+    ],
+    "source_id": 147,
+    "source_question": "Which professors are researching machine learning?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1470
+    }
+  },
+  {
+    "id": 67,
+    "question": "What professors are engaged in machine learning research?",
+    "category": "sql",
+    "expected_answer_contains": "Alice Chen, Grace Mensah, Mei Tanaka, Nadia Rahman, Umar Farouk",
+    "expected_intent": "professors_by_research_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Grace Mensah",
+      "Mei Tanaka",
+      "Nadia Rahman",
+      "Umar Farouk"
+    ],
+    "source_id": 148,
+    "source_question": "Which professors are researching ML?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1480
+    }
+  },
+  {
+    "id": 68,
+    "question": "In which research fields is Alice Chen involved?",
+    "category": "sql",
+    "expected_answer_contains": "Artificial Intelligence, Databases",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Alice Chen"
+    },
+    "expected_items": [
+      "Artificial Intelligence",
+      "Databases"
+    ],
+    "source_id": 149,
+    "source_question": "What research areas does Alice Chen work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1490
+    }
+  },
+  {
+    "id": 69,
+    "question": "In which research fields is Bob Okafor involved?",
+    "category": "sql",
+    "expected_answer_contains": "Databases",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Bob Okafor"
+    },
+    "expected_items": [
+      "Databases"
+    ],
+    "source_id": 151,
+    "source_question": "What research areas does Bob Okafor work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1510
+    }
+  },
+  {
+    "id": 70,
+    "question": "What fields of research is Professor Elena Petrova involved in?",
+    "category": "sql",
+    "expected_answer_contains": "Cybersecurity",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Elena Petrova"
+    },
+    "expected_items": [
+      "Cybersecurity"
+    ],
+    "source_id": 154,
+    "source_question": "What research areas are associated with Professor Elena Petrova?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1540
+    }
+  },
+  {
+    "id": 71,
+    "question": "What fields of research is Professor Farid Haddad involved in?",
+    "category": "sql",
+    "expected_answer_contains": "Human-Computer Interaction",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Farid Haddad"
+    },
+    "expected_items": [
+      "Human-Computer Interaction"
+    ],
+    "source_id": 156,
+    "source_question": "What research areas are associated with Professor Farid Haddad?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1560
+    }
+  },
+  {
+    "id": 72,
+    "question": "In which research fields is Farid Haddad engaged?",
+    "category": "sql",
+    "expected_answer_contains": "Human-Computer Interaction",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Farid Haddad"
+    },
+    "expected_items": [
+      "Human-Computer Interaction"
+    ],
+    "source_id": 157,
+    "source_question": "What research areas does Farid Haddad work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1570
+    }
+  },
+  {
+    "id": 73,
+    "question": "What fields of study is Professor Jonas Lindqvist involved in researching?",
+    "category": "sql",
+    "expected_answer_contains": "Computer Networks, Signal Processing",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Jonas Lindqvist"
+    },
+    "expected_items": [
+      "Computer Networks",
+      "Signal Processing"
+    ],
+    "source_id": 165,
+    "source_question": "What research areas are associated with Professor Jonas Lindqvist?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1650
+    }
+  },
+  {
+    "id": 74,
+    "question": "In which research fields is Jonas Lindqvist active?",
+    "category": "sql",
+    "expected_answer_contains": "Computer Networks, Signal Processing",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Jonas Lindqvist"
+    },
+    "expected_items": [
+      "Computer Networks",
+      "Signal Processing"
+    ],
+    "source_id": 166,
+    "source_question": "What research areas does Jonas Lindqvist work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1660
+    }
+  },
+  {
+    "id": 75,
+    "question": "What are the primary research fields that Kavya Reddy focuses on?",
+    "category": "sql",
+    "expected_answer_contains": "Cybersecurity, Signal Processing",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Kavya Reddy"
+    },
+    "expected_items": [
+      "Cybersecurity",
+      "Signal Processing"
+    ],
+    "source_id": 168,
+    "source_question": "What research areas does Kavya Reddy work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1680
+    }
+  },
+  {
+    "id": 76,
+    "question": "Could you provide information on the research fields that Professor Mei Tanaka is involved in?",
+    "category": "sql",
+    "expected_answer_contains": "Artificial Intelligence, Numerical Optimization",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Mei Tanaka"
+    },
+    "expected_items": [
+      "Artificial Intelligence",
+      "Numerical Optimization"
+    ],
+    "source_id": 171,
+    "source_question": "What research areas are associated with Professor Mei Tanaka?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1710
+    }
+  },
+  {
+    "id": 77,
+    "question": "What fields of study is Professor Nadia Rahman known for exploring in her research?",
+    "category": "sql",
+    "expected_answer_contains": "Artificial Intelligence, Computational Biology",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Nadia Rahman"
+    },
+    "expected_items": [
+      "Artificial Intelligence",
+      "Computational Biology"
+    ],
+    "source_id": 173,
+    "source_question": "What research areas are associated with Professor Nadia Rahman?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1730
+    }
+  },
+  {
+    "id": 78,
+    "question": "What fields of study does Professor Oscar Silva focus on?",
+    "category": "sql",
+    "expected_answer_contains": "Numerical Optimization",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Oscar Silva"
+    },
+    "expected_items": [
+      "Numerical Optimization"
+    ],
+    "source_id": 175,
+    "source_question": "What research areas are associated with Professor Oscar Silva?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1750
+    }
+  },
+  {
+    "id": 79,
+    "question": "In which research fields is Paul Novak active?",
+    "category": "sql",
+    "expected_answer_contains": "Power Systems, Renewable Energy",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Paul Novak"
+    },
+    "expected_items": [
+      "Power Systems",
+      "Renewable Energy"
+    ],
+    "source_id": 178,
+    "source_question": "What research areas does Paul Novak work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1780
+    }
+  },
+  {
+    "id": 80,
+    "question": "What fields of study does Professor Rosa Alvarez focus on?",
+    "category": "sql",
+    "expected_answer_contains": "Renewable Energy, Robotics",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Rosa Alvarez"
+    },
+    "expected_items": [
+      "Renewable Energy",
+      "Robotics"
+    ],
+    "source_id": 179,
+    "source_question": "What research areas are associated with Professor Rosa Alvarez?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1790
+    }
+  },
+  {
+    "id": 81,
+    "question": "What fields of study is Rosa Alvarez involved with in her research?",
+    "category": "sql",
+    "expected_answer_contains": "Renewable Energy, Robotics",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Rosa Alvarez"
+    },
+    "expected_items": [
+      "Renewable Energy",
+      "Robotics"
+    ],
+    "source_id": 180,
+    "source_question": "What research areas does Rosa Alvarez work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1800
+    }
+  },
+  {
+    "id": 82,
+    "question": "What fields of study is Professor Tara Singh involved in researching?",
+    "category": "sql",
+    "expected_answer_contains": "Robotics, Signal Processing",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Tara Singh"
+    },
+    "expected_items": [
+      "Robotics",
+      "Signal Processing"
+    ],
+    "source_id": 183,
+    "source_question": "What research areas are associated with Professor Tara Singh?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1830
+    }
+  },
+  {
+    "id": 83,
+    "question": "Could you provide information on the research fields connected to Professor Umar Farouk's work?",
+    "category": "sql",
+    "expected_answer_contains": "Artificial Intelligence, Signal Processing",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Umar Farouk"
+    },
+    "expected_items": [
+      "Artificial Intelligence",
+      "Signal Processing"
+    ],
+    "source_id": 185,
+    "source_question": "What research areas are associated with Professor Umar Farouk?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1850
+    }
+  },
+  {
+    "id": 84,
+    "question": "What are the research fields that Vera Ivanova focuses on?",
+    "category": "sql",
+    "expected_answer_contains": "Computational Biology",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Vera Ivanova"
+    },
+    "expected_items": [
+      "Computational Biology"
+    ],
+    "source_id": 188,
+    "source_question": "What research areas does Vera Ivanova work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1880
+    }
+  },
+  {
+    "id": 85,
+    "question": "Could you identify the research fields connected to Professor Walter Brandt's academic work?",
+    "category": "sql",
+    "expected_answer_contains": "Cybersecurity, Quantum Computing",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Walter Brandt"
+    },
+    "expected_items": [
+      "Cybersecurity",
+      "Quantum Computing"
+    ],
+    "source_id": 189,
+    "source_question": "What research areas are associated with Professor Walter Brandt?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1890
+    }
+  },
+  {
+    "id": 86,
+    "question": "In which research fields is Yuki Sato involved?",
+    "category": "sql",
+    "expected_answer_contains": "Quantum Computing, Renewable Energy",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Yuki Sato"
+    },
+    "expected_items": [
+      "Quantum Computing",
+      "Renewable Energy"
+    ],
+    "source_id": 192,
+    "source_question": "What research areas does Yuki Sato work in?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1920
+    }
+  },
+  {
+    "id": 87,
+    "question": "What fields of study is Professor Zara Hussein involved in researching?",
+    "category": "sql",
+    "expected_answer_contains": "Computational Biology, Quantum Computing",
+    "expected_intent": "research_areas_for_professor",
+    "expected_params": {
+      "professor_name_fragment": "Zara Hussein"
+    },
+    "expected_items": [
+      "Computational Biology",
+      "Quantum Computing"
+    ],
+    "source_id": 193,
+    "source_question": "What research areas are associated with Professor Zara Hussein?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1930
+    }
+  },
+  {
+    "id": 88,
+    "question": "What professors are involved in artificial intelligence research?",
+    "category": "graph",
+    "expected_answer_contains": "Alice Chen, Grace Mensah, Mei Tanaka, Nadia Rahman, Umar Farouk",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Grace Mensah",
+      "Mei Tanaka",
+      "Nadia Rahman",
+      "Umar Farouk"
+    ],
+    "source_id": 197,
+    "source_question": "Which professors are connected to artificial intelligence?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1970
+    }
+  },
+  {
+    "id": 89,
+    "question": "Which instructors are involved in artificial intelligence research initiatives?",
+    "category": "graph",
+    "expected_answer_contains": "Alice Chen, Grace Mensah, Mei Tanaka, Nadia Rahman, Umar Farouk",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Grace Mensah",
+      "Mei Tanaka",
+      "Nadia Rahman",
+      "Umar Farouk"
+    ],
+    "source_id": 198,
+    "source_question": "What professors are connected to artificial intelligence projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1980
+    }
+  },
+  {
+    "id": 90,
+    "question": "What faculty members are involved in the study of artificial intelligence?",
+    "category": "graph",
+    "expected_answer_contains": "Alice Chen, Grace Mensah, Mei Tanaka, Nadia Rahman, Umar Farouk",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Alice Chen",
+      "Grace Mensah",
+      "Mei Tanaka",
+      "Nadia Rahman",
+      "Umar Farouk"
+    ],
+    "source_id": 199,
+    "source_question": "Which professors are connected to artificial intelligence research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 1990
+    }
+  },
+  {
+    "id": 91,
+    "question": "What faculty members are involved in robotics-related studies?",
+    "category": "graph",
+    "expected_answer_contains": "Carol Diaz, Rosa Alvarez, Samuel Adeyemi, Tara Singh",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Robotics"
+    },
+    "expected_items": [
+      "Carol Diaz",
+      "Rosa Alvarez",
+      "Samuel Adeyemi",
+      "Tara Singh"
+    ],
+    "source_id": 205,
+    "source_question": "Which professors are connected to robotics research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2050
+    }
+  },
+  {
+    "id": 92,
+    "question": "What faculty members are involved in computer network project research?",
+    "category": "graph",
+    "expected_answer_contains": "David Nguyen, Jonas Lindqvist",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Computer Networks"
+    },
+    "expected_items": [
+      "David Nguyen",
+      "Jonas Lindqvist"
+    ],
+    "source_id": 206,
+    "source_question": "Which professors are connected to computer networks projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2060
+    }
+  },
+  {
+    "id": 93,
+    "question": "What faculty members specialize in cybersecurity?",
+    "category": "graph",
+    "expected_answer_contains": "Elena Petrova, Kavya Reddy, Walter Brandt",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Cybersecurity"
+    },
+    "expected_items": [
+      "Elena Petrova",
+      "Kavya Reddy",
+      "Walter Brandt"
+    ],
+    "source_id": 211,
+    "source_question": "Which professors are connected to cybersecurity?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2110
+    }
+  },
+  {
+    "id": 94,
+    "question": "Which instructors are involved in cybersecurity research initiatives?",
+    "category": "graph",
+    "expected_answer_contains": "Elena Petrova, Kavya Reddy, Walter Brandt",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Cybersecurity"
+    },
+    "expected_items": [
+      "Elena Petrova",
+      "Kavya Reddy",
+      "Walter Brandt"
+    ],
+    "source_id": 212,
+    "source_question": "What professors are connected to cybersecurity projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2120
+    }
+  },
+  {
+    "id": 95,
+    "question": "What professors are involved in research related to cybersecurity?",
+    "category": "graph",
+    "expected_answer_contains": "Elena Petrova, Kavya Reddy, Walter Brandt",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Cybersecurity"
+    },
+    "expected_items": [
+      "Elena Petrova",
+      "Kavya Reddy",
+      "Walter Brandt"
+    ],
+    "source_id": 213,
+    "source_question": "Which professors are connected to cybersecurity research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2130
+    }
+  },
+  {
+    "id": 96,
+    "question": "What faculty members are involved in research related to human-computer interaction?",
+    "category": "graph",
+    "expected_answer_contains": "Farid Haddad, Henry Walsh",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Human-Computer Interaction"
+    },
+    "expected_items": [
+      "Farid Haddad",
+      "Henry Walsh"
+    ],
+    "source_id": 214,
+    "source_question": "Which professors are connected to human-computer interaction projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2140
+    }
+  },
+  {
+    "id": 97,
+    "question": "What professors are involved in the field of human-computer interaction?",
+    "category": "graph",
+    "expected_answer_contains": "Farid Haddad, Henry Walsh",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Human-Computer Interaction"
+    },
+    "expected_items": [
+      "Farid Haddad",
+      "Henry Walsh"
+    ],
+    "source_id": 215,
+    "source_question": "Which professors are connected to human-computer interaction?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2150
+    }
+  },
+  {
+    "id": 98,
+    "question": "Which instructors are involved in research related to human-computer interaction?",
+    "category": "graph",
+    "expected_answer_contains": "Farid Haddad, Henry Walsh",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Human-Computer Interaction"
+    },
+    "expected_items": [
+      "Farid Haddad",
+      "Henry Walsh"
+    ],
+    "source_id": 216,
+    "source_question": "What professors are connected to human-computer interaction projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2160
+    }
+  },
+  {
+    "id": 99,
+    "question": "What professors are involved in research related to power systems?",
+    "category": "graph",
+    "expected_answer_contains": "Liam Murphy, Paul Novak",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Power Systems"
+    },
+    "expected_items": [
+      "Liam Murphy",
+      "Paul Novak"
+    ],
+    "source_id": 222,
+    "source_question": "Which professors are connected to power systems projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2220
+    }
+  },
+  {
+    "id": 100,
+    "question": "What professors are associated with power systems research?",
+    "category": "graph",
+    "expected_answer_contains": "Liam Murphy, Paul Novak",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Power Systems"
+    },
+    "expected_items": [
+      "Liam Murphy",
+      "Paul Novak"
+    ],
+    "source_id": 223,
+    "source_question": "Which professors are connected to power systems?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2230
+    }
+  },
+  {
+    "id": 101,
+    "question": "Which instructors are involved in research related to power systems?",
+    "category": "graph",
+    "expected_answer_contains": "Liam Murphy, Paul Novak",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Power Systems"
+    },
+    "expected_items": [
+      "Liam Murphy",
+      "Paul Novak"
+    ],
+    "source_id": 224,
+    "source_question": "What professors are connected to power systems projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2240
+    }
+  },
+  {
+    "id": 102,
+    "question": "What faculty members specialize in power systems research?",
+    "category": "graph",
+    "expected_answer_contains": "Liam Murphy, Paul Novak",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Power Systems"
+    },
+    "expected_items": [
+      "Liam Murphy",
+      "Paul Novak"
+    ],
+    "source_id": 225,
+    "source_question": "Which professors are connected to power systems research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2250
+    }
+  },
+  {
+    "id": 103,
+    "question": "What professors are involved in computational biology research projects?",
+    "category": "graph",
+    "expected_answer_contains": "Nadia Rahman, Vera Ivanova, Zara Hussein",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Computational Biology"
+    },
+    "expected_items": [
+      "Nadia Rahman",
+      "Vera Ivanova",
+      "Zara Hussein"
+    ],
+    "source_id": 226,
+    "source_question": "Which professors are connected to computational biology projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2260
+    }
+  },
+  {
+    "id": 104,
+    "question": "What professors are involved in research related to computational biology?",
+    "category": "graph",
+    "expected_answer_contains": "Nadia Rahman, Vera Ivanova, Zara Hussein",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Computational Biology"
+    },
+    "expected_items": [
+      "Nadia Rahman",
+      "Vera Ivanova",
+      "Zara Hussein"
+    ],
+    "source_id": 229,
+    "source_question": "Which professors are connected to computational biology research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2290
+    }
+  },
+  {
+    "id": 105,
+    "question": "What professors are involved in research related to quantum computing?",
+    "category": "graph",
+    "expected_answer_contains": "Walter Brandt, Yuki Sato, Zara Hussein",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Walter Brandt",
+      "Yuki Sato",
+      "Zara Hussein"
+    ],
+    "source_id": 230,
+    "source_question": "Which professors are connected to quantum computing projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2300
+    }
+  },
+  {
+    "id": 106,
+    "question": "What professors are involved in research related to quantum computing?",
+    "category": "graph",
+    "expected_answer_contains": "Walter Brandt, Yuki Sato, Zara Hussein",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Walter Brandt",
+      "Yuki Sato",
+      "Zara Hussein"
+    ],
+    "source_id": 231,
+    "source_question": "Which professors are connected to quantum computing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2310
+    }
+  },
+  {
+    "id": 107,
+    "question": "Which instructors are involved in quantum computing research projects?",
+    "category": "graph",
+    "expected_answer_contains": "Walter Brandt, Yuki Sato, Zara Hussein",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Walter Brandt",
+      "Yuki Sato",
+      "Zara Hussein"
+    ],
+    "source_id": 232,
+    "source_question": "What professors are connected to quantum computing projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2320
+    }
+  },
+  {
+    "id": 108,
+    "question": "What faculty members are involved in studies related to quantum computing?",
+    "category": "graph",
+    "expected_answer_contains": "Walter Brandt, Yuki Sato, Zara Hussein",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Walter Brandt",
+      "Yuki Sato",
+      "Zara Hussein"
+    ],
+    "source_id": 233,
+    "source_question": "Which professors are connected to quantum computing research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2330
+    }
+  },
+  {
+    "id": 109,
+    "question": "What professors are involved in renewable energy research projects?",
+    "category": "graph",
+    "expected_answer_contains": "Paul Novak, Rosa Alvarez, Yuki Sato",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Renewable Energy"
+    },
+    "expected_items": [
+      "Paul Novak",
+      "Rosa Alvarez",
+      "Yuki Sato"
+    ],
+    "source_id": 238,
+    "source_question": "Which professors are connected to renewable energy projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2380
+    }
+  },
+  {
+    "id": 110,
+    "question": "What professors are involved in researching renewable energy?",
+    "category": "graph",
+    "expected_answer_contains": "Paul Novak, Rosa Alvarez, Yuki Sato",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Renewable Energy"
+    },
+    "expected_items": [
+      "Paul Novak",
+      "Rosa Alvarez",
+      "Yuki Sato"
+    ],
+    "source_id": 239,
+    "source_question": "Which professors are connected to renewable energy?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2390
+    }
+  },
+  {
+    "id": 111,
+    "question": "Which instructors are involved in renewable energy research projects?",
+    "category": "graph",
+    "expected_answer_contains": "Paul Novak, Rosa Alvarez, Yuki Sato",
+    "expected_intent": "professors_connected_to_area",
+    "expected_params": {
+      "area_fragment": "Renewable Energy"
+    },
+    "expected_items": [
+      "Paul Novak",
+      "Rosa Alvarez",
+      "Yuki Sato"
+    ],
+    "source_id": 240,
+    "source_question": "What professors are connected to renewable energy projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2400
+    }
+  },
+  {
+    "id": 112,
+    "question": "What students are involved in studies related to artificial intelligence?",
+    "category": "graph",
+    "expected_answer_contains": "Adrian Nkosi, Alba Dubois, Anika Kowalski, Ann Silva, Ben Larsen, Ben Ward, Chidi Andersen, Chidi Gomez, Chidi Ortiz, Chidi Rossi, Chloe Jensen, Chloe Larsen, Daniel Ahmed, Diana Osei, Emeka Kruger, Ethan Brooks, Eva Castro, Felix Ahmed, Felix Mbeki, Felix Reyes, Fiona Young, Hugo Kaplan, Hugo Owusu, Ibrahim Wong, Ines Ortiz, Ines Santos, Jade Campbell, Jamal Kruger, Jasmine Bello, Jasmine Castro, Javier Torres, Keira Hall, Kenji Torres, Lars Ahmed, Lars Berg, Lars Edwards, Lars Garcia, Lina Ito, Luna Bauer, Malik Baker, Malik Park, Malik Shah, Malik Wagner, Maria Lopez, Mila Banda, Nia Eze, Nia Garcia, Nia Nkosi, Noah Gomez, Noah Yilmaz, Nora Abbott, Omar Ahmed, Quinn Hall, Quinn Rossi, Ravi Ortiz, Ruth Nakamura, Ruth Reyes, Sami Eze, Sean Garcia, Valentina Ramos, Valentina Wagner, Valentina Ward, Valentina Wong, Victor Pereira, Victor Santos, Yara Eze, Yara Torres, Zane Ahmed, Zane Castro, Zane Meyer, Zane Nash, Zane Silva",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Adrian Nkosi",
+      "Alba Dubois",
+      "Anika Kowalski",
+      "Ann Silva",
+      "Ben Larsen",
+      "Ben Ward",
+      "Chidi Andersen",
+      "Chidi Gomez",
+      "Chidi Ortiz",
+      "Chidi Rossi",
+      "Chloe Jensen",
+      "Chloe Larsen",
+      "Daniel Ahmed",
+      "Diana Osei",
+      "Emeka Kruger",
+      "Ethan Brooks",
+      "Eva Castro",
+      "Felix Ahmed",
+      "Felix Mbeki",
+      "Felix Reyes",
+      "Fiona Young",
+      "Hugo Kaplan",
+      "Hugo Owusu",
+      "Ibrahim Wong",
+      "Ines Ortiz",
+      "Ines Santos",
+      "Jade Campbell",
+      "Jamal Kruger",
+      "Jasmine Bello",
+      "Jasmine Castro",
+      "Javier Torres",
+      "Keira Hall",
+      "Kenji Torres",
+      "Lars Ahmed",
+      "Lars Berg",
+      "Lars Edwards",
+      "Lars Garcia",
+      "Lina Ito",
+      "Luna Bauer",
+      "Malik Baker",
+      "Malik Park",
+      "Malik Shah",
+      "Malik Wagner",
+      "Maria Lopez",
+      "Mila Banda",
+      "Nia Eze",
+      "Nia Garcia",
+      "Nia Nkosi",
+      "Noah Gomez",
+      "Noah Yilmaz",
+      "Nora Abbott",
+      "Omar Ahmed",
+      "Quinn Hall",
+      "Quinn Rossi",
+      "Ravi Ortiz",
+      "Ruth Nakamura",
+      "Ruth Reyes",
+      "Sami Eze",
+      "Sean Garcia",
+      "Valentina Ramos",
+      "Valentina Wagner",
+      "Valentina Ward",
+      "Valentina Wong",
+      "Victor Pereira",
+      "Victor Santos",
+      "Yara Eze",
+      "Yara Torres",
+      "Zane Ahmed",
+      "Zane Castro",
+      "Zane Meyer",
+      "Zane Nash",
+      "Zane Silva"
+    ],
+    "source_id": 244,
+    "source_question": "Which students are connected to artificial intelligence?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2440
+    }
+  },
+  {
+    "id": 113,
+    "question": "What are the names of students enrolled in classes instructed by faculty members whose research focuses on artificial intelligence?",
+    "category": "graph",
+    "expected_answer_contains": "Adrian Nkosi, Alba Dubois, Anika Kowalski, Ann Silva, Ben Larsen, Ben Ward, Chidi Andersen, Chidi Gomez, Chidi Ortiz, Chidi Rossi, Chloe Jensen, Chloe Larsen, Daniel Ahmed, Diana Osei, Emeka Kruger, Ethan Brooks, Eva Castro, Felix Ahmed, Felix Mbeki, Felix Reyes, Fiona Young, Hugo Kaplan, Hugo Owusu, Ibrahim Wong, Ines Ortiz, Ines Santos, Jade Campbell, Jamal Kruger, Jasmine Bello, Jasmine Castro, Javier Torres, Keira Hall, Kenji Torres, Lars Ahmed, Lars Berg, Lars Edwards, Lars Garcia, Lina Ito, Luna Bauer, Malik Baker, Malik Park, Malik Shah, Malik Wagner, Maria Lopez, Mila Banda, Nia Eze, Nia Garcia, Nia Nkosi, Noah Gomez, Noah Yilmaz, Nora Abbott, Omar Ahmed, Quinn Hall, Quinn Rossi, Ravi Ortiz, Ruth Nakamura, Ruth Reyes, Sami Eze, Sean Garcia, Valentina Ramos, Valentina Wagner, Valentina Ward, Valentina Wong, Victor Pereira, Victor Santos, Yara Eze, Yara Torres, Zane Ahmed, Zane Castro, Zane Meyer, Zane Nash, Zane Silva",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Artificial Intelligence"
+    },
+    "expected_items": [
+      "Adrian Nkosi",
+      "Alba Dubois",
+      "Anika Kowalski",
+      "Ann Silva",
+      "Ben Larsen",
+      "Ben Ward",
+      "Chidi Andersen",
+      "Chidi Gomez",
+      "Chidi Ortiz",
+      "Chidi Rossi",
+      "Chloe Jensen",
+      "Chloe Larsen",
+      "Daniel Ahmed",
+      "Diana Osei",
+      "Emeka Kruger",
+      "Ethan Brooks",
+      "Eva Castro",
+      "Felix Ahmed",
+      "Felix Mbeki",
+      "Felix Reyes",
+      "Fiona Young",
+      "Hugo Kaplan",
+      "Hugo Owusu",
+      "Ibrahim Wong",
+      "Ines Ortiz",
+      "Ines Santos",
+      "Jade Campbell",
+      "Jamal Kruger",
+      "Jasmine Bello",
+      "Jasmine Castro",
+      "Javier Torres",
+      "Keira Hall",
+      "Kenji Torres",
+      "Lars Ahmed",
+      "Lars Berg",
+      "Lars Edwards",
+      "Lars Garcia",
+      "Lina Ito",
+      "Luna Bauer",
+      "Malik Baker",
+      "Malik Park",
+      "Malik Shah",
+      "Malik Wagner",
+      "Maria Lopez",
+      "Mila Banda",
+      "Nia Eze",
+      "Nia Garcia",
+      "Nia Nkosi",
+      "Noah Gomez",
+      "Noah Yilmaz",
+      "Nora Abbott",
+      "Omar Ahmed",
+      "Quinn Hall",
+      "Quinn Rossi",
+      "Ravi Ortiz",
+      "Ruth Nakamura",
+      "Ruth Reyes",
+      "Sami Eze",
+      "Sean Garcia",
+      "Valentina Ramos",
+      "Valentina Wagner",
+      "Valentina Ward",
+      "Valentina Wong",
+      "Victor Pereira",
+      "Victor Santos",
+      "Yara Eze",
+      "Yara Torres",
+      "Zane Ahmed",
+      "Zane Castro",
+      "Zane Meyer",
+      "Zane Nash",
+      "Zane Silva"
+    ],
+    "source_id": 246,
+    "source_question": "Which students are taking courses taught by professors researching artificial intelligence?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2460
+    }
+  },
+  {
+    "id": 114,
+    "question": "What are the connections between students and database projects?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Adrian Nkosi, Anika Kowalski, Anika Rossi, Ben Ward, Bruno Vargas, Camila Hall, Diana Osei, Ethan Brooks, Fatima Andersen, Felix Reyes, Gabriel Ortiz, Ines Weber, Jade Campbell, Jade Kowalski, Jamal Kruger, James Kim, Jasmine Bello, Keira Hall, Kenji Mbeki, Kenji Torres, Lars Edwards, Leila Eze, Lina Ortiz, Luna Dubois, Malik Baker, Malik Torres, Malik Wagner, Maria Lopez, Nia Nkosi, Noah Gomez, Noah Yilmaz, Nora Yilmaz, Quinn Rossi, Quinn Usman, Ruth Ramos, Sean Vargas, Valentina Wagner, Victor Vargas, Wei Usman, Zane Castro, Zane Meyer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Databases"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Adrian Nkosi",
+      "Anika Kowalski",
+      "Anika Rossi",
+      "Ben Ward",
+      "Bruno Vargas",
+      "Camila Hall",
+      "Diana Osei",
+      "Ethan Brooks",
+      "Fatima Andersen",
+      "Felix Reyes",
+      "Gabriel Ortiz",
+      "Ines Weber",
+      "Jade Campbell",
+      "Jade Kowalski",
+      "Jamal Kruger",
+      "James Kim",
+      "Jasmine Bello",
+      "Keira Hall",
+      "Kenji Mbeki",
+      "Kenji Torres",
+      "Lars Edwards",
+      "Leila Eze",
+      "Lina Ortiz",
+      "Luna Dubois",
+      "Malik Baker",
+      "Malik Torres",
+      "Malik Wagner",
+      "Maria Lopez",
+      "Nia Nkosi",
+      "Noah Gomez",
+      "Noah Yilmaz",
+      "Nora Yilmaz",
+      "Quinn Rossi",
+      "Quinn Usman",
+      "Ruth Ramos",
+      "Sean Vargas",
+      "Valentina Wagner",
+      "Victor Vargas",
+      "Wei Usman",
+      "Zane Castro",
+      "Zane Meyer"
+    ],
+    "source_id": 248,
+    "source_question": "Which students are connected to databases projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2480
+    }
+  },
+  {
+    "id": 115,
+    "question": "What students have an association with databases?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Adrian Nkosi, Anika Kowalski, Anika Rossi, Ben Ward, Bruno Vargas, Camila Hall, Diana Osei, Ethan Brooks, Fatima Andersen, Felix Reyes, Gabriel Ortiz, Ines Weber, Jade Campbell, Jade Kowalski, Jamal Kruger, James Kim, Jasmine Bello, Keira Hall, Kenji Mbeki, Kenji Torres, Lars Edwards, Leila Eze, Lina Ortiz, Luna Dubois, Malik Baker, Malik Torres, Malik Wagner, Maria Lopez, Nia Nkosi, Noah Gomez, Noah Yilmaz, Nora Yilmaz, Quinn Rossi, Quinn Usman, Ruth Ramos, Sean Vargas, Valentina Wagner, Victor Vargas, Wei Usman, Zane Castro, Zane Meyer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Databases"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Adrian Nkosi",
+      "Anika Kowalski",
+      "Anika Rossi",
+      "Ben Ward",
+      "Bruno Vargas",
+      "Camila Hall",
+      "Diana Osei",
+      "Ethan Brooks",
+      "Fatima Andersen",
+      "Felix Reyes",
+      "Gabriel Ortiz",
+      "Ines Weber",
+      "Jade Campbell",
+      "Jade Kowalski",
+      "Jamal Kruger",
+      "James Kim",
+      "Jasmine Bello",
+      "Keira Hall",
+      "Kenji Mbeki",
+      "Kenji Torres",
+      "Lars Edwards",
+      "Leila Eze",
+      "Lina Ortiz",
+      "Luna Dubois",
+      "Malik Baker",
+      "Malik Torres",
+      "Malik Wagner",
+      "Maria Lopez",
+      "Nia Nkosi",
+      "Noah Gomez",
+      "Noah Yilmaz",
+      "Nora Yilmaz",
+      "Quinn Rossi",
+      "Quinn Usman",
+      "Ruth Ramos",
+      "Sean Vargas",
+      "Valentina Wagner",
+      "Victor Vargas",
+      "Wei Usman",
+      "Zane Castro",
+      "Zane Meyer"
+    ],
+    "source_id": 249,
+    "source_question": "Which students are connected to databases?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2490
+    }
+  },
+  {
+    "id": 116,
+    "question": "What students are enrolled in classes instructed by instructors whose research focuses on database systems?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Adrian Nkosi, Anika Kowalski, Anika Rossi, Ben Ward, Bruno Vargas, Camila Hall, Diana Osei, Ethan Brooks, Fatima Andersen, Felix Reyes, Gabriel Ortiz, Ines Weber, Jade Campbell, Jade Kowalski, Jamal Kruger, James Kim, Jasmine Bello, Keira Hall, Kenji Mbeki, Kenji Torres, Lars Edwards, Leila Eze, Lina Ortiz, Luna Dubois, Malik Baker, Malik Torres, Malik Wagner, Maria Lopez, Nia Nkosi, Noah Gomez, Noah Yilmaz, Nora Yilmaz, Quinn Rossi, Quinn Usman, Ruth Ramos, Sean Vargas, Valentina Wagner, Victor Vargas, Wei Usman, Zane Castro, Zane Meyer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Databases"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Adrian Nkosi",
+      "Anika Kowalski",
+      "Anika Rossi",
+      "Ben Ward",
+      "Bruno Vargas",
+      "Camila Hall",
+      "Diana Osei",
+      "Ethan Brooks",
+      "Fatima Andersen",
+      "Felix Reyes",
+      "Gabriel Ortiz",
+      "Ines Weber",
+      "Jade Campbell",
+      "Jade Kowalski",
+      "Jamal Kruger",
+      "James Kim",
+      "Jasmine Bello",
+      "Keira Hall",
+      "Kenji Mbeki",
+      "Kenji Torres",
+      "Lars Edwards",
+      "Leila Eze",
+      "Lina Ortiz",
+      "Luna Dubois",
+      "Malik Baker",
+      "Malik Torres",
+      "Malik Wagner",
+      "Maria Lopez",
+      "Nia Nkosi",
+      "Noah Gomez",
+      "Noah Yilmaz",
+      "Nora Yilmaz",
+      "Quinn Rossi",
+      "Quinn Usman",
+      "Ruth Ramos",
+      "Sean Vargas",
+      "Valentina Wagner",
+      "Victor Vargas",
+      "Wei Usman",
+      "Zane Castro",
+      "Zane Meyer"
+    ],
+    "source_id": 251,
+    "source_question": "Which students are taking courses taught by professors researching databases?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2510
+    }
+  },
+  {
+    "id": 117,
+    "question": "What students have an association with the field of robotics?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Alba Suzuki, Ann Silva, Ben Larsen, Camila Hall, Daniel Ahmed, Dara Mbeki, Diana Osei, Emeka Kruger, Eva Nash, Fiona Young, Hugo Shah, Jamal Kruger, Javier Torres, Kai Usman, Leo Suzuki, Lina Ito, Malik Campbell, Malik Park, Malik Shah, Marco Zhou, Nia Garcia, Nora Abbott, Omar Ahmed, Priya Sharma, Ravi Ortiz, Ravi Schmidt, Ruth Weber, Sofia Campbell, Theo Vargas, Tom Becker, Valentina Weber, Yara Quinlan, Zane Bauer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Robotics"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Alba Suzuki",
+      "Ann Silva",
+      "Ben Larsen",
+      "Camila Hall",
+      "Daniel Ahmed",
+      "Dara Mbeki",
+      "Diana Osei",
+      "Emeka Kruger",
+      "Eva Nash",
+      "Fiona Young",
+      "Hugo Shah",
+      "Jamal Kruger",
+      "Javier Torres",
+      "Kai Usman",
+      "Leo Suzuki",
+      "Lina Ito",
+      "Malik Campbell",
+      "Malik Park",
+      "Malik Shah",
+      "Marco Zhou",
+      "Nia Garcia",
+      "Nora Abbott",
+      "Omar Ahmed",
+      "Priya Sharma",
+      "Ravi Ortiz",
+      "Ravi Schmidt",
+      "Ruth Weber",
+      "Sofia Campbell",
+      "Theo Vargas",
+      "Tom Becker",
+      "Valentina Weber",
+      "Yara Quinlan",
+      "Zane Bauer"
+    ],
+    "source_id": 254,
+    "source_question": "Which students are connected to robotics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2540
+    }
+  },
+  {
+    "id": 118,
+    "question": "What are the names of students enrolled in classes instructed by instructors who focus on robotics research?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Alba Suzuki, Ann Silva, Ben Larsen, Camila Hall, Daniel Ahmed, Dara Mbeki, Diana Osei, Emeka Kruger, Eva Nash, Fiona Young, Hugo Shah, Jamal Kruger, Javier Torres, Kai Usman, Leo Suzuki, Lina Ito, Malik Campbell, Malik Park, Malik Shah, Marco Zhou, Nia Garcia, Nora Abbott, Omar Ahmed, Priya Sharma, Ravi Ortiz, Ravi Schmidt, Ruth Weber, Sofia Campbell, Theo Vargas, Tom Becker, Valentina Weber, Yara Quinlan, Zane Bauer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Robotics"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Alba Suzuki",
+      "Ann Silva",
+      "Ben Larsen",
+      "Camila Hall",
+      "Daniel Ahmed",
+      "Dara Mbeki",
+      "Diana Osei",
+      "Emeka Kruger",
+      "Eva Nash",
+      "Fiona Young",
+      "Hugo Shah",
+      "Jamal Kruger",
+      "Javier Torres",
+      "Kai Usman",
+      "Leo Suzuki",
+      "Lina Ito",
+      "Malik Campbell",
+      "Malik Park",
+      "Malik Shah",
+      "Marco Zhou",
+      "Nia Garcia",
+      "Nora Abbott",
+      "Omar Ahmed",
+      "Priya Sharma",
+      "Ravi Ortiz",
+      "Ravi Schmidt",
+      "Ruth Weber",
+      "Sofia Campbell",
+      "Theo Vargas",
+      "Tom Becker",
+      "Valentina Weber",
+      "Yara Quinlan",
+      "Zane Bauer"
+    ],
+    "source_id": 256,
+    "source_question": "Which students are taking courses taught by professors researching robotics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2560
+    }
+  },
+  {
+    "id": 119,
+    "question": "What are the students involved in projects related to computer networks?",
+    "category": "graph",
+    "expected_answer_contains": "Bruno Pereira, Daniel Usman, Dara Shah, Felix Ahmed, Fiona Meyer, Hugo Owusu, Hugo Usman, Jasmine Bello, Keira Hall, Keira Ito, Kenji Ahmed, Leila Eze, Malik Baker, Mila Wong, Nora Yilmaz, Quinn Hall, Quinn Rossi, Ravi Ortiz, Sean Banda, Sean Vargas, Sofia Schmidt, Theo Vargas, Wei Usman, Wei Wagner, Zane Bauer, Zane Meyer, Zane Silva, Zane Ward",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Computer Networks"
+    },
+    "expected_items": [
+      "Bruno Pereira",
+      "Daniel Usman",
+      "Dara Shah",
+      "Felix Ahmed",
+      "Fiona Meyer",
+      "Hugo Owusu",
+      "Hugo Usman",
+      "Jasmine Bello",
+      "Keira Hall",
+      "Keira Ito",
+      "Kenji Ahmed",
+      "Leila Eze",
+      "Malik Baker",
+      "Mila Wong",
+      "Nora Yilmaz",
+      "Quinn Hall",
+      "Quinn Rossi",
+      "Ravi Ortiz",
+      "Sean Banda",
+      "Sean Vargas",
+      "Sofia Schmidt",
+      "Theo Vargas",
+      "Wei Usman",
+      "Wei Wagner",
+      "Zane Bauer",
+      "Zane Meyer",
+      "Zane Silva",
+      "Zane Ward"
+    ],
+    "source_id": 258,
+    "source_question": "Which students are connected to computer networks projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2580
+    }
+  },
+  {
+    "id": 120,
+    "question": "What are the connections between students and computer networks?",
+    "category": "graph",
+    "expected_answer_contains": "Bruno Pereira, Daniel Usman, Dara Shah, Felix Ahmed, Fiona Meyer, Hugo Owusu, Hugo Usman, Jasmine Bello, Keira Hall, Keira Ito, Kenji Ahmed, Leila Eze, Malik Baker, Mila Wong, Nora Yilmaz, Quinn Hall, Quinn Rossi, Ravi Ortiz, Sean Banda, Sean Vargas, Sofia Schmidt, Theo Vargas, Wei Usman, Wei Wagner, Zane Bauer, Zane Meyer, Zane Silva, Zane Ward",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Computer Networks"
+    },
+    "expected_items": [
+      "Bruno Pereira",
+      "Daniel Usman",
+      "Dara Shah",
+      "Felix Ahmed",
+      "Fiona Meyer",
+      "Hugo Owusu",
+      "Hugo Usman",
+      "Jasmine Bello",
+      "Keira Hall",
+      "Keira Ito",
+      "Kenji Ahmed",
+      "Leila Eze",
+      "Malik Baker",
+      "Mila Wong",
+      "Nora Yilmaz",
+      "Quinn Hall",
+      "Quinn Rossi",
+      "Ravi Ortiz",
+      "Sean Banda",
+      "Sean Vargas",
+      "Sofia Schmidt",
+      "Theo Vargas",
+      "Wei Usman",
+      "Wei Wagner",
+      "Zane Bauer",
+      "Zane Meyer",
+      "Zane Silva",
+      "Zane Ward"
+    ],
+    "source_id": 259,
+    "source_question": "Which students are connected to computer networks?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2590
+    }
+  },
+  {
+    "id": 121,
+    "question": "What are the connections between students and cybersecurity projects?",
+    "category": "graph",
+    "expected_answer_contains": "Aisha Johnson, Akira Kowalski, Alba Banda, Alba Dubois, Alba Suzuki, Anika Rossi, Ben Costa, Bruno Vargas, Chidi Ito, Emeka Kruger, Eva Nash, Fatima Suzuki, Felix Mbeki, Fiona Costa, Gabriel Ortiz, Javier Torres, Kenji Ahmed, Lars Ahmed, Lars Garcia, Leo Suzuki, Malik Torres, Marco Zhou, Quinn Hall, Rafael Johnson, Sean Nakamura, Theo Vargas, Valentina Weber, Wei Usman, Yara Quinlan, Zane Ahmed",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Cybersecurity"
+    },
+    "expected_items": [
+      "Aisha Johnson",
+      "Akira Kowalski",
+      "Alba Banda",
+      "Alba Dubois",
+      "Alba Suzuki",
+      "Anika Rossi",
+      "Ben Costa",
+      "Bruno Vargas",
+      "Chidi Ito",
+      "Emeka Kruger",
+      "Eva Nash",
+      "Fatima Suzuki",
+      "Felix Mbeki",
+      "Fiona Costa",
+      "Gabriel Ortiz",
+      "Javier Torres",
+      "Kenji Ahmed",
+      "Lars Ahmed",
+      "Lars Garcia",
+      "Leo Suzuki",
+      "Malik Torres",
+      "Marco Zhou",
+      "Quinn Hall",
+      "Rafael Johnson",
+      "Sean Nakamura",
+      "Theo Vargas",
+      "Valentina Weber",
+      "Wei Usman",
+      "Yara Quinlan",
+      "Zane Ahmed"
+    ],
+    "source_id": 263,
+    "source_question": "Which students are connected to cybersecurity projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2630
+    }
+  },
+  {
+    "id": 122,
+    "question": "What are the names of students enrolled in classes led by instructors whose research focuses on cybersecurity?",
+    "category": "graph",
+    "expected_answer_contains": "Aisha Johnson, Akira Kowalski, Alba Banda, Alba Dubois, Alba Suzuki, Anika Rossi, Ben Costa, Bruno Vargas, Chidi Ito, Emeka Kruger, Eva Nash, Fatima Suzuki, Felix Mbeki, Fiona Costa, Gabriel Ortiz, Javier Torres, Kenji Ahmed, Lars Ahmed, Lars Garcia, Leo Suzuki, Malik Torres, Marco Zhou, Quinn Hall, Rafael Johnson, Sean Nakamura, Theo Vargas, Valentina Weber, Wei Usman, Yara Quinlan, Zane Ahmed",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Cybersecurity"
+    },
+    "expected_items": [
+      "Aisha Johnson",
+      "Akira Kowalski",
+      "Alba Banda",
+      "Alba Dubois",
+      "Alba Suzuki",
+      "Anika Rossi",
+      "Ben Costa",
+      "Bruno Vargas",
+      "Chidi Ito",
+      "Emeka Kruger",
+      "Eva Nash",
+      "Fatima Suzuki",
+      "Felix Mbeki",
+      "Fiona Costa",
+      "Gabriel Ortiz",
+      "Javier Torres",
+      "Kenji Ahmed",
+      "Lars Ahmed",
+      "Lars Garcia",
+      "Leo Suzuki",
+      "Malik Torres",
+      "Marco Zhou",
+      "Quinn Hall",
+      "Rafael Johnson",
+      "Sean Nakamura",
+      "Theo Vargas",
+      "Valentina Weber",
+      "Wei Usman",
+      "Yara Quinlan",
+      "Zane Ahmed"
+    ],
+    "source_id": 266,
+    "source_question": "Which students are taking courses taught by professors researching cybersecurity?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2660
+    }
+  },
+  {
+    "id": 123,
+    "question": "What students are involved in projects related to human-computer interaction?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Adrian Nkosi, Aisha Johnson, Akira Kowalski, Amara Shah, Chidi Andersen, Chloe Jensen, Eva Castro, Fiona Costa, Hugo Owusu, Ines Ortiz, Keira Ito, Kenji Torres, Lars Edwards, Leila Eze, Lina Ortiz, Malik Baker, Mila Wong, Noah Gomez, Ruth Ramos, Ruth Reyes, Sean Vargas, Sofia Kowalski, Theo Wong, Valentina Wong, Victor Vargas, Yara Quinlan, Yara Torres, Zane Garcia, Zane Meyer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Human-Computer Interaction"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Adrian Nkosi",
+      "Aisha Johnson",
+      "Akira Kowalski",
+      "Amara Shah",
+      "Chidi Andersen",
+      "Chloe Jensen",
+      "Eva Castro",
+      "Fiona Costa",
+      "Hugo Owusu",
+      "Ines Ortiz",
+      "Keira Ito",
+      "Kenji Torres",
+      "Lars Edwards",
+      "Leila Eze",
+      "Lina Ortiz",
+      "Malik Baker",
+      "Mila Wong",
+      "Noah Gomez",
+      "Ruth Ramos",
+      "Ruth Reyes",
+      "Sean Vargas",
+      "Sofia Kowalski",
+      "Theo Wong",
+      "Valentina Wong",
+      "Victor Vargas",
+      "Yara Quinlan",
+      "Yara Torres",
+      "Zane Garcia",
+      "Zane Meyer"
+    ],
+    "source_id": 268,
+    "source_question": "Which students are connected to human-computer interaction projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2680
+    }
+  },
+  {
+    "id": 124,
+    "question": "What students are involved in the field of human-computer interaction?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Adrian Nkosi, Aisha Johnson, Akira Kowalski, Amara Shah, Chidi Andersen, Chloe Jensen, Eva Castro, Fiona Costa, Hugo Owusu, Ines Ortiz, Keira Ito, Kenji Torres, Lars Edwards, Leila Eze, Lina Ortiz, Malik Baker, Mila Wong, Noah Gomez, Ruth Ramos, Ruth Reyes, Sean Vargas, Sofia Kowalski, Theo Wong, Valentina Wong, Victor Vargas, Yara Quinlan, Yara Torres, Zane Garcia, Zane Meyer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Human-Computer Interaction"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Adrian Nkosi",
+      "Aisha Johnson",
+      "Akira Kowalski",
+      "Amara Shah",
+      "Chidi Andersen",
+      "Chloe Jensen",
+      "Eva Castro",
+      "Fiona Costa",
+      "Hugo Owusu",
+      "Ines Ortiz",
+      "Keira Ito",
+      "Kenji Torres",
+      "Lars Edwards",
+      "Leila Eze",
+      "Lina Ortiz",
+      "Malik Baker",
+      "Mila Wong",
+      "Noah Gomez",
+      "Ruth Ramos",
+      "Ruth Reyes",
+      "Sean Vargas",
+      "Sofia Kowalski",
+      "Theo Wong",
+      "Valentina Wong",
+      "Victor Vargas",
+      "Yara Quinlan",
+      "Yara Torres",
+      "Zane Garcia",
+      "Zane Meyer"
+    ],
+    "source_id": 269,
+    "source_question": "Which students are connected to human-computer interaction?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2690
+    }
+  },
+  {
+    "id": 125,
+    "question": "What is the list of students enrolled in classes led by instructors who focus on human-computer interaction?",
+    "category": "graph",
+    "expected_answer_contains": "Abena Andersen, Adrian Nkosi, Aisha Johnson, Akira Kowalski, Amara Shah, Chidi Andersen, Chloe Jensen, Eva Castro, Fiona Costa, Hugo Owusu, Ines Ortiz, Keira Ito, Kenji Torres, Lars Edwards, Leila Eze, Lina Ortiz, Malik Baker, Mila Wong, Noah Gomez, Ruth Ramos, Ruth Reyes, Sean Vargas, Sofia Kowalski, Theo Wong, Valentina Wong, Victor Vargas, Yara Quinlan, Yara Torres, Zane Garcia, Zane Meyer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Human-Computer Interaction"
+    },
+    "expected_items": [
+      "Abena Andersen",
+      "Adrian Nkosi",
+      "Aisha Johnson",
+      "Akira Kowalski",
+      "Amara Shah",
+      "Chidi Andersen",
+      "Chloe Jensen",
+      "Eva Castro",
+      "Fiona Costa",
+      "Hugo Owusu",
+      "Ines Ortiz",
+      "Keira Ito",
+      "Kenji Torres",
+      "Lars Edwards",
+      "Leila Eze",
+      "Lina Ortiz",
+      "Malik Baker",
+      "Mila Wong",
+      "Noah Gomez",
+      "Ruth Ramos",
+      "Ruth Reyes",
+      "Sean Vargas",
+      "Sofia Kowalski",
+      "Theo Wong",
+      "Valentina Wong",
+      "Victor Vargas",
+      "Yara Quinlan",
+      "Yara Torres",
+      "Zane Garcia",
+      "Zane Meyer"
+    ],
+    "source_id": 270,
+    "source_question": "Which students are taking courses taught by professors involved in human-computer interaction?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2700
+    }
+  },
+  {
+    "id": 126,
+    "question": "What students are involved in research related to signal processing?",
+    "category": "graph",
+    "expected_answer_contains": "Alba Dubois, Alba Suzuki, Ann Silva, Arjun Ortiz, Ben Costa, Ben Larsen, Bruno Pereira, Bruno Vargas, Daniel Usman, Dara Campbell, Dara Shah, Emeka Kruger, Eva Castro, Fatima Suzuki, Fiona Young, Hugo Kaplan, Hugo Shah, Javier Torres, Kai Usman, Kenji Ahmed, Lars Meyer, Leo Suzuki, Malik Campbell, Malik Park, Malik Shah, Malik Torres, Marco Zhou, Mila Banda, Noah Silva, Nora Abbott, Nora Yilmaz, Rafael Johnson, Ravi Ortiz, Ravi Schmidt, Ruth Weber, Sean Banda, Sean Nash, Sofia Campbell, Sofia Schmidt, Theo Vargas, Uma Hall, Valentina Ramos, Valentina Wagner, Valentina Weber, Yara Quinlan, Zane Bauer, Zane Ward",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Signal Processing"
+    },
+    "expected_items": [
+      "Alba Dubois",
+      "Alba Suzuki",
+      "Ann Silva",
+      "Arjun Ortiz",
+      "Ben Costa",
+      "Ben Larsen",
+      "Bruno Pereira",
+      "Bruno Vargas",
+      "Daniel Usman",
+      "Dara Campbell",
+      "Dara Shah",
+      "Emeka Kruger",
+      "Eva Castro",
+      "Fatima Suzuki",
+      "Fiona Young",
+      "Hugo Kaplan",
+      "Hugo Shah",
+      "Javier Torres",
+      "Kai Usman",
+      "Kenji Ahmed",
+      "Lars Meyer",
+      "Leo Suzuki",
+      "Malik Campbell",
+      "Malik Park",
+      "Malik Shah",
+      "Malik Torres",
+      "Marco Zhou",
+      "Mila Banda",
+      "Noah Silva",
+      "Nora Abbott",
+      "Nora Yilmaz",
+      "Rafael Johnson",
+      "Ravi Ortiz",
+      "Ravi Schmidt",
+      "Ruth Weber",
+      "Sean Banda",
+      "Sean Nash",
+      "Sofia Campbell",
+      "Sofia Schmidt",
+      "Theo Vargas",
+      "Uma Hall",
+      "Valentina Ramos",
+      "Valentina Wagner",
+      "Valentina Weber",
+      "Yara Quinlan",
+      "Zane Bauer",
+      "Zane Ward"
+    ],
+    "source_id": 272,
+    "source_question": "Which students are connected to signal processing research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2720
+    }
+  },
+  {
+    "id": 127,
+    "question": "What students are enrolled in classes instructed by faculty members with expertise in signal processing?",
+    "category": "graph",
+    "expected_answer_contains": "Alba Dubois, Alba Suzuki, Ann Silva, Arjun Ortiz, Ben Costa, Ben Larsen, Bruno Pereira, Bruno Vargas, Daniel Usman, Dara Campbell, Dara Shah, Emeka Kruger, Eva Castro, Fatima Suzuki, Fiona Young, Hugo Kaplan, Hugo Shah, Javier Torres, Kai Usman, Kenji Ahmed, Lars Meyer, Leo Suzuki, Malik Campbell, Malik Park, Malik Shah, Malik Torres, Marco Zhou, Mila Banda, Noah Silva, Nora Abbott, Nora Yilmaz, Rafael Johnson, Ravi Ortiz, Ravi Schmidt, Ruth Weber, Sean Banda, Sean Nash, Sofia Campbell, Sofia Schmidt, Theo Vargas, Uma Hall, Valentina Ramos, Valentina Wagner, Valentina Weber, Yara Quinlan, Zane Bauer, Zane Ward",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Signal Processing"
+    },
+    "expected_items": [
+      "Alba Dubois",
+      "Alba Suzuki",
+      "Ann Silva",
+      "Arjun Ortiz",
+      "Ben Costa",
+      "Ben Larsen",
+      "Bruno Pereira",
+      "Bruno Vargas",
+      "Daniel Usman",
+      "Dara Campbell",
+      "Dara Shah",
+      "Emeka Kruger",
+      "Eva Castro",
+      "Fatima Suzuki",
+      "Fiona Young",
+      "Hugo Kaplan",
+      "Hugo Shah",
+      "Javier Torres",
+      "Kai Usman",
+      "Kenji Ahmed",
+      "Lars Meyer",
+      "Leo Suzuki",
+      "Malik Campbell",
+      "Malik Park",
+      "Malik Shah",
+      "Malik Torres",
+      "Marco Zhou",
+      "Mila Banda",
+      "Noah Silva",
+      "Nora Abbott",
+      "Nora Yilmaz",
+      "Rafael Johnson",
+      "Ravi Ortiz",
+      "Ravi Schmidt",
+      "Ruth Weber",
+      "Sean Banda",
+      "Sean Nash",
+      "Sofia Campbell",
+      "Sofia Schmidt",
+      "Theo Vargas",
+      "Uma Hall",
+      "Valentina Ramos",
+      "Valentina Wagner",
+      "Valentina Weber",
+      "Yara Quinlan",
+      "Zane Bauer",
+      "Zane Ward"
+    ],
+    "source_id": 276,
+    "source_question": "Which students are taking courses taught by professors researching signal processing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2760
+    }
+  },
+  {
+    "id": 128,
+    "question": "What are the names of students enrolled in classes led by instructors whose research focuses on power systems?",
+    "category": "graph",
+    "expected_answer_contains": "Amara Shah, Ben Larsen, Bruno Pereira, Chloe Larsen, Daniel Usman, Dara Campbell, Emeka Kruger, Fatima Suzuki, Fiona Young, Kai Usman, Lars Berg, Malik Campbell, Ravi Schmidt, Sean Banda, Sofia Campbell, Sofia Schmidt, Theo Vargas, Uma Hall, Valentina Wagner, Zane Bauer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Power Systems"
+    },
+    "expected_items": [
+      "Amara Shah",
+      "Ben Larsen",
+      "Bruno Pereira",
+      "Chloe Larsen",
+      "Daniel Usman",
+      "Dara Campbell",
+      "Emeka Kruger",
+      "Fatima Suzuki",
+      "Fiona Young",
+      "Kai Usman",
+      "Lars Berg",
+      "Malik Campbell",
+      "Ravi Schmidt",
+      "Sean Banda",
+      "Sofia Campbell",
+      "Sofia Schmidt",
+      "Theo Vargas",
+      "Uma Hall",
+      "Valentina Wagner",
+      "Zane Bauer"
+    ],
+    "source_id": 280,
+    "source_question": "Which students are taking courses taught by professors involved in power systems?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2800
+    }
+  },
+  {
+    "id": 129,
+    "question": "What are the links between students and quantum computing projects?",
+    "category": "graph",
+    "expected_answer_contains": "Aisha Johnson, Alba Banda, Alba Suzuki, Arjun Ortiz, Arjun Suzuki, Ben Costa, Bruno Vargas, Dara Mbeki, Eva Nash, Felix Ahmed, Felix Mbeki, Jade Kowalski, Keira Ford, Lars Garcia, Lars Meyer, Leo Suzuki, Theo Wong, Wei Wagner, Zane Ahmed",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Aisha Johnson",
+      "Alba Banda",
+      "Alba Suzuki",
+      "Arjun Ortiz",
+      "Arjun Suzuki",
+      "Ben Costa",
+      "Bruno Vargas",
+      "Dara Mbeki",
+      "Eva Nash",
+      "Felix Ahmed",
+      "Felix Mbeki",
+      "Jade Kowalski",
+      "Keira Ford",
+      "Lars Garcia",
+      "Lars Meyer",
+      "Leo Suzuki",
+      "Theo Wong",
+      "Wei Wagner",
+      "Zane Ahmed"
+    ],
+    "source_id": 288,
+    "source_question": "Which students are connected to quantum computing projects?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2880
+    }
+  },
+  {
+    "id": 130,
+    "question": "What students are involved in the study of quantum computing?",
+    "category": "graph",
+    "expected_answer_contains": "Aisha Johnson, Alba Banda, Alba Suzuki, Arjun Ortiz, Arjun Suzuki, Ben Costa, Bruno Vargas, Dara Mbeki, Eva Nash, Felix Ahmed, Felix Mbeki, Jade Kowalski, Keira Ford, Lars Garcia, Lars Meyer, Leo Suzuki, Theo Wong, Wei Wagner, Zane Ahmed",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Aisha Johnson",
+      "Alba Banda",
+      "Alba Suzuki",
+      "Arjun Ortiz",
+      "Arjun Suzuki",
+      "Ben Costa",
+      "Bruno Vargas",
+      "Dara Mbeki",
+      "Eva Nash",
+      "Felix Ahmed",
+      "Felix Mbeki",
+      "Jade Kowalski",
+      "Keira Ford",
+      "Lars Garcia",
+      "Lars Meyer",
+      "Leo Suzuki",
+      "Theo Wong",
+      "Wei Wagner",
+      "Zane Ahmed"
+    ],
+    "source_id": 289,
+    "source_question": "Which students are connected to quantum computing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2890
+    }
+  },
+  {
+    "id": 131,
+    "question": "What is the list of students enrolled in classes led by instructors who focus on quantum computing research?",
+    "category": "graph",
+    "expected_answer_contains": "Aisha Johnson, Alba Banda, Alba Suzuki, Arjun Ortiz, Arjun Suzuki, Ben Costa, Bruno Vargas, Dara Mbeki, Eva Nash, Felix Ahmed, Felix Mbeki, Jade Kowalski, Keira Ford, Lars Garcia, Lars Meyer, Leo Suzuki, Theo Wong, Wei Wagner, Zane Ahmed",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Aisha Johnson",
+      "Alba Banda",
+      "Alba Suzuki",
+      "Arjun Ortiz",
+      "Arjun Suzuki",
+      "Ben Costa",
+      "Bruno Vargas",
+      "Dara Mbeki",
+      "Eva Nash",
+      "Felix Ahmed",
+      "Felix Mbeki",
+      "Jade Kowalski",
+      "Keira Ford",
+      "Lars Garcia",
+      "Lars Meyer",
+      "Leo Suzuki",
+      "Theo Wong",
+      "Wei Wagner",
+      "Zane Ahmed"
+    ],
+    "source_id": 290,
+    "source_question": "Which students are taking courses taught by professors involved in quantum computing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2900
+    }
+  },
+  {
+    "id": 132,
+    "question": "What are the students enrolled in classes instructed by faculty members whose research focuses on quantum computing?",
+    "category": "graph",
+    "expected_answer_contains": "Aisha Johnson, Alba Banda, Alba Suzuki, Arjun Ortiz, Arjun Suzuki, Ben Costa, Bruno Vargas, Dara Mbeki, Eva Nash, Felix Ahmed, Felix Mbeki, Jade Kowalski, Keira Ford, Lars Garcia, Lars Meyer, Leo Suzuki, Theo Wong, Wei Wagner, Zane Ahmed",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Quantum Computing"
+    },
+    "expected_items": [
+      "Aisha Johnson",
+      "Alba Banda",
+      "Alba Suzuki",
+      "Arjun Ortiz",
+      "Arjun Suzuki",
+      "Ben Costa",
+      "Bruno Vargas",
+      "Dara Mbeki",
+      "Eva Nash",
+      "Felix Ahmed",
+      "Felix Mbeki",
+      "Jade Kowalski",
+      "Keira Ford",
+      "Lars Garcia",
+      "Lars Meyer",
+      "Leo Suzuki",
+      "Theo Wong",
+      "Wei Wagner",
+      "Zane Ahmed"
+    ],
+    "source_id": 291,
+    "source_question": "Which students are taking courses taught by professors researching quantum computing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2910
+    }
+  },
+  {
+    "id": 133,
+    "question": "What students are involved in studies related to numerical optimization?",
+    "category": "graph",
+    "expected_answer_contains": "Anika Kowalski, Ann Silva, Bruno Pereira, Chidi Gomez, Chidi Rossi, Chloe Jensen, Chloe Larsen, Daniel Ahmed, Emeka Kruger, Felix Mbeki, Hugo Usman, Ines Ortiz, Ines Santos, Jasmine Bello, Jasmine Castro, Keira Ito, Kenji Torres, Lars Garcia, Lina Ito, Luna Bauer, Marco Dubois, Mila Banda, Nia Eze, Nia Garcia, Noah Edwards, Noah Gomez, Omar Ahmed, Quinn Hall, Rafael Johnson, Ruth Nakamura, Ruth Reyes, Sami Eze, Sean Banda, Sean Garcia, Valentina Ward, Victor Santos, Yara Torres, Zane Ahmed, Zane Castro",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Numerical Optimization"
+    },
+    "expected_items": [
+      "Anika Kowalski",
+      "Ann Silva",
+      "Bruno Pereira",
+      "Chidi Gomez",
+      "Chidi Rossi",
+      "Chloe Jensen",
+      "Chloe Larsen",
+      "Daniel Ahmed",
+      "Emeka Kruger",
+      "Felix Mbeki",
+      "Hugo Usman",
+      "Ines Ortiz",
+      "Ines Santos",
+      "Jasmine Bello",
+      "Jasmine Castro",
+      "Keira Ito",
+      "Kenji Torres",
+      "Lars Garcia",
+      "Lina Ito",
+      "Luna Bauer",
+      "Marco Dubois",
+      "Mila Banda",
+      "Nia Eze",
+      "Nia Garcia",
+      "Noah Edwards",
+      "Noah Gomez",
+      "Omar Ahmed",
+      "Quinn Hall",
+      "Rafael Johnson",
+      "Ruth Nakamura",
+      "Ruth Reyes",
+      "Sami Eze",
+      "Sean Banda",
+      "Sean Garcia",
+      "Valentina Ward",
+      "Victor Santos",
+      "Yara Torres",
+      "Zane Ahmed",
+      "Zane Castro"
+    ],
+    "source_id": 292,
+    "source_question": "Which students are connected to numerical optimization research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2920
+    }
+  },
+  {
+    "id": 134,
+    "question": "What students are involved in studies related to renewable energy?",
+    "category": "graph",
+    "expected_answer_contains": "Alba Banda, Amara Shah, Arjun Ortiz, Ben Larsen, Bruno Pereira, Camila Hall, Chloe Larsen, Dara Mbeki, Emeka Kruger, Felix Ahmed, Jade Kowalski, Javier Torres, Kai Usman, Keira Ford, Lars Berg, Leo Suzuki, Lina Ito, Malik Campbell, Yara Quinlan, Zane Bauer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Renewable Energy"
+    },
+    "expected_items": [
+      "Alba Banda",
+      "Amara Shah",
+      "Arjun Ortiz",
+      "Ben Larsen",
+      "Bruno Pereira",
+      "Camila Hall",
+      "Chloe Larsen",
+      "Dara Mbeki",
+      "Emeka Kruger",
+      "Felix Ahmed",
+      "Jade Kowalski",
+      "Javier Torres",
+      "Kai Usman",
+      "Keira Ford",
+      "Lars Berg",
+      "Leo Suzuki",
+      "Lina Ito",
+      "Malik Campbell",
+      "Yara Quinlan",
+      "Zane Bauer"
+    ],
+    "source_id": 297,
+    "source_question": "Which students are connected to renewable energy research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 2970
+    }
+  },
+  {
+    "id": 135,
+    "question": "What students are enrolled in classes led by instructors who focus on renewable energy research?",
+    "category": "graph",
+    "expected_answer_contains": "Alba Banda, Amara Shah, Arjun Ortiz, Ben Larsen, Bruno Pereira, Camila Hall, Chloe Larsen, Dara Mbeki, Emeka Kruger, Felix Ahmed, Jade Kowalski, Javier Torres, Kai Usman, Keira Ford, Lars Berg, Leo Suzuki, Lina Ito, Malik Campbell, Yara Quinlan, Zane Bauer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Renewable Energy"
+    },
+    "expected_items": [
+      "Alba Banda",
+      "Amara Shah",
+      "Arjun Ortiz",
+      "Ben Larsen",
+      "Bruno Pereira",
+      "Camila Hall",
+      "Chloe Larsen",
+      "Dara Mbeki",
+      "Emeka Kruger",
+      "Felix Ahmed",
+      "Jade Kowalski",
+      "Javier Torres",
+      "Kai Usman",
+      "Keira Ford",
+      "Lars Berg",
+      "Leo Suzuki",
+      "Lina Ito",
+      "Malik Campbell",
+      "Yara Quinlan",
+      "Zane Bauer"
+    ],
+    "source_id": 300,
+    "source_question": "Which students are taking courses taught by professors involved in renewable energy?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3000
+    }
+  },
+  {
+    "id": 136,
+    "question": "What are the names of students enrolled in classes instructed by educators focused on renewable energy research?",
+    "category": "graph",
+    "expected_answer_contains": "Alba Banda, Amara Shah, Arjun Ortiz, Ben Larsen, Bruno Pereira, Camila Hall, Chloe Larsen, Dara Mbeki, Emeka Kruger, Felix Ahmed, Jade Kowalski, Javier Torres, Kai Usman, Keira Ford, Lars Berg, Leo Suzuki, Lina Ito, Malik Campbell, Yara Quinlan, Zane Bauer",
+    "expected_intent": "students_connected_to_research_area",
+    "expected_params": {
+      "area_fragment": "Renewable Energy"
+    },
+    "expected_items": [
+      "Alba Banda",
+      "Amara Shah",
+      "Arjun Ortiz",
+      "Ben Larsen",
+      "Bruno Pereira",
+      "Camila Hall",
+      "Chloe Larsen",
+      "Dara Mbeki",
+      "Emeka Kruger",
+      "Felix Ahmed",
+      "Jade Kowalski",
+      "Javier Torres",
+      "Kai Usman",
+      "Keira Ford",
+      "Lars Berg",
+      "Leo Suzuki",
+      "Lina Ito",
+      "Malik Campbell",
+      "Yara Quinlan",
+      "Zane Bauer"
+    ],
+    "source_id": 301,
+    "source_question": "Which students are taking courses taught by professors researching renewable energy?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3010
+    }
+  },
+  {
+    "id": 137,
+    "question": "Can you suggest courses that cover topics comparable to those in Network Protocols?",
+    "category": "vector",
+    "expected_answer_contains": "Network Protocols",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Network Protocols",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Network Protocols"
+    ],
+    "source_id": 310,
+    "source_question": "What courses are similar to Network Protocols?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3100
+    }
+  },
+  {
+    "id": 138,
+    "question": "Could you recommend courses that have a focus similar to that of Wireless Networking?",
+    "category": "vector",
+    "expected_answer_contains": "Wireless Networking",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Wireless Networking",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Wireless Networking"
+    ],
+    "source_id": 311,
+    "source_question": "What courses are similar to Wireless Networking?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3110
+    }
+  },
+  {
+    "id": 139,
+    "question": "Could you suggest courses that have a focus similar to Interaction Design?",
+    "category": "vector",
+    "expected_answer_contains": "Interaction Design",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Interaction Design",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Interaction Design"
+    ],
+    "source_id": 314,
+    "source_question": "What courses are similar to Interaction Design?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3140
+    }
+  },
+  {
+    "id": 140,
+    "question": "Could you recommend other courses that cover topics similar to those in Information Retrieval?",
+    "category": "vector",
+    "expected_answer_contains": "Information Retrieval",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Information Retrieval",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Information Retrieval"
+    ],
+    "source_id": 317,
+    "source_question": "What courses are similar to Information Retrieval?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3170
+    }
+  },
+  {
+    "id": 141,
+    "question": "Could you suggest courses that have a focus similar to Software Testing?",
+    "category": "vector",
+    "expected_answer_contains": "Software Testing",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Software Testing",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Software Testing"
+    ],
+    "source_id": 320,
+    "source_question": "What courses are similar to Software Testing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3200
+    }
+  },
+  {
+    "id": 142,
+    "question": "Could you suggest other courses that cover topics similar to those in Control Systems Engineering?",
+    "category": "vector",
+    "expected_answer_contains": "Control Systems Engineering",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Control Systems Engineering",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Control Systems Engineering"
+    ],
+    "source_id": 322,
+    "source_question": "What courses are similar to Control Systems Engineering?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3220
+    }
+  },
+  {
+    "id": 143,
+    "question": "Could you suggest other courses that cover topics similar to those in Digital Signal Processing?",
+    "category": "vector",
+    "expected_answer_contains": "Digital Signal Processing",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Digital Signal Processing",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Digital Signal Processing"
+    ],
+    "source_id": 323,
+    "source_question": "What courses are similar to Digital Signal Processing?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3230
+    }
+  },
+  {
+    "id": 144,
+    "question": "Which courses cover topics related to VLSI Design?",
+    "category": "vector",
+    "expected_answer_contains": "VLSI Design",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "VLSI Design",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "VLSI Design"
+    ],
+    "source_id": 326,
+    "source_question": "What courses are similar to VLSI Design?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3260
+    }
+  },
+  {
+    "id": 145,
+    "question": "Which courses cover topics comparable to those in Circuit Analysis?",
+    "category": "vector",
+    "expected_answer_contains": "Circuit Analysis",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Circuit Analysis",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Circuit Analysis"
+    ],
+    "source_id": 327,
+    "source_question": "What courses are similar to Circuit Analysis?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3270
+    }
+  },
+  {
+    "id": 146,
+    "question": "Which other courses cover topics related to Numerical Methods?",
+    "category": "vector",
+    "expected_answer_contains": "Numerical Methods",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Numerical Methods",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Numerical Methods"
+    ],
+    "source_id": 333,
+    "source_question": "What courses are similar to Numerical Methods?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3330
+    }
+  },
+  {
+    "id": 147,
+    "question": "Could you recommend courses that cover topics comparable to those in Fluid Mechanics?",
+    "category": "vector",
+    "expected_answer_contains": "Fluid Mechanics",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Fluid Mechanics",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Fluid Mechanics"
+    ],
+    "source_id": 337,
+    "source_question": "What courses are similar to Fluid Mechanics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3370
+    }
+  },
+  {
+    "id": 148,
+    "question": "Could you recommend courses that share significant overlap with Biomechanics?",
+    "category": "vector",
+    "expected_answer_contains": "Biomechanics",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Biomechanics",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Biomechanics"
+    ],
+    "source_id": 339,
+    "source_question": "What courses are similar to Biomechanics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3390
+    }
+  },
+  {
+    "id": 149,
+    "question": "Could you suggest courses that have a focus similar to that of Medical Imaging?",
+    "category": "vector",
+    "expected_answer_contains": "Medical Imaging",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Medical Imaging",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Medical Imaging"
+    ],
+    "source_id": 340,
+    "source_question": "What courses are similar to Medical Imaging?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3400
+    }
+  },
+  {
+    "id": 150,
+    "question": "Which other courses cover topics comparable to those in Computational Physics?",
+    "category": "vector",
+    "expected_answer_contains": "Computational Physics",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "Computational Physics",
+      "doc_type": "course"
+    },
+    "expected_items": [
+      "Computational Physics"
+    ],
+    "source_id": 344,
+    "source_question": "What courses are similar to Computational Physics?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3440
+    }
+  },
+  {
+    "id": 151,
+    "question": "Could you provide information on studies concerning the autonomous navigation of drones in unknown outdoor environments?",
+    "category": "vector",
+    "expected_answer_contains": "Autonomous Drone Navigation",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "drones flying in unmapped outdoor areas",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Autonomous Drone Navigation"
+    ],
+    "source_id": 349,
+    "source_question": "What research is related to drones flying in unmapped outdoor areas?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3490
+    }
+  },
+  {
+    "id": 152,
+    "question": "Could you provide examples of research focused on making diagnosis models understandable for medical professionals?",
+    "category": "vector",
+    "expected_answer_contains": "Explainable Models for Clinical Decision Support",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "interpretable diagnosis models for doctors",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Explainable Models for Clinical Decision Support"
+    ],
+    "source_id": 351,
+    "source_question": "What research is related to interpretable diagnosis models for doctors?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3510
+    }
+  },
+  {
+    "id": 153,
+    "question": "What are the research projects focused on making AI recommendation systems understandable for medical professionals?",
+    "category": "vector",
+    "expected_answer_contains": "Explainable Models for Clinical Decision Support",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "explaining AI recommendations to physicians",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Explainable Models for Clinical Decision Support"
+    ],
+    "source_id": 352,
+    "source_question": "Which research projects are about explaining AI recommendations to physicians?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3520
+    }
+  },
+  {
+    "id": 154,
+    "question": "What machine translation studies are focused on less commonly taught languages?",
+    "category": "vector",
+    "expected_answer_contains": "Low-Resource Machine Translation",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "machine translation for rare languages",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Low-Resource Machine Translation"
+    ],
+    "source_id": 354,
+    "source_question": "Which research projects are about machine translation for rare languages?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3540
+    }
+  },
+  {
+    "id": 155,
+    "question": "Are there any studies exploring the use of machine learning models as an alternative to B-trees?",
+    "category": "vector",
+    "expected_answer_contains": "Learned Index Structures",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "replacing B-trees with learned models",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Learned Index Structures"
+    ],
+    "source_id": 355,
+    "source_question": "What research is related to replacing B-trees with learned models?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3550
+    }
+  },
+  {
+    "id": 156,
+    "question": "Could you provide information on studies focusing on data lineage in the context of reproducible scientific research?",
+    "category": "vector",
+    "expected_answer_contains": "Provenance Tracking for Scientific Data",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "data lineage for reproducible science",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Provenance Tracking for Scientific Data"
+    ],
+    "source_id": 357,
+    "source_question": "What research is related to data lineage for reproducible science?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3570
+    }
+  },
+  {
+    "id": 157,
+    "question": "What are some research initiatives focused on haptic feedback in the context of remotely operated surgical instruments?",
+    "category": "vector",
+    "expected_answer_contains": "Surgical Robot Assistance",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "haptic feedback for teleoperated instruments",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Surgical Robot Assistance"
+    ],
+    "source_id": 362,
+    "source_question": "Which research projects are about haptic feedback for teleoperated instruments?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3620
+    }
+  },
+  {
+    "id": 158,
+    "question": "Can you identify any research areas focused on internet services provided by satellites in low Earth orbit?",
+    "category": "vector",
+    "expected_answer_contains": "Satellite Internet Latency",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "low-earth-orbit satellite internet",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Satellite Internet Latency"
+    ],
+    "source_id": 365,
+    "source_question": "What research is related to low-earth-orbit satellite internet?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3650
+    }
+  },
+  {
+    "id": 159,
+    "question": "What research studies focus on minimizing internet latency via satellite technology?",
+    "category": "vector",
+    "expected_answer_contains": "Satellite Internet Latency",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "reducing internet delay through satellites",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Satellite Internet Latency"
+    ],
+    "source_id": 366,
+    "source_question": "Which research projects are about reducing internet delay through satellites?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3660
+    }
+  },
+  {
+    "id": 160,
+    "question": "Could you identify any research focused on lattice-based key exchange mechanisms?",
+    "category": "vector",
+    "expected_answer_contains": "Post-Quantum Cryptographic Protocols",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "lattice-based key exchange",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Post-Quantum Cryptographic Protocols"
+    ],
+    "source_id": 369,
+    "source_question": "What research is related to lattice-based key exchange?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3690
+    }
+  },
+  {
+    "id": 161,
+    "question": "What are the research initiatives focused on the security of factory control systems?",
+    "category": "vector",
+    "expected_answer_contains": "Intrusion Detection for Industrial Control",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "securing factory control networks",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Intrusion Detection for Industrial Control"
+    ],
+    "source_id": 372,
+    "source_question": "Which research projects are about securing factory control networks?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3720
+    }
+  },
+  {
+    "id": 162,
+    "question": "Could you provide information on studies focusing on screen magnification techniques designed to assist individuals with vision impairments?",
+    "category": "vector",
+    "expected_answer_contains": "Accessible Interfaces for Low-Vision Users",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "screen magnification for people with impaired eyesight",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Accessible Interfaces for Low-Vision Users"
+    ],
+    "source_id": 373,
+    "source_question": "What research is related to screen magnification for people with impaired eyesight?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3730
+    }
+  },
+  {
+    "id": 163,
+    "question": "What research initiatives focus on improving accessibility for individuals with blindness and low vision?",
+    "category": "vector",
+    "expected_answer_contains": "Accessible Interfaces for Low-Vision Users",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "accessibility for blind and low-vision users",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Accessible Interfaces for Low-Vision Users"
+    ],
+    "source_id": 374,
+    "source_question": "Which research projects are about accessibility for blind and low-vision users?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3740
+    }
+  },
+  {
+    "id": 164,
+    "question": "What virtual reality skill training research projects are available?",
+    "category": "vector",
+    "expected_answer_contains": "Virtual Reality Training Simulators",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "virtual reality skill training",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Virtual Reality Training Simulators"
+    ],
+    "source_id": 376,
+    "source_question": "Which research projects are about virtual reality skill training?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3760
+    }
+  },
+  {
+    "id": 165,
+    "question": "Could you provide information on studies involving gesture-based control without physical contact?",
+    "category": "vector",
+    "expected_answer_contains": "Radar Gesture Recognition",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "touchless control using hand gestures",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Radar Gesture Recognition"
+    ],
+    "source_id": 379,
+    "source_question": "What research is related to touchless control using hand gestures?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3790
+    }
+  },
+  {
+    "id": 166,
+    "question": "What are some research initiatives focused on wearable technology for heart monitoring?",
+    "category": "vector",
+    "expected_answer_contains": "Wearable Heart Monitoring",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "wearable cardiac monitoring",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Wearable Heart Monitoring"
+    ],
+    "source_id": 382,
+    "source_question": "Which research projects are about wearable cardiac monitoring?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3820
+    }
+  },
+  {
+    "id": 167,
+    "question": "What research studies focus on predicting battery deterioration?",
+    "category": "vector",
+    "expected_answer_contains": "Battery Health Monitoring",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "battery degradation estimation",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Battery Health Monitoring"
+    ],
+    "source_id": 388,
+    "source_question": "Which research projects are about battery degradation estimation?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3880
+    }
+  },
+  {
+    "id": 168,
+    "question": "Can you identify any research focused on detecting cancer-related mutations within individual genetic profiles?",
+    "category": "vector",
+    "expected_answer_contains": "Cancer Genomics Pipelines",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "finding tumour mutations in patient genomes",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Cancer Genomics Pipelines"
+    ],
+    "source_id": 391,
+    "source_question": "What research is related to finding tumour mutations in patient genomes?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3910
+    }
+  },
+  {
+    "id": 169,
+    "question": "What are some research initiatives focused on safeguarding qubits against decoherence?",
+    "category": "vector",
+    "expected_answer_contains": "Superconducting Qubit Error Correction",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "protecting qubits from decoherence",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Superconducting Qubit Error Correction"
+    ],
+    "source_id": 394,
+    "source_question": "Which research projects are about protecting qubits from decoherence?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3940
+    }
+  },
+  {
+    "id": 170,
+    "question": "What logistics research projects involve dealing with extremely large constraint sets?",
+    "category": "vector",
+    "expected_answer_contains": "Large-Scale Linear Programming",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "logistics problems with millions of constraints",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Large-Scale Linear Programming"
+    ],
+    "source_id": 398,
+    "source_question": "Which research projects are about logistics problems with millions of constraints?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3980
+    }
+  },
+  {
+    "id": 171,
+    "question": "Could you provide examples of research that explores evolutionary algorithms in the context of black-box model optimization?",
+    "category": "vector",
+    "expected_answer_contains": "Gradient-Free Optimization",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "evolutionary search for black-box models",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Gradient-Free Optimization"
+    ],
+    "source_id": 399,
+    "source_question": "What research is related to evolutionary search for black-box models?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 3990
+    }
+  },
+  {
+    "id": 172,
+    "question": "Can you identify any studies focused on perovskite photovoltaic materials?",
+    "category": "vector",
+    "expected_answer_contains": "Perovskite Solar Cells",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "perovskite photovoltaic materials",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Perovskite Solar Cells"
+    ],
+    "source_id": 403,
+    "source_question": "What research is related to perovskite photovoltaic materials?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4030
+    }
+  },
+  {
+    "id": 173,
+    "question": "What are some research initiatives focused on developing affordable and highly efficient solar cells?",
+    "category": "vector",
+    "expected_answer_contains": "Perovskite Solar Cells",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "low-cost high-efficiency solar cells",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Perovskite Solar Cells"
+    ],
+    "source_id": 404,
+    "source_question": "Which research projects are about low-cost high-efficiency solar cells?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4040
+    }
+  },
+  {
+    "id": 174,
+    "question": "What research initiatives focus on predicting disease spread using mobility data?",
+    "category": "vector",
+    "expected_answer_contains": "Statistical Learning for Epidemic Forecasting",
+    "expected_intent": "semantic_search",
+    "expected_params": {
+      "query": "forecasting disease spread from mobility data",
+      "doc_type": "research_project"
+    },
+    "expected_items": [
+      "Statistical Learning for Epidemic Forecasting"
+    ],
+    "source_id": 406,
+    "source_question": "Which research projects are about forecasting disease spread from mobility data?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4060
+    }
+  },
+  {
+    "id": 175,
+    "question": "Display the connections of Tom Becker's research through courses and instructors.",
+    "category": "hybrid",
+    "expected_answer_contains": "Tom Becker is connected to 2 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Tom Becker"
+    },
+    "expected_items": [
+      "Robotics Fundamentals -> Autonomous Drone Navigation",
+      "Robotics Fundamentals -> Surgical Robot Assistance"
+    ],
+    "source_id": 412,
+    "source_question": "Show the research Tom Becker is connected through relationships to via courses and professors.",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4120
+    }
+  },
+  {
+    "id": 176,
+    "question": "In what ways are Quinn Usman's connections with professors and research projects interlinked?",
+    "category": "hybrid",
+    "expected_answer_contains": "Quinn Usman is connected to 5 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Quinn Usman"
+    },
+    "expected_items": [
+      "Database Systems -> Learned Index Structures",
+      "Database Systems -> Query Optimization in Distributed Databases",
+      "Distributed Data Management -> Learned Index Structures",
+      "Distributed Data Management -> Query Optimization in Distributed Databases",
+      "Software Testing -> Provenance Tracking for Scientific Data"
+    ],
+    "source_id": 414,
+    "source_question": "How is Quinn Usman connected through multiple relationships to professors and research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4140
+    }
+  },
+  {
+    "id": 177,
+    "question": "What courses, instructors, and scholarly endeavors are linked to Lars Ahmed via multiple connections?",
+    "category": "hybrid",
+    "expected_answer_contains": "Lars Ahmed is connected to 7 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Lars Ahmed"
+    },
+    "expected_items": [
+      "Applied Cryptography -> Intrusion Detection for Industrial Control",
+      "Applied Cryptography -> Phishing Detection with Email Forensics",
+      "Applied Cryptography -> Post-Quantum Cryptographic Protocols",
+      "Information Retrieval -> Explainable Models for Clinical Decision Support",
+      "Information Retrieval -> Low-Resource Machine Translation",
+      "Statistical Inference -> Cancer Genomics Pipelines",
+      "Statistical Inference -> Statistical Learning for Epidemic Forecasting"
+    ],
+    "source_id": 419,
+    "source_question": "Which courses, professors, and research projects is Lars Ahmed connected to through multiple relationships?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4190
+    }
+  },
+  {
+    "id": 178,
+    "question": "What are the various connections Theo Wong has with professors and research projects?",
+    "category": "hybrid",
+    "expected_answer_contains": "Theo Wong is connected to 3 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Theo Wong"
+    },
+    "expected_items": [
+      "Computational Physics -> Protein Folding Simulation",
+      "Computational Physics -> Quantum Algorithms for Chemistry",
+      "Operating Systems -> Virtual Reality Training Simulators"
+    ],
+    "source_id": 420,
+    "source_question": "How is Theo Wong connected through multiple relationships to professors and research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4200
+    }
+  },
+  {
+    "id": 179,
+    "question": "What courses, instructors, and research initiatives are Zane Garcia involved in through various connections?",
+    "category": "hybrid",
+    "expected_answer_contains": "Zane Garcia is connected to 5 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Zane Garcia"
+    },
+    "expected_items": [
+      "Algorithm Design and Analysis -> Virtual Reality Training Simulators",
+      "Cloud Computing -> Accessible Interfaces for Low-Vision Users",
+      "Cloud Computing -> Virtual Reality Training Simulators",
+      "Interaction Design -> Accessible Interfaces for Low-Vision Users",
+      "Interaction Design -> Virtual Reality Training Simulators"
+    ],
+    "source_id": 425,
+    "source_question": "Which courses, professors, and research projects is Zane Garcia connected to through multiple relationships?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4250
+    }
+  },
+  {
+    "id": 180,
+    "question": "What are the various connections that link Sean Vargas to faculty members and research projects?",
+    "category": "hybrid",
+    "expected_answer_contains": "Sean Vargas is connected to 5 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Sean Vargas"
+    },
+    "expected_items": [
+      "Distributed Data Management -> Learned Index Structures",
+      "Distributed Data Management -> Query Optimization in Distributed Databases",
+      "Network Protocols -> Satellite Internet Latency",
+      "Network Protocols -> Software-Defined Campus Networks",
+      "Operating Systems -> Virtual Reality Training Simulators"
+    ],
+    "source_id": 426,
+    "source_question": "How is Sean Vargas connected through multiple relationships to professors and research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4260
+    }
+  },
+  {
+    "id": 181,
+    "question": "In what ways are Dara Mbeki's connections to various professors and research projects multifaceted?",
+    "category": "hybrid",
+    "expected_answer_contains": "Dara Mbeki is connected to 4 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Dara Mbeki"
+    },
+    "expected_items": [
+      "Control Systems Engineering -> Autonomous Drone Navigation",
+      "Control Systems Engineering -> Surgical Robot Assistance",
+      "Solid State Physics -> Perovskite Solar Cells",
+      "Solid State Physics -> Superconducting Qubit Error Correction"
+    ],
+    "source_id": 432,
+    "source_question": "How is Dara Mbeki connected through multiple relationships to professors and research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4320
+    }
+  },
+  {
+    "id": 182,
+    "question": "What courses, instructors, and research endeavors are Quinn Hall involved in via several connections?",
+    "category": "hybrid",
+    "expected_answer_contains": "Quinn Hall is connected to 9 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Quinn Hall"
+    },
+    "expected_items": [
+      "Applied Cryptography -> Intrusion Detection for Industrial Control",
+      "Applied Cryptography -> Phishing Detection with Email Forensics",
+      "Applied Cryptography -> Post-Quantum Cryptographic Protocols",
+      "Linear Algebra -> Large-Scale Linear Programming",
+      "Linear Algebra -> Statistical Learning for Epidemic Forecasting",
+      "Natural Language Processing -> Explainable Models for Clinical Decision Support",
+      "Natural Language Processing -> Low-Resource Machine Translation",
+      "Wireless Networking -> Satellite Internet Latency",
+      "Wireless Networking -> Software-Defined Campus Networks"
+    ],
+    "source_id": 449,
+    "source_question": "Which courses, professors, and research projects is Quinn Hall connected to through multiple relationships?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4490
+    }
+  },
+  {
+    "id": 183,
+    "question": "Through what courses, professors, and research projects is Felix Ahmed involved via multiple connections?",
+    "category": "hybrid",
+    "expected_answer_contains": "Felix Ahmed is connected to 6 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Felix Ahmed"
+    },
+    "expected_items": [
+      "Information Retrieval -> Explainable Models for Clinical Decision Support",
+      "Information Retrieval -> Low-Resource Machine Translation",
+      "Solid State Physics -> Perovskite Solar Cells",
+      "Solid State Physics -> Superconducting Qubit Error Correction",
+      "Wireless Networking -> Satellite Internet Latency",
+      "Wireless Networking -> Software-Defined Campus Networks"
+    ],
+    "source_id": 452,
+    "source_question": "Which courses, professors, and research projects is Felix Ahmed connected to through multiple relationships?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4520
+    }
+  },
+  {
+    "id": 184,
+    "question": "In what ways are Malik Baker's connections to professors and research projects interlinked through various affiliations?",
+    "category": "hybrid",
+    "expected_answer_contains": "Malik Baker is connected to 8 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Malik Baker"
+    },
+    "expected_items": [
+      "Database Systems -> Learned Index Structures",
+      "Database Systems -> Query Optimization in Distributed Databases",
+      "Information Retrieval -> Explainable Models for Clinical Decision Support",
+      "Information Retrieval -> Low-Resource Machine Translation",
+      "Interaction Design -> Accessible Interfaces for Low-Vision Users",
+      "Interaction Design -> Virtual Reality Training Simulators",
+      "Network Protocols -> Satellite Internet Latency",
+      "Network Protocols -> Software-Defined Campus Networks"
+    ],
+    "source_id": 462,
+    "source_question": "How is Malik Baker connected through multiple relationships to professors and research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4620
+    }
+  },
+  {
+    "id": 185,
+    "question": "What are the various connections Ines Ortiz has with professors and research?",
+    "category": "hybrid",
+    "expected_answer_contains": "Ines Ortiz is connected to 5 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Ines Ortiz"
+    },
+    "expected_items": [
+      "Linear Algebra -> Large-Scale Linear Programming",
+      "Linear Algebra -> Statistical Learning for Epidemic Forecasting",
+      "Natural Language Processing -> Explainable Models for Clinical Decision Support",
+      "Natural Language Processing -> Low-Resource Machine Translation",
+      "Operating Systems -> Virtual Reality Training Simulators"
+    ],
+    "source_id": 474,
+    "source_question": "How is Ines Ortiz connected through multiple relationships to professors and research?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4740
+    }
+  },
+  {
+    "id": 186,
+    "question": "What courses, instructors, and research endeavors are Fiona Costa involved in via multiple connections?",
+    "category": "hybrid",
+    "expected_answer_contains": "Fiona Costa is connected to 7 project/area path(s)",
+    "expected_intent": "graph_path_for_student",
+    "expected_params": {
+      "student_name_fragment": "Fiona Costa"
+    },
+    "expected_items": [
+      "Applied Cryptography -> Intrusion Detection for Industrial Control",
+      "Applied Cryptography -> Phishing Detection with Email Forensics",
+      "Applied Cryptography -> Post-Quantum Cryptographic Protocols",
+      "Cloud Computing -> Accessible Interfaces for Low-Vision Users",
+      "Cloud Computing -> Virtual Reality Training Simulators",
+      "Interaction Design -> Accessible Interfaces for Low-Vision Users",
+      "Interaction Design -> Virtual Reality Training Simulators"
+    ],
+    "source_id": 482,
+    "source_question": "Which courses, professors, and research projects is Fiona Costa connected to through multiple relationships?",
+    "generator": {
+      "model": "qwen2.5:7b",
+      "temperature": 0.8,
+      "seed": 4820
+    }
+  }
+]

@@ -1,0 +1,650 @@
+[
+ {
+  "id": 1,
+  "question": "Which course teaches how to keep records in tables, make commits atomic and make lookups fast?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Database Systems"
+  ]
+ },
+ {
+  "id": 2,
+  "question": "Which course covers teaching software to spot patterns from labelled and unlabelled examples?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Machine Learning"
+  ]
+ },
+ {
+  "id": 3,
+  "question": "Which course explains how self-driving machines move their joints, perceive their surroundings and find their way?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Robotics Fundamentals"
+  ]
+ },
+ {
+  "id": 4,
+  "question": "Which course goes into many-layered brain-inspired models, attention architectures and graphics-card acceleration?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Deep Learning"
+  ]
+ },
+ {
+  "id": 5,
+  "question": "Which course is about keeping copies of information in sync on many machines and getting servers to agree?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Distributed Data Management"
+  ]
+ },
+ {
+  "id": 6,
+  "question": "Which course explains the rules computers follow to exchange packets over the internet and avoid traffic jams?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Network Protocols"
+  ]
+ },
+ {
+  "id": 7,
+  "question": "Which course covers how phones connect through radio towers and hotspots?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Wireless Networking"
+  ]
+ },
+ {
+  "id": 8,
+  "question": "Which course teaches defending programs against hackers and viruses?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Computer Security"
+  ]
+ },
+ {
+  "id": 9,
+  "question": "Which course teaches how to scramble messages so only the intended reader can unlock them?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Applied Cryptography"
+  ]
+ },
+ {
+  "id": 10,
+  "question": "Which course is about making apps easy and pleasant for people to operate?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Interaction Design"
+  ]
+ },
+ {
+  "id": 11,
+  "question": "Which course covers renting remote servers on demand and scaling them automatically?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Cloud Computing"
+  ]
+ },
+ {
+  "id": 12,
+  "question": "Which course teaches software to understand human speech and writing, such as telling whether a review is positive?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Natural Language Processing"
+  ]
+ },
+ {
+  "id": 13,
+  "question": "Which course explains how web lookup tools find the most useful pages and put them in order?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Information Retrieval"
+  ]
+ },
+ {
+  "id": 14,
+  "question": "Which course teaches efficient step-by-step procedures for solving computational problems and measuring their running time?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Algorithm Design and Analysis"
+  ]
+ },
+ {
+  "id": 15,
+  "question": "Which course explains the software layer that shares a computer's CPU and RAM between running programs?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Operating Systems"
+  ]
+ },
+ {
+  "id": 16,
+  "question": "Which course teaches checking that code works correctly by writing automatic checks?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Software Testing"
+  ]
+ },
+ {
+  "id": 17,
+  "question": "Which course shows how to turn source programs into machine instructions?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Compiler Construction"
+  ]
+ },
+ {
+  "id": 18,
+  "question": "Which course teaches how to regulate machines automatically so that they settle smoothly at a target value?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Control Systems Engineering"
+  ]
+ },
+ {
+  "id": 19,
+  "question": "Which course covers cleaning up audio waveforms and breaking them into frequencies on a computer?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Digital Signal Processing"
+  ]
+ },
+ {
+  "id": 20,
+  "question": "Which course is about how electric and magnetic fields travel through space and cables?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Electromagnetics"
+  ]
+ },
+ {
+  "id": 21,
+  "question": "Which course teaches programming tiny chips inside appliances that must respond instantly and save battery?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Embedded Systems"
+  ]
+ },
+ {
+  "id": 22,
+  "question": "Which course teaches creating integrated circuits with billions of transistors?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "VLSI Design"
+  ]
+ },
+ {
+  "id": 23,
+  "question": "Which course teaches calculating currents and voltages in electrical networks of resistors and capacitors?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Circuit Analysis"
+  ]
+ },
+ {
+  "id": 24,
+  "question": "Which course covers semiconductor devices that turn direct current into alternating current and step voltages up or down?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Power Electronics"
+  ]
+ },
+ {
+  "id": 25,
+  "question": "Which course teaches working with grids of numbers, solving simultaneous equations and finding characteristic directions?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Linear Algebra"
+  ]
+ },
+ {
+  "id": 26,
+  "question": "Which course covers counting arrangements, sets and rigorous reasoning for computer scientists?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Discrete Mathematics"
+  ]
+ },
+ {
+  "id": 27,
+  "question": "Which course teaches the mathematics of chance and uncertain outcomes?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Probability Theory"
+  ]
+ },
+ {
+  "id": 28,
+  "question": "Which course teaches drawing conclusions about a population from a sample of data?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Statistical Inference"
+  ]
+ },
+ {
+  "id": 29,
+  "question": "Which course teaches approximating answers to maths problems with algorithms when exact formulas are impractical?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Numerical Methods"
+  ]
+ },
+ {
+  "id": 30,
+  "question": "Which course covers finding the best solution to bowl-shaped minimisation problems?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Convex Optimization"
+  ]
+ },
+ {
+  "id": 31,
+  "question": "Which course studies temperature and work, and how fridges and car motors turn fuel into motion?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Thermodynamics"
+  ]
+ },
+ {
+  "id": 32,
+  "question": "Which course covers turning sunlight into electricity and hot water for homes?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Solar Energy Systems"
+  ]
+ },
+ {
+  "id": 33,
+  "question": "Which course explains how water and air move, swirl and push on surfaces?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Fluid Mechanics"
+  ]
+ },
+ {
+  "id": 34,
+  "question": "Which course combines electronics, motors and programming to build smart machines?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Mechatronics"
+  ]
+ },
+ {
+  "id": 35,
+  "question": "Which course studies how the human body walks and moves, and how artificial limbs are built?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Biomechanics"
+  ]
+ },
+ {
+  "id": 36,
+  "question": "Which course explains how hospital scanners see inside the body?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Medical Imaging"
+  ]
+ },
+ {
+  "id": 37,
+  "question": "Which course teaches using software to compare DNA and trace evolutionary relationships between species?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Bioinformatics"
+  ]
+ },
+ {
+  "id": 38,
+  "question": "Which course covers the physics of atoms and subatomic particles behaving probabilistically?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Quantum Mechanics"
+  ]
+ },
+ {
+  "id": 39,
+  "question": "Which course explains why some materials conduct electricity and others insulate?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Solid State Physics"
+  ]
+ },
+ {
+  "id": 40,
+  "question": "Which course teaches writing programs that mimic natural phenomena with random sampling and particle motion?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Computational Physics"
+  ]
+ },
+ {
+  "id": 41,
+  "question": "Which course is about stars, the origin of the universe and black holes?",
+  "category": "vector",
+  "doc_type": "course",
+  "expected_items": [
+   "Astrophysics"
+  ]
+ },
+ {
+  "id": 42,
+  "question": "Which project lets phones and sensors jointly build a shared predictor without sending their raw information to a central server?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Federated Learning for Edge AI"
+  ]
+ },
+ {
+  "id": 43,
+  "question": "Which project makes questions asked of many different storage engines run faster by picking cheaper ways to execute them?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Query Optimization in Distributed Databases"
+  ]
+ },
+ {
+  "id": 44,
+  "question": "Which project teaches flying robots to steer themselves through unfamiliar countryside?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Autonomous Drone Navigation"
+  ]
+ },
+ {
+  "id": 45,
+  "question": "Which project makes AI suggestions in hospitals understandable to doctors?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Explainable Models for Clinical Decision Support"
+  ]
+ },
+ {
+  "id": 46,
+  "question": "Which project converts sentences between rarely spoken tongues where few bilingual documents exist?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Low-Resource Machine Translation"
+  ]
+ },
+ {
+  "id": 47,
+  "question": "Which project uses AI to guess where an entry sits in an ordered file instead of the usual lookup scheme?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Learned Index Structures"
+  ]
+ },
+ {
+  "id": 48,
+  "question": "Which project keeps a history of where every file came from so experiments can be checked and repeated?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Provenance Tracking for Scientific Data"
+  ]
+ },
+ {
+  "id": 49,
+  "question": "Which project builds squishy air-powered mechanical hands that pick up delicate food without crushing it?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Soft Robotic Grippers"
+  ]
+ },
+ {
+  "id": 50,
+  "question": "Which project lets doctors operate remotely through keyhole incisions while feeling touch through the tools?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Surgical Robot Assistance"
+  ]
+ },
+ {
+  "id": 51,
+  "question": "Which project manages a college's internet equipment from a single controller to avoid jams?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Software-Defined Campus Networks"
+  ]
+ },
+ {
+  "id": 52,
+  "question": "Which project makes web access from space-based providers like Starlink less sluggish?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Satellite Internet Latency"
+  ]
+ },
+ {
+  "id": 53,
+  "question": "Which project spots scam messages that trick people into handing over passwords?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Phishing Detection with Email Forensics"
+  ]
+ },
+ {
+  "id": 54,
+  "question": "Which project prepares secure communication for the day new kinds of machines can break today's ciphers?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Post-Quantum Cryptographic Protocols"
+  ]
+ },
+ {
+  "id": 55,
+  "question": "Which project watches plant machinery networks for hackers trying to cause physical damage?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Intrusion Detection for Industrial Control"
+  ]
+ },
+ {
+  "id": 56,
+  "question": "Which project helps partially sighted computer owners read their displays?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Accessible Interfaces for Low-Vision Users"
+  ]
+ },
+ {
+  "id": 57,
+  "question": "Which project uses 3D goggles to teach practical jobs so staff remember them longer?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Virtual Reality Training Simulators"
+  ]
+ },
+ {
+  "id": 58,
+  "question": "Which project cleans up voice audio captured in loud places?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Speech Enhancement in Noisy Environments"
+  ]
+ },
+ {
+  "id": 59,
+  "question": "Which project lets you operate gadgets by moving your fingers in the air?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Radar Gesture Recognition"
+  ]
+ },
+ {
+  "id": 60,
+  "question": "Which project uses smartwatches to catch an abnormal pulse as it happens?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Wearable Heart Monitoring"
+  ]
+ },
+ {
+  "id": 61,
+  "question": "Which project looks for tiny ripples in spacetime produced when collapsed stars collide?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Gravitational Wave Signal Analysis"
+  ]
+ },
+ {
+  "id": 62,
+  "question": "Which project estimates how much power a city will need tomorrow so utilities can avoid outages?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Smart Grid Load Forecasting"
+  ]
+ },
+ {
+  "id": 63,
+  "question": "Which project works out how long a car's rechargeable cells will last?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Battery Health Monitoring"
+  ]
+ },
+ {
+  "id": 64,
+  "question": "Which project computes how biological chains of molecules twist into their final form?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Protein Folding Simulation"
+  ]
+ },
+ {
+  "id": 65,
+  "question": "Which project finds DNA changes that cause malignant growths in individual people?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Cancer Genomics Pipelines"
+  ]
+ },
+ {
+  "id": 66,
+  "question": "Which project keeps a quantum computer's memory bits from losing information?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Superconducting Qubit Error Correction"
+  ]
+ },
+ {
+  "id": 67,
+  "question": "Which project runs on next-generation computers to calculate how stable chemical compounds are?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Quantum Algorithms for Chemistry"
+  ]
+ },
+ {
+  "id": 68,
+  "question": "Which project plans flight staff rosters and deliveries with enormous optimisation models?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Large-Scale Linear Programming"
+  ]
+ },
+ {
+  "id": 69,
+  "question": "Which project improves opaque programs by trial and error inspired by natural selection?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Gradient-Free Optimization"
+  ]
+ },
+ {
+  "id": 70,
+  "question": "Which project studies how gusts strain the rotors of power generators anchored in the ocean?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Offshore Wind Turbine Aerodynamics"
+  ]
+ },
+ {
+  "id": 71,
+  "question": "Which project makes cheaper crystals that turn sunlight into electricity more effectively?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Perovskite Solar Cells"
+  ]
+ },
+ {
+  "id": 72,
+  "question": "Which project predicts where the flu will go next from people's movement patterns?",
+  "category": "vector",
+  "doc_type": "research_project",
+  "expected_items": [
+   "Statistical Learning for Epidemic Forecasting"
+  ]
+ }
+]

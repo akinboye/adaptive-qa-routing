@@ -1,0 +1,4922 @@
+[
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 39
+  },
+  "postgres_ms": 0.13460000627674162,
+  "neo4j_ms": 0.7434000144712627,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 23
+  },
+  "neo4j_ms": 0.9037999843712896,
+  "postgres_ms": 0.12929999502375722,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 18
+  },
+  "postgres_ms": 0.13349999790079892,
+  "neo4j_ms": 0.818600005004555,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 28
+  },
+  "neo4j_ms": 0.750000006519258,
+  "postgres_ms": 0.12630000128410757,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 33
+  },
+  "postgres_ms": 0.11839999933727086,
+  "neo4j_ms": 0.8799000061117113,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 19
+  },
+  "neo4j_ms": 0.6262000242713839,
+  "postgres_ms": 0.10840001050382853,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 26
+  },
+  "postgres_ms": 0.07219999679364264,
+  "neo4j_ms": 0.9348999883513898,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 1
+  },
+  "neo4j_ms": 7.057799986796454,
+  "postgres_ms": 0.2148999774362892,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 25
+  },
+  "postgres_ms": 0.09250000584870577,
+  "neo4j_ms": 1.1539999977685511,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 1
+  },
+  "neo4j_ms": 0.9711000020615757,
+  "postgres_ms": 0.16570001025684178,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 8
+  },
+  "postgres_ms": 0.07239999831654131,
+  "neo4j_ms": 0.7350000087171793,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 38
+  },
+  "neo4j_ms": 0.6264999974519014,
+  "postgres_ms": 0.1391999830957502,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 38
+  },
+  "postgres_ms": 0.0887999776750803,
+  "neo4j_ms": 0.7350000087171793,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 5
+  },
+  "neo4j_ms": 0.8110000053420663,
+  "postgres_ms": 0.12809998588636518,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 36
+  },
+  "postgres_ms": 0.07349997758865356,
+  "neo4j_ms": 1.0023000068031251,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 11
+  },
+  "postgres_ms": 0.40950000402517617,
+  "neo4j_ms": 0.6967000081203878,
+  "postgres_value": 23,
+  "neo4j_value": 23
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 6
+  },
+  "neo4j_ms": 0.6674000178463757,
+  "postgres_ms": 0.42440000106580555,
+  "neo4j_value": 29,
+  "postgres_value": 29
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 4
+  },
+  "postgres_ms": 0.33629999961704016,
+  "neo4j_ms": 0.8865999989211559,
+  "postgres_value": 70,
+  "neo4j_value": 70
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 2
+  },
+  "neo4j_ms": 0.8071999764069915,
+  "postgres_ms": 0.4534000181593001,
+  "neo4j_value": 119,
+  "postgres_value": 119
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 3
+  },
+  "postgres_ms": 0.2789999998640269,
+  "neo4j_ms": 0.7359000155702233,
+  "postgres_value": 0,
+  "neo4j_value": 0
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 0
+  },
+  "neo4j_ms": 1.0810999956447631,
+  "postgres_ms": 0.519299996085465,
+  "neo4j_value": 137,
+  "postgres_value": 137
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 0
+  },
+  "postgres_ms": 0.3285999991931021,
+  "neo4j_ms": 0.9980000031646341,
+  "postgres_value": 137,
+  "neo4j_value": 137
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 5
+  },
+  "neo4j_ms": 9.061199991265312,
+  "postgres_ms": 0.5210999806877226,
+  "neo4j_value": 99,
+  "postgres_value": 99
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 1
+  },
+  "postgres_ms": 0.3704999980982393,
+  "neo4j_ms": 1.2661999789997935,
+  "postgres_value": 104,
+  "neo4j_value": 104
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 8
+  },
+  "neo4j_ms": 0.8203999896068126,
+  "postgres_ms": 0.47420000191777945,
+  "neo4j_value": 107,
+  "postgres_value": 107
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 4
+  },
+  "postgres_ms": 0.35539999953471124,
+  "neo4j_ms": 1.1448999866843224,
+  "postgres_value": 70,
+  "neo4j_value": 70
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 5
+  },
+  "neo4j_ms": 0.8743999933358282,
+  "postgres_ms": 0.4175999783910811,
+  "neo4j_value": 99,
+  "postgres_value": 99
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 1
+  },
+  "postgres_ms": 0.3324999997857958,
+  "neo4j_ms": 0.8126000175252557,
+  "postgres_value": 104,
+  "neo4j_value": 104
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 1
+  },
+  "neo4j_ms": 0.7744000176899135,
+  "postgres_ms": 0.42760002543218434,
+  "neo4j_value": 104,
+  "postgres_value": 104
+ },
+ {
+  "scale": 1,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "postgres_ms": 0.4099000070709735,
+  "neo4j_ms": 0.828799995360896,
+  "postgres_value": 132,
+  "neo4j_value": 132
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 62
+  },
+  "postgres_ms": 0.2997000119648874,
+  "neo4j_ms": 0.9925999911502004,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 1
+  },
+  "neo4j_ms": 0.734600005671382,
+  "postgres_ms": 0.31999999191612005,
+  "neo4j_value": 9,
+  "postgres_value": 9
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 43
+  },
+  "postgres_ms": 0.292200013063848,
+  "neo4j_ms": 0.904799991985783,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 35
+  },
+  "neo4j_ms": 0.6858999840915203,
+  "postgres_ms": 0.2880000101868063,
+  "neo4j_value": 14,
+  "postgres_value": 14
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 83
+  },
+  "postgres_ms": 0.2106000029016286,
+  "neo4j_ms": 0.6847000040579587,
+  "postgres_value": 14,
+  "neo4j_value": 14
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 74
+  },
+  "neo4j_ms": 1.0900000052060932,
+  "postgres_ms": 0.3279999946244061,
+  "neo4j_value": 14,
+  "postgres_value": 14
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 99
+  },
+  "postgres_ms": 0.23440000950358808,
+  "neo4j_ms": 0.9110000100918114,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 134
+  },
+  "neo4j_ms": 8.944700006395578,
+  "postgres_ms": 0.5535999953281134,
+  "neo4j_value": 11,
+  "postgres_value": 11
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 142
+  },
+  "postgres_ms": 0.3271999885328114,
+  "neo4j_ms": 1.3999000075273216,
+  "postgres_value": 15,
+  "neo4j_value": 15
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 65
+  },
+  "neo4j_ms": 0.9504999907221645,
+  "postgres_ms": 0.2925999870058149,
+  "neo4j_value": 9,
+  "postgres_value": 9
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 120
+  },
+  "postgres_ms": 0.21440000273287296,
+  "neo4j_ms": 0.7085000106599182,
+  "postgres_value": 10,
+  "neo4j_value": 10
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 109
+  },
+  "neo4j_ms": 0.5356000037863851,
+  "postgres_ms": 0.25019998429343104,
+  "neo4j_value": 7,
+  "postgres_value": 7
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 120
+  },
+  "postgres_ms": 0.19049999536946416,
+  "neo4j_ms": 0.6725999992340803,
+  "postgres_value": 10,
+  "neo4j_value": 10
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 17
+  },
+  "neo4j_ms": 0.8584000170230865,
+  "postgres_ms": 0.28879998717457056,
+  "neo4j_value": 8,
+  "postgres_value": 8
+ },
+ {
+  "scale": 1,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 115
+  },
+  "postgres_ms": 0.2214000269304961,
+  "neo4j_ms": 0.8264000061899424,
+  "postgres_value": 7,
+  "neo4j_value": 7
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 14,
+   "k": 2
+  },
+  "postgres_ms": 0.31179998768493533,
+  "neo4j_ms": 0.8596999978180975,
+  "postgres_value": 17,
+  "neo4j_value": 17
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 13,
+   "k": 2
+  },
+  "neo4j_ms": 0.6059000152163208,
+  "postgres_ms": 0.30139999580569565,
+  "neo4j_value": 19,
+  "postgres_value": 19
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 17,
+   "k": 2
+  },
+  "postgres_ms": 0.2789999998640269,
+  "neo4j_ms": 0.6853000086266547,
+  "postgres_value": 21,
+  "neo4j_value": 21
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 0,
+   "k": 2
+  },
+  "neo4j_ms": 0.7308000058401376,
+  "postgres_ms": 0.31529998523183167,
+  "neo4j_value": 18,
+  "postgres_value": 18
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 15,
+   "k": 2
+  },
+  "postgres_ms": 0.3842000151053071,
+  "neo4j_ms": 0.7464000082109123,
+  "postgres_value": 19,
+  "neo4j_value": 19
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 3,
+   "k": 2
+  },
+  "neo4j_ms": 1.035799999954179,
+  "postgres_ms": 0.3310999891255051,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 17,
+   "k": 2
+  },
+  "postgres_ms": 0.291600008495152,
+  "neo4j_ms": 0.8137000259011984,
+  "postgres_value": 21,
+  "neo4j_value": 21
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 18,
+   "k": 2
+  },
+  "neo4j_ms": 7.760400010738522,
+  "postgres_ms": 0.4920999926980585,
+  "neo4j_value": 20,
+  "postgres_value": 20
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 0,
+   "k": 2
+  },
+  "postgres_ms": 0.3519000019878149,
+  "neo4j_ms": 1.0210000036749989,
+  "postgres_value": 18,
+  "neo4j_value": 18
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1,
+   "k": 2
+  },
+  "neo4j_ms": 0.6851000071037561,
+  "postgres_ms": 0.3409000055398792,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 19,
+   "k": 2
+  },
+  "postgres_ms": 0.35269997897557914,
+  "neo4j_ms": 0.6769000028725713,
+  "postgres_value": 20,
+  "neo4j_value": 20
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 0,
+   "k": 2
+  },
+  "neo4j_ms": 0.7058999908622354,
+  "postgres_ms": 0.33939999411813915,
+  "neo4j_value": 18,
+  "postgres_value": 18
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 15,
+   "k": 2
+  },
+  "postgres_ms": 0.3423999878577888,
+  "neo4j_ms": 0.8405999979004264,
+  "postgres_value": 19,
+  "neo4j_value": 19
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 5,
+   "k": 2
+  },
+  "neo4j_ms": 0.8413000032305717,
+  "postgres_ms": 0.34050000249408185,
+  "neo4j_value": 17,
+  "postgres_value": 17
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 8,
+   "k": 2
+  },
+  "postgres_ms": 0.3037999849766493,
+  "neo4j_ms": 0.6983999919611961,
+  "postgres_value": 18,
+  "neo4j_value": 18
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 14,
+   "k": 4
+  },
+  "postgres_ms": 0.4175999783910811,
+  "neo4j_ms": 0.7975999906193465,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 3,
+   "k": 4
+  },
+  "neo4j_ms": 0.7232000061776489,
+  "postgres_ms": 0.4262000147718936,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 0,
+   "k": 4
+  },
+  "postgres_ms": 0.4084000247530639,
+  "neo4j_ms": 0.9768000163603574,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 10,
+   "k": 4
+  },
+  "neo4j_ms": 0.6175999878905714,
+  "postgres_ms": 0.43929999810643494,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1,
+   "k": 4
+  },
+  "postgres_ms": 0.41229999624192715,
+  "neo4j_ms": 0.8082999847829342,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 7,
+   "k": 4
+  },
+  "neo4j_ms": 0.7139999943319708,
+  "postgres_ms": 0.3124999930150807,
+  "neo4j_value": 0,
+  "postgres_value": 0
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 3,
+   "k": 4
+  },
+  "postgres_ms": 0.4159000236541033,
+  "neo4j_ms": 1.3219999964348972,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 10,
+   "k": 4
+  },
+  "neo4j_ms": 7.579099998110905,
+  "postgres_ms": 0.5993999948259443,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 16,
+   "k": 4
+  },
+  "postgres_ms": 0.2610999799799174,
+  "neo4j_ms": 1.0019000037573278,
+  "postgres_value": 0,
+  "neo4j_value": 0
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 2,
+   "k": 4
+  },
+  "neo4j_ms": 0.7851000118535012,
+  "postgres_ms": 0.4619999963324517,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 2,
+   "k": 4
+  },
+  "postgres_ms": 0.3918999864254147,
+  "neo4j_ms": 0.7510000141337514,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 15,
+   "k": 4
+  },
+  "neo4j_ms": 0.670300010824576,
+  "postgres_ms": 0.42810000013560057,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 14,
+   "k": 4
+  },
+  "postgres_ms": 0.41640002746134996,
+  "neo4j_ms": 0.7600999961141497,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 11,
+   "k": 4
+  },
+  "neo4j_ms": 1.0170000023208559,
+  "postgres_ms": 0.506900018081069,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 8,
+   "k": 4
+  },
+  "postgres_ms": 0.4078999918419868,
+  "neo4j_ms": 0.8456000068690628,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 4,
+   "k": 6
+  },
+  "postgres_ms": 0.579800020204857,
+  "neo4j_ms": 0.8964999869931489,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 4,
+   "k": 6
+  },
+  "neo4j_ms": 0.7488999981433153,
+  "postgres_ms": 0.5994000239297748,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 20,
+   "k": 6
+  },
+  "postgres_ms": 0.5440000095404685,
+  "neo4j_ms": 0.9461999870836735,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 16,
+   "k": 6
+  },
+  "neo4j_ms": 0.5920999974478036,
+  "postgres_ms": 0.3288000007160008,
+  "neo4j_value": 0,
+  "postgres_value": 0
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 14,
+   "k": 6
+  },
+  "postgres_ms": 0.5137999833095819,
+  "neo4j_ms": 1.0440000041853637,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 23,
+   "k": 6
+  },
+  "neo4j_ms": 0.74380001751706,
+  "postgres_ms": 0.6258000212255865,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 19,
+   "k": 6
+  },
+  "postgres_ms": 0.5237000004854053,
+  "neo4j_ms": 0.7421000045724213,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 17,
+   "k": 6
+  },
+  "neo4j_ms": 6.995000003371388,
+  "postgres_ms": 0.6732000038027763,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 15,
+   "k": 6
+  },
+  "postgres_ms": 0.6325000140350312,
+  "neo4j_ms": 0.9405000018887222,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 14,
+   "k": 6
+  },
+  "neo4j_ms": 0.8673000265844166,
+  "postgres_ms": 0.5480000108946115,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 13,
+   "k": 6
+  },
+  "postgres_ms": 0.5250000103842467,
+  "neo4j_ms": 1.0546999983489513,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 0,
+   "k": 6
+  },
+  "neo4j_ms": 1.1085000005550683,
+  "postgres_ms": 0.5370000144466758,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 15,
+   "k": 6
+  },
+  "postgres_ms": 0.5166999762877822,
+  "neo4j_ms": 1.0086999973282218,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2,
+   "k": 6
+  },
+  "neo4j_ms": 0.766399985877797,
+  "postgres_ms": 0.5501999985426664,
+  "neo4j_value": 22,
+  "postgres_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 10,
+   "k": 6
+  },
+  "postgres_ms": 0.519599998369813,
+  "neo4j_ms": 0.890600000275299,
+  "postgres_value": 22,
+  "neo4j_value": 22
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 7,
+   "b": 1,
+   "k": 6
+  },
+  "postgres_ms": 0.3445000038482249,
+  "neo4j_ms": 0.8549000194761902,
+  "postgres_value": -1,
+  "neo4j_value": -1
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 16,
+   "b": 9,
+   "k": 6
+  },
+  "neo4j_ms": 1.28749999566935,
+  "postgres_ms": 0.34160001087002456,
+  "neo4j_value": -1,
+  "postgres_value": -1
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 23,
+   "b": 5,
+   "k": 6
+  },
+  "postgres_ms": 0.4799000162165612,
+  "neo4j_ms": 1.320600014878437,
+  "postgres_value": 2,
+  "neo4j_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 17,
+   "b": 14,
+   "k": 6
+  },
+  "neo4j_ms": 1.1737000022549182,
+  "postgres_ms": 0.5617000279016793,
+  "neo4j_value": 2,
+  "postgres_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 11,
+   "b": 1,
+   "k": 6
+  },
+  "postgres_ms": 0.4884999943897128,
+  "neo4j_ms": 1.2189999979455024,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 18,
+   "b": 5,
+   "k": 6
+  },
+  "neo4j_ms": 1.0905999806709588,
+  "postgres_ms": 0.610099988989532,
+  "neo4j_value": 2,
+  "postgres_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 13,
+   "b": 1,
+   "k": 6
+  },
+  "postgres_ms": 0.48379998770542443,
+  "neo4j_ms": 1.3144999975338578,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 12,
+   "b": 3,
+   "k": 6
+  },
+  "neo4j_ms": 15.997400012565777,
+  "postgres_ms": 0.905399996554479,
+  "neo4j_value": 2,
+  "postgres_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 5,
+   "b": 4,
+   "k": 6
+  },
+  "postgres_ms": 0.6245000113267452,
+  "neo4j_ms": 2.644499996677041,
+  "postgres_value": 2,
+  "neo4j_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 4,
+   "b": 19,
+   "k": 6
+  },
+  "neo4j_ms": 2.05939999432303,
+  "postgres_ms": 0.765799981309101,
+  "neo4j_value": 2,
+  "postgres_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 2,
+   "b": 3,
+   "k": 6
+  },
+  "postgres_ms": 0.5585000035353005,
+  "neo4j_ms": 1.4303000061772764,
+  "postgres_value": 2,
+  "neo4j_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 19,
+   "b": 5,
+   "k": 6
+  },
+  "neo4j_ms": 0.8679000020492822,
+  "postgres_ms": 0.5395000043790787,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 12,
+   "b": 7,
+   "k": 6
+  },
+  "postgres_ms": 0.4768999933730811,
+  "neo4j_ms": 0.9171999990940094,
+  "postgres_value": -1,
+  "neo4j_value": -1
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 12,
+   "b": 15,
+   "k": 6
+  },
+  "neo4j_ms": 0.826900009997189,
+  "postgres_ms": 0.5315000016707927,
+  "neo4j_value": 2,
+  "postgres_value": 2
+ },
+ {
+  "scale": 1,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 19,
+   "b": 6,
+   "k": 6
+  },
+  "postgres_ms": 0.464299984741956,
+  "neo4j_ms": 0.907899986486882,
+  "postgres_value": 2,
+  "neo4j_value": 2
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 209
+  },
+  "postgres_ms": 0.1210999907925725,
+  "neo4j_ms": 0.599599996348843,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 204
+  },
+  "neo4j_ms": 0.888100010342896,
+  "postgres_ms": 0.13959998614154756,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 149
+  },
+  "postgres_ms": 0.11530000483617187,
+  "neo4j_ms": 0.6831999926362187,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 104
+  },
+  "neo4j_ms": 0.5471000040415674,
+  "postgres_ms": 0.1188000023830682,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 366
+  },
+  "postgres_ms": 0.0838999985717237,
+  "neo4j_ms": 0.5791000148747116,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 343
+  },
+  "neo4j_ms": 0.4807999939657748,
+  "postgres_ms": 0.11530000483617187,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 70
+  },
+  "postgres_ms": 0.08420000085607171,
+  "neo4j_ms": 0.5708999815396965,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 217
+  },
+  "neo4j_ms": 5.96050001331605,
+  "postgres_ms": 0.23870001314207911,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 100
+  },
+  "postgres_ms": 0.10820000898092985,
+  "neo4j_ms": 0.9603000071365386,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 290
+  },
+  "neo4j_ms": 0.5765999958384782,
+  "postgres_ms": 0.13649999164044857,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 268
+  },
+  "postgres_ms": 0.09399998816661537,
+  "neo4j_ms": 0.5694999999832362,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 178
+  },
+  "neo4j_ms": 0.4628999740816653,
+  "postgres_ms": 0.1238000113517046,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 264
+  },
+  "postgres_ms": 0.11270001414231956,
+  "neo4j_ms": 0.6656999757979065,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 350
+  },
+  "neo4j_ms": 0.49810000928118825,
+  "postgres_ms": 0.11239998275414109,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 148
+  },
+  "postgres_ms": 0.09169999975711107,
+  "neo4j_ms": 0.6546000076923519,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 1
+  },
+  "postgres_ms": 0.779999973019585,
+  "neo4j_ms": 1.316499983659014,
+  "postgres_value": 813,
+  "neo4j_value": 813
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 3
+  },
+  "neo4j_ms": 1.146599999628961,
+  "postgres_ms": 0.7986999989952892,
+  "neo4j_value": 874,
+  "postgres_value": 874
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 1
+  },
+  "postgres_ms": 0.6588000105693936,
+  "neo4j_ms": 1.7428999999538064,
+  "postgres_value": 813,
+  "neo4j_value": 813
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 4
+  },
+  "neo4j_ms": 1.7615999968256801,
+  "postgres_ms": 0.7720000285189599,
+  "neo4j_value": 863,
+  "postgres_value": 863
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 9
+  },
+  "postgres_ms": 0.6272000027820468,
+  "neo4j_ms": 1.6528000123798847,
+  "postgres_value": 670,
+  "neo4j_value": 670
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "neo4j_ms": 1.277900009881705,
+  "postgres_ms": 0.7801000028848648,
+  "neo4j_value": 990,
+  "postgres_value": 990
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 7
+  },
+  "postgres_ms": 0.7633999921381474,
+  "neo4j_ms": 1.217999990331009,
+  "postgres_value": 865,
+  "neo4j_value": 865
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 8
+  },
+  "neo4j_ms": 15.922099992167205,
+  "postgres_ms": 0.9571999835316092,
+  "neo4j_value": 970,
+  "postgres_value": 970
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 7
+  },
+  "postgres_ms": 0.74230000609532,
+  "neo4j_ms": 1.7232999962288886,
+  "postgres_value": 865,
+  "neo4j_value": 865
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 7
+  },
+  "neo4j_ms": 1.9653000053949654,
+  "postgres_ms": 0.8496000082232058,
+  "neo4j_value": 865,
+  "postgres_value": 865
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "postgres_ms": 0.7801000028848648,
+  "neo4j_ms": 1.6293000080622733,
+  "postgres_value": 990,
+  "neo4j_value": 990
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 5
+  },
+  "neo4j_ms": 1.1150999926030636,
+  "postgres_ms": 0.6876999977976084,
+  "neo4j_value": 774,
+  "postgres_value": 774
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 5
+  },
+  "postgres_ms": 0.6313000048976392,
+  "neo4j_ms": 1.4161999861244112,
+  "postgres_value": 774,
+  "neo4j_value": 774
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 11
+  },
+  "neo4j_ms": 1.5122000186238438,
+  "postgres_ms": 0.8072000055108219,
+  "neo4j_value": 926,
+  "postgres_value": 926
+ },
+ {
+  "scale": 10,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 7
+  },
+  "postgres_ms": 0.7107999990694225,
+  "neo4j_ms": 1.2909999932162464,
+  "postgres_value": 865,
+  "neo4j_value": 865
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 305
+  },
+  "postgres_ms": 0.321599974995479,
+  "neo4j_ms": 1.349900005152449,
+  "postgres_value": 15,
+  "neo4j_value": 15
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 496
+  },
+  "neo4j_ms": 1.2703000102192163,
+  "postgres_ms": 0.38789998507127166,
+  "neo4j_value": 11,
+  "postgres_value": 11
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 152
+  },
+  "postgres_ms": 0.2895000216085464,
+  "neo4j_ms": 1.3781999878119677,
+  "postgres_value": 9,
+  "neo4j_value": 9
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 1150
+  },
+  "neo4j_ms": 1.1423999967519194,
+  "postgres_ms": 0.374700000975281,
+  "neo4j_value": 11,
+  "postgres_value": 11
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 1368
+  },
+  "postgres_ms": 0.384599989047274,
+  "neo4j_ms": 0.9625999955460429,
+  "postgres_value": 9,
+  "neo4j_value": 9
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 1372
+  },
+  "neo4j_ms": 0.9005000174511224,
+  "postgres_ms": 0.4005000228062272,
+  "neo4j_value": 12,
+  "postgres_value": 12
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 93
+  },
+  "postgres_ms": 0.35009998828172684,
+  "neo4j_ms": 0.8936999947763979,
+  "postgres_value": 8,
+  "neo4j_value": 8
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 205
+  },
+  "neo4j_ms": 9.126499993726611,
+  "postgres_ms": 0.4835000145249069,
+  "neo4j_value": 11,
+  "postgres_value": 11
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 621
+  },
+  "postgres_ms": 0.3259000077378005,
+  "neo4j_ms": 1.448099996196106,
+  "postgres_value": 13,
+  "neo4j_value": 13
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 4
+  },
+  "neo4j_ms": 0.8737000171095133,
+  "postgres_ms": 0.37519997567869723,
+  "neo4j_value": 16,
+  "postgres_value": 16
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 411
+  },
+  "postgres_ms": 0.3558000025805086,
+  "neo4j_ms": 1.0149999870918691,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 1447
+  },
+  "neo4j_ms": 0.9391999919898808,
+  "postgres_ms": 0.3386999887879938,
+  "neo4j_value": 3,
+  "postgres_value": 3
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 1394
+  },
+  "postgres_ms": 0.28769997879862785,
+  "neo4j_ms": 1.6029000107664615,
+  "postgres_value": 13,
+  "neo4j_value": 13
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 689
+  },
+  "neo4j_ms": 1.1580999998841435,
+  "postgres_ms": 0.3564000071492046,
+  "neo4j_value": 14,
+  "postgres_value": 14
+ },
+ {
+  "scale": 10,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 1214
+  },
+  "postgres_ms": 0.31049997778609395,
+  "neo4j_ms": 0.989399995887652,
+  "postgres_value": 13,
+  "neo4j_value": 13
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 89,
+   "k": 2
+  },
+  "postgres_ms": 0.4322000022511929,
+  "neo4j_ms": 0.7256999961100519,
+  "postgres_value": 114,
+  "neo4j_value": 114
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 152,
+   "k": 2
+  },
+  "neo4j_ms": 0.6681999948341399,
+  "postgres_ms": 0.3480000013951212,
+  "neo4j_value": 41,
+  "postgres_value": 41
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 237,
+   "k": 2
+  },
+  "postgres_ms": 0.31689999741502106,
+  "neo4j_ms": 0.885000015841797,
+  "postgres_value": 48,
+  "neo4j_value": 48
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 107,
+   "k": 2
+  },
+  "neo4j_ms": 0.5932000058237463,
+  "postgres_ms": 0.3142000059597194,
+  "neo4j_value": 16,
+  "postgres_value": 16
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 62,
+   "k": 2
+  },
+  "postgres_ms": 0.3426999901421368,
+  "neo4j_ms": 0.673100003041327,
+  "postgres_value": 31,
+  "neo4j_value": 31
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 144,
+   "k": 2
+  },
+  "neo4j_ms": 0.6694999756291509,
+  "postgres_ms": 0.34410000080242753,
+  "neo4j_value": 57,
+  "postgres_value": 57
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 176,
+   "k": 2
+  },
+  "postgres_ms": 0.34840000444091856,
+  "neo4j_ms": 0.6472999812103808,
+  "postgres_value": 46,
+  "neo4j_value": 46
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 176,
+   "k": 2
+  },
+  "neo4j_ms": 7.390499988105148,
+  "postgres_ms": 0.510300014866516,
+  "neo4j_value": 46,
+  "postgres_value": 46
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 7,
+   "k": 2
+  },
+  "postgres_ms": 0.40450002416037023,
+  "neo4j_ms": 0.999599986243993,
+  "postgres_value": 71,
+  "neo4j_value": 71
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 45,
+   "k": 2
+  },
+  "neo4j_ms": 0.7884000078774989,
+  "postgres_ms": 0.35020001814700663,
+  "neo4j_value": 30,
+  "postgres_value": 30
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 84,
+   "k": 2
+  },
+  "postgres_ms": 0.35519999801181257,
+  "neo4j_ms": 0.8470999891869724,
+  "postgres_value": 20,
+  "neo4j_value": 20
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 64,
+   "k": 2
+  },
+  "neo4j_ms": 0.686099985614419,
+  "postgres_ms": 0.38720000884495676,
+  "neo4j_value": 51,
+  "postgres_value": 51
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 126,
+   "k": 2
+  },
+  "postgres_ms": 0.294400000711903,
+  "neo4j_ms": 0.7028999971225858,
+  "postgres_value": 46,
+  "neo4j_value": 46
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 228,
+   "k": 2
+  },
+  "neo4j_ms": 0.5371000152081251,
+  "postgres_ms": 0.3273000183980912,
+  "neo4j_value": 32,
+  "postgres_value": 32
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 150,
+   "k": 2
+  },
+  "postgres_ms": 0.28429998201318085,
+  "neo4j_ms": 0.5455999926198274,
+  "postgres_value": 37,
+  "neo4j_value": 37
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 243,
+   "k": 4
+  },
+  "postgres_ms": 0.32679998548701406,
+  "neo4j_ms": 0.8136999967973679,
+  "postgres_value": 0,
+  "neo4j_value": 0
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 14,
+   "k": 4
+  },
+  "neo4j_ms": 0.9021999721881002,
+  "postgres_ms": 1.4804000093135983,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 76,
+   "k": 4
+  },
+  "postgres_ms": 1.6961999936029315,
+  "neo4j_ms": 1.0383999906480312,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 109,
+   "k": 4
+  },
+  "neo4j_ms": 1.2554999848362058,
+  "postgres_ms": 1.5423000149894506,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 249,
+   "k": 4
+  },
+  "postgres_ms": 1.3792999961879104,
+  "neo4j_ms": 0.9936999995261431,
+  "postgres_value": 242,
+  "neo4j_value": 242
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 42,
+   "k": 4
+  },
+  "neo4j_ms": 1.0269000194966793,
+  "postgres_ms": 1.5512999962083995,
+  "neo4j_value": 242,
+  "postgres_value": 242
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 100,
+   "k": 4
+  },
+  "postgres_ms": 0.6960000027902424,
+  "neo4j_ms": 1.0070000134874135,
+  "postgres_value": 182,
+  "neo4j_value": 182
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 127,
+   "k": 4
+  },
+  "neo4j_ms": 9.145500021986663,
+  "postgres_ms": 1.7362000071443617,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 31,
+   "k": 4
+  },
+  "postgres_ms": 1.505899999756366,
+  "neo4j_ms": 1.1069999891333282,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 7,
+   "k": 4
+  },
+  "neo4j_ms": 0.9005000174511224,
+  "postgres_ms": 1.52160000288859,
+  "neo4j_value": 242,
+  "postgres_value": 242
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 137,
+   "k": 4
+  },
+  "postgres_ms": 1.3831999967806041,
+  "neo4j_ms": 0.9820000268518925,
+  "postgres_value": 242,
+  "neo4j_value": 242
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 174,
+   "k": 4
+  },
+  "neo4j_ms": 1.1012000031769276,
+  "postgres_ms": 1.3601999962702394,
+  "neo4j_value": 241,
+  "postgres_value": 241
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 216,
+   "k": 4
+  },
+  "postgres_ms": 1.1141000140924007,
+  "neo4j_ms": 1.2621000059880316,
+  "postgres_value": 234,
+  "neo4j_value": 234
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 148,
+   "k": 4
+  },
+  "neo4j_ms": 1.1084999714512378,
+  "postgres_ms": 1.2899000139441341,
+  "neo4j_value": 238,
+  "postgres_value": 238
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 217,
+   "k": 4
+  },
+  "postgres_ms": 1.1658000003080815,
+  "neo4j_ms": 0.9246999979950488,
+  "postgres_value": 241,
+  "neo4j_value": 241
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 158,
+   "k": 6
+  },
+  "postgres_ms": 3.1562999938614666,
+  "neo4j_ms": 1.0571000166237354,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 157,
+   "k": 6
+  },
+  "neo4j_ms": 0.898300000699237,
+  "postgres_ms": 3.5007999977096915,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 227,
+   "k": 6
+  },
+  "postgres_ms": 3.0700000061187893,
+  "neo4j_ms": 1.9916000019293278,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 216,
+   "k": 6
+  },
+  "neo4j_ms": 0.8562000002712011,
+  "postgres_ms": 2.861500019207597,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 100,
+   "k": 6
+  },
+  "postgres_ms": 2.1043999877292663,
+  "neo4j_ms": 1.7186999903060496,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 39,
+   "k": 6
+  },
+  "neo4j_ms": 1.0181999823544174,
+  "postgres_ms": 3.2223000016529113,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 165,
+   "k": 6
+  },
+  "postgres_ms": 2.0278999872971326,
+  "neo4j_ms": 1.826199993956834,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 242,
+   "k": 6
+  },
+  "neo4j_ms": 7.361700001638383,
+  "postgres_ms": 3.5157999955117702,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 161,
+   "k": 6
+  },
+  "postgres_ms": 2.8152000159025192,
+  "neo4j_ms": 1.9285999878775328,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 216,
+   "k": 6
+  },
+  "neo4j_ms": 1.0175000061281025,
+  "postgres_ms": 2.9002000228501856,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 24,
+   "k": 6
+  },
+  "postgres_ms": 2.7720000070985407,
+  "neo4j_ms": 0.849499978357926,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 10,
+   "k": 6
+  },
+  "neo4j_ms": 1.3559999933931977,
+  "postgres_ms": 3.225899999961257,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 128,
+   "k": 6
+  },
+  "postgres_ms": 2.8956000169273466,
+  "neo4j_ms": 0.9074000117834657,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 195,
+   "k": 6
+  },
+  "neo4j_ms": 0.8234000124502927,
+  "postgres_ms": 2.8159999928902835,
+  "neo4j_value": 243,
+  "postgres_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 174,
+   "k": 6
+  },
+  "postgres_ms": 3.04770001093857,
+  "neo4j_ms": 0.9147000091616064,
+  "postgres_value": 243,
+  "neo4j_value": 243
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 71,
+   "b": 39,
+   "k": 6
+  },
+  "postgres_ms": 2.8707000019494444,
+  "neo4j_ms": 1.284400001168251,
+  "postgres_value": 2,
+  "neo4j_value": 2
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 52,
+   "b": 224,
+   "k": 6
+  },
+  "neo4j_ms": 1.2901999871246517,
+  "postgres_ms": 3.1294999935198575,
+  "neo4j_value": 3,
+  "postgres_value": 3
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 121,
+   "b": 184,
+   "k": 6
+  },
+  "postgres_ms": 3.3887000172398984,
+  "neo4j_ms": 1.422200002707541,
+  "postgres_value": 3,
+  "neo4j_value": 3
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 35,
+   "b": 70,
+   "k": 6
+  },
+  "neo4j_ms": 1.271799992537126,
+  "postgres_ms": 2.8984999808017164,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 246,
+   "b": 237,
+   "k": 6
+  },
+  "postgres_ms": 2.736800001002848,
+  "neo4j_ms": 1.2408999900799245,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 148,
+   "b": 61,
+   "k": 6
+  },
+  "neo4j_ms": 0.9456000116188079,
+  "postgres_ms": 3.060499991988763,
+  "neo4j_value": 5,
+  "postgres_value": 5
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 89,
+   "b": 240,
+   "k": 6
+  },
+  "postgres_ms": 3.4290000039618462,
+  "neo4j_ms": 1.2578000023495406,
+  "postgres_value": 3,
+  "neo4j_value": 3
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 66,
+   "b": 158,
+   "k": 6
+  },
+  "neo4j_ms": 7.6948000059928745,
+  "postgres_ms": 3.0092999804764986,
+  "neo4j_value": 3,
+  "postgres_value": 3
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 13,
+   "b": 164,
+   "k": 6
+  },
+  "postgres_ms": 2.8321999998297542,
+  "neo4j_ms": 1.2244000099599361,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 227,
+   "b": 47,
+   "k": 6
+  },
+  "neo4j_ms": 0.850699987495318,
+  "postgres_ms": 3.0046000028960407,
+  "neo4j_value": 2,
+  "postgres_value": 2
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 231,
+   "b": 51,
+   "k": 6
+  },
+  "postgres_ms": 3.035200003068894,
+  "neo4j_ms": 0.9564000065438449,
+  "postgres_value": 3,
+  "neo4j_value": 3
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 248,
+   "b": 182,
+   "k": 6
+  },
+  "neo4j_ms": 0.8448000007774681,
+  "postgres_ms": 2.1355999924708158,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 34,
+   "b": 149,
+   "k": 6
+  },
+  "postgres_ms": 2.2293999791145325,
+  "neo4j_ms": 0.983599980827421,
+  "postgres_value": 5,
+  "neo4j_value": 5
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 23,
+   "b": 213,
+   "k": 6
+  },
+  "neo4j_ms": 0.9012999944388866,
+  "postgres_ms": 3.439099993556738,
+  "neo4j_value": 3,
+  "postgres_value": 3
+ },
+ {
+  "scale": 10,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 34,
+   "b": 117,
+   "k": 6
+  },
+  "postgres_ms": 2.2730999917257577,
+  "neo4j_ms": 0.8818000205792487,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 2932
+  },
+  "postgres_ms": 0.13910001143813133,
+  "neo4j_ms": 0.8828999998513609,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 2232
+  },
+  "neo4j_ms": 0.5531999922823161,
+  "postgres_ms": 0.13199998647905886,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 1227
+  },
+  "postgres_ms": 0.12439998681657016,
+  "neo4j_ms": 0.5385999975260347,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 3926
+  },
+  "neo4j_ms": 0.45029999455437064,
+  "postgres_ms": 0.11659998563118279,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 1215
+  },
+  "postgres_ms": 0.07869998808018863,
+  "neo4j_ms": 0.6052999815437943,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 2151
+  },
+  "neo4j_ms": 0.5170000076759607,
+  "postgres_ms": 0.11879997327923775,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 1280
+  },
+  "postgres_ms": 0.0686999992467463,
+  "neo4j_ms": 0.5615999980363995,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 88
+  },
+  "neo4j_ms": 8.008499979041517,
+  "postgres_ms": 0.2099999983329326,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 3045
+  },
+  "postgres_ms": 0.08800000068731606,
+  "neo4j_ms": 0.8975999953690916,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 2678
+  },
+  "neo4j_ms": 0.6366000161506236,
+  "postgres_ms": 0.13760000001639128,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 2510
+  },
+  "postgres_ms": 0.06760001997463405,
+  "neo4j_ms": 0.5846000276505947,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 894
+  },
+  "neo4j_ms": 0.5671000108122826,
+  "postgres_ms": 0.19279998377896845,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 1586
+  },
+  "postgres_ms": 0.21650001872330904,
+  "neo4j_ms": 0.6366000161506236,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 3409
+  },
+  "neo4j_ms": 0.6865000177640468,
+  "postgres_ms": 0.12290000449866056,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 751
+  },
+  "postgres_ms": 0.06999998004175723,
+  "neo4j_ms": 0.8588999917265028,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 7
+  },
+  "postgres_ms": 3.8315000128932297,
+  "neo4j_ms": 3.7281000113580376,
+  "postgres_value": 9118,
+  "neo4j_value": 9118
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "neo4j_ms": 3.401200025109574,
+  "postgres_ms": 3.655300009995699,
+  "neo4j_value": 8913,
+  "postgres_value": 8913
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 7
+  },
+  "postgres_ms": 3.654200001619756,
+  "neo4j_ms": 6.909599993377924,
+  "postgres_value": 9118,
+  "neo4j_value": 9118
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 8
+  },
+  "neo4j_ms": 3.3033000072464347,
+  "postgres_ms": 3.5951999889221042,
+  "neo4j_value": 8821,
+  "postgres_value": 8821
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 4
+  },
+  "postgres_ms": 3.557899995939806,
+  "neo4j_ms": 3.559499979019165,
+  "postgres_value": 8900,
+  "neo4j_value": 8900
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "neo4j_ms": 4.1751999815460294,
+  "postgres_ms": 3.6837999941781163,
+  "neo4j_value": 8913,
+  "postgres_value": 8913
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 0
+  },
+  "postgres_ms": 3.7206000124569982,
+  "neo4j_ms": 3.997199994046241,
+  "postgres_value": 9210,
+  "neo4j_value": 9210
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 7
+  },
+  "neo4j_ms": 14.010499988216907,
+  "postgres_ms": 11.82749998406507,
+  "neo4j_value": 9118,
+  "postgres_value": 9118
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 0
+  },
+  "postgres_ms": 16.184800013434142,
+  "neo4j_ms": 8.339199994225055,
+  "postgres_value": 9210,
+  "neo4j_value": 9210
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 0
+  },
+  "neo4j_ms": 3.282299992861226,
+  "postgres_ms": 21.902899985434487,
+  "neo4j_value": 9210,
+  "postgres_value": 9210
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 6
+  },
+  "postgres_ms": 9.70139997662045,
+  "neo4j_ms": 3.999699983978644,
+  "postgres_value": 9212,
+  "neo4j_value": 9212
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 8
+  },
+  "neo4j_ms": 3.593200002796948,
+  "postgres_ms": 17.007699992973357,
+  "neo4j_value": 8821,
+  "postgres_value": 8821
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 1
+  },
+  "postgres_ms": 11.760499997762963,
+  "neo4j_ms": 3.7779000122100115,
+  "postgres_value": 8554,
+  "neo4j_value": 8554
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 0
+  },
+  "neo4j_ms": 3.2202999864239246,
+  "postgres_ms": 15.587700007017702,
+  "neo4j_value": 9210,
+  "postgres_value": 9210
+ },
+ {
+  "scale": 100,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 3
+  },
+  "postgres_ms": 8.863199996994808,
+  "neo4j_ms": 4.292500001611188,
+  "postgres_value": 9370,
+  "neo4j_value": 9370
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 2659
+  },
+  "postgres_ms": 0.2891999902203679,
+  "neo4j_ms": 2.9563999851234257,
+  "postgres_value": 16,
+  "neo4j_value": 16
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 5630
+  },
+  "neo4j_ms": 2.656199998455122,
+  "postgres_ms": 0.4070000140927732,
+  "neo4j_value": 11,
+  "postgres_value": 11
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 3819
+  },
+  "postgres_ms": 0.294700002996251,
+  "neo4j_ms": 1.787600020179525,
+  "postgres_value": 10,
+  "neo4j_value": 10
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 11123
+  },
+  "neo4j_ms": 1.4318000175990164,
+  "postgres_ms": 0.34389999927952886,
+  "neo4j_value": 13,
+  "postgres_value": 13
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 8035
+  },
+  "postgres_ms": 0.23590002092532814,
+  "neo4j_ms": 1.5338000084739178,
+  "postgres_value": 15,
+  "neo4j_value": 15
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 5152
+  },
+  "neo4j_ms": 1.2411999923642725,
+  "postgres_ms": 0.31709999893791974,
+  "neo4j_value": 9,
+  "postgres_value": 9
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 12794
+  },
+  "postgres_ms": 0.2584999892860651,
+  "neo4j_ms": 1.3789999939035624,
+  "postgres_value": 9,
+  "neo4j_value": 9
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 7327
+  },
+  "neo4j_ms": 14.863200020045042,
+  "postgres_ms": 0.509100005729124,
+  "neo4j_value": 15,
+  "postgres_value": 15
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 5092
+  },
+  "postgres_ms": 0.27540000155568123,
+  "neo4j_ms": 3.1735999800730497,
+  "postgres_value": 11,
+  "neo4j_value": 11
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 8126
+  },
+  "neo4j_ms": 2.5387000059708953,
+  "postgres_ms": 0.39170001400634646,
+  "neo4j_value": 6,
+  "postgres_value": 6
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 7324
+  },
+  "postgres_ms": 0.2964999875985086,
+  "neo4j_ms": 3.002899989951402,
+  "postgres_value": 15,
+  "neo4j_value": 15
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 13874
+  },
+  "neo4j_ms": 2.390799985732883,
+  "postgres_ms": 0.36449998151510954,
+  "neo4j_value": 8,
+  "postgres_value": 8
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 13985
+  },
+  "postgres_ms": 0.29799999902024865,
+  "neo4j_ms": 1.5950000088196248,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 14804
+  },
+  "neo4j_ms": 1.4788999978918582,
+  "postgres_ms": 0.38419998600147665,
+  "neo4j_value": 17,
+  "postgres_value": 17
+ },
+ {
+  "scale": 100,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 2901
+  },
+  "postgres_ms": 0.30169999809004366,
+  "neo4j_ms": 1.5409000043291599,
+  "postgres_value": 7,
+  "neo4j_value": 7
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 928,
+   "k": 2
+  },
+  "postgres_ms": 0.43719998211599886,
+  "neo4j_ms": 0.9052999957930297,
+  "postgres_value": 42,
+  "neo4j_value": 42
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 746,
+   "k": 2
+  },
+  "neo4j_ms": 1.0130000009667128,
+  "postgres_ms": 0.43200000072829425,
+  "neo4j_value": 68,
+  "postgres_value": 68
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1298,
+   "k": 2
+  },
+  "postgres_ms": 0.4056000034324825,
+  "neo4j_ms": 2.5533000007271767,
+  "postgres_value": 65,
+  "neo4j_value": 65
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 99,
+   "k": 2
+  },
+  "neo4j_ms": 1.1897999793291092,
+  "postgres_ms": 0.4554000042844564,
+  "neo4j_value": 61,
+  "postgres_value": 61
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 336,
+   "k": 2
+  },
+  "postgres_ms": 0.38610000046901405,
+  "neo4j_ms": 1.054599997587502,
+  "postgres_value": 20,
+  "neo4j_value": 20
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1892,
+   "k": 2
+  },
+  "neo4j_ms": 1.0286000033374876,
+  "postgres_ms": 0.4326000052969903,
+  "neo4j_value": 73,
+  "postgres_value": 73
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1065,
+   "k": 2
+  },
+  "postgres_ms": 0.33320000511594117,
+  "neo4j_ms": 1.1421999952290207,
+  "postgres_value": 56,
+  "neo4j_value": 56
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1813,
+   "k": 2
+  },
+  "neo4j_ms": 7.35609998810105,
+  "postgres_ms": 0.5476000078488141,
+  "neo4j_value": 55,
+  "postgres_value": 55
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1452,
+   "k": 2
+  },
+  "postgres_ms": 0.37129997508600354,
+  "neo4j_ms": 1.2509000080171973,
+  "postgres_value": 58,
+  "neo4j_value": 58
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 2419,
+   "k": 2
+  },
+  "neo4j_ms": 0.973699992755428,
+  "postgres_ms": 0.43960000039078295,
+  "neo4j_value": 57,
+  "postgres_value": 57
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 526,
+   "k": 2
+  },
+  "postgres_ms": 0.32179997651837766,
+  "neo4j_ms": 1.0642000124789774,
+  "postgres_value": 16,
+  "neo4j_value": 16
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1034,
+   "k": 2
+  },
+  "neo4j_ms": 0.9892999951262027,
+  "postgres_ms": 0.365100015187636,
+  "neo4j_value": 32,
+  "postgres_value": 32
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 1013,
+   "k": 2
+  },
+  "postgres_ms": 0.31859998125582933,
+  "neo4j_ms": 1.0827000078279525,
+  "postgres_value": 52,
+  "neo4j_value": 52
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 2233,
+   "k": 2
+  },
+  "neo4j_ms": 1.0025000083260238,
+  "postgres_ms": 0.44669999624602497,
+  "neo4j_value": 98,
+  "postgres_value": 98
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 549,
+   "k": 2
+  },
+  "postgres_ms": 0.3335000074002892,
+  "neo4j_ms": 1.0277999972458929,
+  "postgres_value": 14,
+  "neo4j_value": 14
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1312,
+   "k": 4
+  },
+  "postgres_ms": 4.380500002298504,
+  "neo4j_ms": 2.2629000013694167,
+  "postgres_value": 2010,
+  "neo4j_value": 2010
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1110,
+   "k": 4
+  },
+  "neo4j_ms": 1.734499994199723,
+  "postgres_ms": 2.2185000125318766,
+  "neo4j_value": 1336,
+  "postgres_value": 1336
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 766,
+   "k": 4
+  },
+  "postgres_ms": 0.3080999886151403,
+  "neo4j_ms": 0.9944000048562884,
+  "postgres_value": 0,
+  "neo4j_value": 0
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 199,
+   "k": 4
+  },
+  "neo4j_ms": 2.0536999800242484,
+  "postgres_ms": 3.52769999881275,
+  "neo4j_value": 1823,
+  "postgres_value": 1823
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 2207,
+   "k": 4
+  },
+  "postgres_ms": 2.4289000139106065,
+  "neo4j_ms": 1.8660000059753656,
+  "postgres_value": 1449,
+  "neo4j_value": 1449
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 558,
+   "k": 4
+  },
+  "neo4j_ms": 1.3864999928046018,
+  "postgres_ms": 1.0810999956447631,
+  "neo4j_value": 624,
+  "postgres_value": 624
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 2389,
+   "k": 4
+  },
+  "postgres_ms": 2.849900018190965,
+  "neo4j_ms": 3.038299997569993,
+  "postgres_value": 1683,
+  "neo4j_value": 1683
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 413,
+   "k": 4
+  },
+  "neo4j_ms": 12.415100005455315,
+  "postgres_ms": 7.903999998234212,
+  "neo4j_value": 2099,
+  "postgres_value": 2099
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 2440,
+   "k": 4
+  },
+  "postgres_ms": 7.322799996472895,
+  "neo4j_ms": 2.382900012889877,
+  "postgres_value": 1706,
+  "neo4j_value": 1706
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1901,
+   "k": 4
+  },
+  "neo4j_ms": 1.6213000053539872,
+  "postgres_ms": 1.9246999872848392,
+  "neo4j_value": 1221,
+  "postgres_value": 1221
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 689,
+   "k": 4
+  },
+  "postgres_ms": 1.3749000208918005,
+  "neo4j_ms": 1.5950000088196248,
+  "postgres_value": 926,
+  "neo4j_value": 926
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 2114,
+   "k": 4
+  },
+  "neo4j_ms": 1.8816000083461404,
+  "postgres_ms": 3.8797000015620142,
+  "neo4j_value": 1422,
+  "postgres_value": 1422
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1291,
+   "k": 4
+  },
+  "postgres_ms": 6.047600007150322,
+  "neo4j_ms": 1.8557000148575753,
+  "postgres_value": 1631,
+  "neo4j_value": 1631
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 2139,
+   "k": 4
+  },
+  "neo4j_ms": 2.1497999841813,
+  "postgres_ms": 12.051199999405071,
+  "neo4j_value": 2024,
+  "postgres_value": 2024
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1628,
+   "k": 4
+  },
+  "postgres_ms": 14.418499980820343,
+  "neo4j_ms": 3.315400012070313,
+  "postgres_value": 2154,
+  "neo4j_value": 2154
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2360,
+   "k": 6
+  },
+  "postgres_ms": 70.5772000073921,
+  "neo4j_ms": 7.512899988796562,
+  "postgres_value": 2433,
+  "neo4j_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 1788,
+   "k": 6
+  },
+  "neo4j_ms": 3.5269000218249857,
+  "postgres_ms": 56.113700004061684,
+  "neo4j_value": 2433,
+  "postgres_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 144,
+   "k": 6
+  },
+  "postgres_ms": 67.7453999815043,
+  "neo4j_ms": 3.7425000045914203,
+  "postgres_value": 2433,
+  "neo4j_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2003,
+   "k": 6
+  },
+  "neo4j_ms": 0.8317999891005456,
+  "postgres_ms": 0.44120001257397234,
+  "neo4j_value": 0,
+  "postgres_value": 0
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2148,
+   "k": 6
+  },
+  "postgres_ms": 64.51469997409731,
+  "neo4j_ms": 6.436199997551739,
+  "postgres_value": 2433,
+  "neo4j_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2496,
+   "k": 6
+  },
+  "neo4j_ms": 4.50549999368377,
+  "postgres_ms": 69.30740000098012,
+  "neo4j_value": 2433,
+  "postgres_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 1463,
+   "k": 6
+  },
+  "postgres_ms": 69.62520000524819,
+  "neo4j_ms": 5.211899988353252,
+  "postgres_value": 2433,
+  "neo4j_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 1417,
+   "k": 6
+  },
+  "neo4j_ms": 14.175199990859255,
+  "postgres_ms": 64.08889999147505,
+  "neo4j_value": 2431,
+  "postgres_value": 2431
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 177,
+   "k": 6
+  },
+  "postgres_ms": 71.05470000533387,
+  "neo4j_ms": 4.141399986110628,
+  "postgres_value": 2433,
+  "neo4j_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2427,
+   "k": 6
+  },
+  "neo4j_ms": 4.956100019626319,
+  "postgres_ms": 57.91640002280474,
+  "neo4j_value": 2431,
+  "postgres_value": 2431
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 1643,
+   "k": 6
+  },
+  "postgres_ms": 67.50870001269504,
+  "neo4j_ms": 4.191300016827881,
+  "postgres_value": 2433,
+  "neo4j_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 698,
+   "k": 6
+  },
+  "neo4j_ms": 4.520599992247298,
+  "postgres_ms": 65.99089998053387,
+  "neo4j_value": 2433,
+  "postgres_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2004,
+   "k": 6
+  },
+  "postgres_ms": 59.78770001092926,
+  "neo4j_ms": 8.767999999690801,
+  "postgres_value": 2433,
+  "neo4j_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 2125,
+   "k": 6
+  },
+  "neo4j_ms": 4.614599980413914,
+  "postgres_ms": 51.6555999929551,
+  "neo4j_value": 2433,
+  "postgres_value": 2433
+ },
+ {
+  "scale": 100,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 1744,
+   "k": 6
+  },
+  "postgres_ms": 64.89760000840761,
+  "neo4j_ms": 2.7900999994017184,
+  "postgres_value": 2431,
+  "neo4j_value": 2431
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1616,
+   "b": 2289,
+   "k": 6
+  },
+  "postgres_ms": 56.69230001512915,
+  "neo4j_ms": 3.2553999917581677,
+  "postgres_value": 5,
+  "neo4j_value": 5
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1930,
+   "b": 453,
+   "k": 6
+  },
+  "neo4j_ms": 2.619599981699139,
+  "postgres_ms": 46.34919998352416,
+  "neo4j_value": 6,
+  "postgres_value": 6
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1020,
+   "b": 959,
+   "k": 6
+  },
+  "postgres_ms": 65.39920001523569,
+  "neo4j_ms": 3.1521999917458743,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 2490,
+   "b": 761,
+   "k": 6
+  },
+  "neo4j_ms": 2.14830000186339,
+  "postgres_ms": 57.940499973483384,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 582,
+   "b": 2106,
+   "k": 6
+  },
+  "postgres_ms": 66.04909998713993,
+  "neo4j_ms": 1.9739000126719475,
+  "postgres_value": 2,
+  "neo4j_value": 2
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 744,
+   "b": 132,
+   "k": 6
+  },
+  "neo4j_ms": 1.477800018619746,
+  "postgres_ms": 61.72469997545704,
+  "neo4j_value": 3,
+  "postgres_value": 3
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 611,
+   "b": 604,
+   "k": 6
+  },
+  "postgres_ms": 48.760400008177385,
+  "neo4j_ms": 2.2140999790281057,
+  "postgres_value": 5,
+  "neo4j_value": 5
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 151,
+   "b": 1771,
+   "k": 6
+  },
+  "neo4j_ms": 11.059200012823567,
+  "postgres_ms": 55.59689999790862,
+  "neo4j_value": 6,
+  "postgres_value": 6
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 2054,
+   "b": 1826,
+   "k": 6
+  },
+  "postgres_ms": 56.189299997640774,
+  "neo4j_ms": 3.7201000086497515,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 2002,
+   "b": 1519,
+   "k": 6
+  },
+  "neo4j_ms": 2.3289000091608614,
+  "postgres_ms": 63.977899990277365,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1359,
+   "b": 1513,
+   "k": 6
+  },
+  "postgres_ms": 54.89460000535473,
+  "neo4j_ms": 1.9325999892316759,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 2241,
+   "b": 1012,
+   "k": 6
+  },
+  "neo4j_ms": 0.9456999832764268,
+  "postgres_ms": 63.413500000024214,
+  "neo4j_value": 2,
+  "postgres_value": 2
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 639,
+   "b": 1583,
+   "k": 6
+  },
+  "postgres_ms": 56.71540001640096,
+  "neo4j_ms": 2.8357999981381,
+  "postgres_value": 5,
+  "neo4j_value": 5
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1991,
+   "b": 1793,
+   "k": 6
+  },
+  "neo4j_ms": 2.17500000144355,
+  "postgres_ms": 49.120599986054,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 100,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1307,
+   "b": 2061,
+   "k": 6
+  },
+  "postgres_ms": 69.02110000373796,
+  "neo4j_ms": 3.0697000038344413,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 22864
+  },
+  "postgres_ms": 0.17789998673833907,
+  "neo4j_ms": 1.1876999924425036,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 20506
+  },
+  "neo4j_ms": 1.6343999886885285,
+  "postgres_ms": 0.14239997835829854,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 35007
+  },
+  "postgres_ms": 0.07109998841769993,
+  "neo4j_ms": 0.7261999999172986,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 13203
+  },
+  "neo4j_ms": 0.8513999928254634,
+  "postgres_ms": 0.1446999958716333,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 9131
+  },
+  "postgres_ms": 0.08450000314041972,
+  "neo4j_ms": 1.0188999876845628,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 21557
+  },
+  "neo4j_ms": 1.1498999956529588,
+  "postgres_ms": 0.12059998698532581,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 28211
+  },
+  "postgres_ms": 0.07380000897683203,
+  "neo4j_ms": 0.695699971402064,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 24614
+  },
+  "neo4j_ms": 24.601300014182925,
+  "postgres_ms": 0.22300001000985503,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 16468
+  },
+  "postgres_ms": 0.13530001160688698,
+  "neo4j_ms": 1.2543000048026443,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 28374
+  },
+  "neo4j_ms": 0.8833000028971583,
+  "postgres_ms": 0.13470000703819096,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 17642
+  },
+  "postgres_ms": 0.07410001126118004,
+  "neo4j_ms": 0.963500002399087,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 16785
+  },
+  "neo4j_ms": 0.7854000141378492,
+  "postgres_ms": 0.1553000183776021,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 10433
+  },
+  "postgres_ms": 0.07090001599863172,
+  "neo4j_ms": 0.7020999910309911,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 18266
+  },
+  "neo4j_ms": 0.7495999743696302,
+  "postgres_ms": 0.11590000940486789,
+  "neo4j_value": 1,
+  "postgres_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q1 teacher of a course (1 hop)",
+  "params": {
+   "c": 10883
+  },
+  "postgres_ms": 0.07159999222494662,
+  "neo4j_ms": 0.693499983754009,
+  "postgres_value": 1,
+  "neo4j_value": 1
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 6
+  },
+  "postgres_ms": 48.53540001204237,
+  "neo4j_ms": 33.347300020977855,
+  "postgres_value": 88483,
+  "neo4j_value": 88483
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "neo4j_ms": 33.30809998442419,
+  "postgres_ms": 47.91319998912513,
+  "neo4j_value": 89402,
+  "postgres_value": 89402
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 3
+  },
+  "postgres_ms": 97.15180000057444,
+  "neo4j_ms": 37.09100000560284,
+  "postgres_value": 90245,
+  "neo4j_value": 90245
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 9
+  },
+  "neo4j_ms": 32.28139999555424,
+  "postgres_ms": 44.431200018152595,
+  "neo4j_value": 88895,
+  "postgres_value": 88895
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "postgres_ms": 104.79119999217801,
+  "neo4j_ms": 42.44160000234842,
+  "postgres_value": 89402,
+  "neo4j_value": 89402
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 9
+  },
+  "neo4j_ms": 30.235499987611547,
+  "postgres_ms": 43.160999979591,
+  "neo4j_value": 88895,
+  "postgres_value": 88895
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 10
+  },
+  "postgres_ms": 111.98180000064895,
+  "neo4j_ms": 31.512599991401657,
+  "postgres_value": 89402,
+  "neo4j_value": 89402
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 9
+  },
+  "neo4j_ms": 80.23770002182573,
+  "postgres_ms": 48.4598999901209,
+  "neo4j_value": 88895,
+  "postgres_value": 88895
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 1
+  },
+  "postgres_ms": 101.565799996024,
+  "neo4j_ms": 49.530799995409325,
+  "postgres_value": 88399,
+  "neo4j_value": 88399
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 0
+  },
+  "neo4j_ms": 42.681200022343546,
+  "postgres_ms": 43.20610000286251,
+  "neo4j_value": 89385,
+  "postgres_value": 89385
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 8
+  },
+  "postgres_ms": 92.03550001257099,
+  "neo4j_ms": 40.378999983659014,
+  "postgres_value": 89255,
+  "neo4j_value": 89255
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 6
+  },
+  "neo4j_ms": 37.874900008318946,
+  "postgres_ms": 47.5729999889154,
+  "neo4j_value": 88483,
+  "postgres_value": 88483
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 5
+  },
+  "postgres_ms": 104.69079998438247,
+  "neo4j_ms": 34.94710000813939,
+  "postgres_value": 88981,
+  "neo4j_value": 88981
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 8
+  },
+  "neo4j_ms": 37.99109999090433,
+  "postgres_ms": 55.21669998415746,
+  "neo4j_value": 89255,
+  "postgres_value": 89255
+ },
+ {
+  "scale": 1000,
+  "query": "Q2 students connected to an area (4 hops)",
+  "params": {
+   "a": 5
+  },
+  "postgres_ms": 119.42919998546131,
+  "neo4j_ms": 44.62309999507852,
+  "postgres_value": 88981,
+  "neo4j_value": 88981
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 34919
+  },
+  "postgres_ms": 0.3598999755922705,
+  "neo4j_ms": 0.7431999838445336,
+  "postgres_value": 14,
+  "neo4j_value": 14
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 27566
+  },
+  "neo4j_ms": 0.6852000078652054,
+  "postgres_ms": 0.26950001483783126,
+  "neo4j_value": 7,
+  "postgres_value": 7
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 126266
+  },
+  "postgres_ms": 0.21120000747032464,
+  "neo4j_ms": 0.7858999888412654,
+  "postgres_value": 13,
+  "neo4j_value": 13
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 143698
+  },
+  "neo4j_ms": 0.748799997381866,
+  "postgres_ms": 0.29129997710697353,
+  "neo4j_value": 15,
+  "postgres_value": 15
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 59857
+  },
+  "postgres_ms": 0.20969999604858458,
+  "neo4j_ms": 0.6609999982174486,
+  "postgres_value": 9,
+  "neo4j_value": 9
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 9707
+  },
+  "neo4j_ms": 0.7549000147264451,
+  "postgres_ms": 0.26119998074136674,
+  "neo4j_value": 9,
+  "postgres_value": 9
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 140920
+  },
+  "postgres_ms": 0.20740000763908029,
+  "neo4j_ms": 0.7211000192910433,
+  "postgres_value": 7,
+  "neo4j_value": 7
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 123982
+  },
+  "neo4j_ms": 15.723300020908937,
+  "postgres_ms": 0.4293000092729926,
+  "neo4j_value": 11,
+  "postgres_value": 11
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 48081
+  },
+  "postgres_ms": 0.2392000169493258,
+  "neo4j_ms": 1.0760000150185078,
+  "postgres_value": 17,
+  "neo4j_value": 17
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 17138
+  },
+  "neo4j_ms": 0.6593999860342592,
+  "postgres_ms": 0.28559999191202223,
+  "neo4j_value": 8,
+  "postgres_value": 8
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 106204
+  },
+  "postgres_ms": 0.2091999922413379,
+  "neo4j_ms": 0.6292999896686524,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 85031
+  },
+  "neo4j_ms": 0.4935000033583492,
+  "postgres_ms": 0.3600000054575503,
+  "neo4j_value": 12,
+  "postgres_value": 12
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 24811
+  },
+  "postgres_ms": 0.22899999748915434,
+  "neo4j_ms": 0.5706000083591789,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 139861
+  },
+  "neo4j_ms": 0.6085999775677919,
+  "postgres_ms": 0.2539000124670565,
+  "neo4j_value": 13,
+  "postgres_value": 13
+ },
+ {
+  "scale": 1000,
+  "query": "Q3 course-project paths of a student (3 hops)",
+  "params": {
+   "s": 124315
+  },
+  "postgres_ms": 0.20549999317154288,
+  "neo4j_ms": 0.6393999792635441,
+  "postgres_value": 12,
+  "neo4j_value": 12
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 13771,
+   "k": 2
+  },
+  "postgres_ms": 0.5877000221516937,
+  "neo4j_ms": 0.830300006782636,
+  "postgres_value": 74,
+  "neo4j_value": 74
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 19601,
+   "k": 2
+  },
+  "neo4j_ms": 0.7205000147223473,
+  "postgres_ms": 0.4650999908335507,
+  "neo4j_value": 26,
+  "postgres_value": 26
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 19068,
+   "k": 2
+  },
+  "postgres_ms": 0.510300014866516,
+  "neo4j_ms": 1.1266999936196953,
+  "postgres_value": 70,
+  "neo4j_value": 70
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 3924,
+   "k": 2
+  },
+  "neo4j_ms": 0.7739000138826668,
+  "postgres_ms": 0.4794000124093145,
+  "neo4j_value": 30,
+  "postgres_value": 30
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 17100,
+   "k": 2
+  },
+  "postgres_ms": 0.5168999778106809,
+  "neo4j_ms": 0.7662000134587288,
+  "postgres_value": 76,
+  "neo4j_value": 76
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 22993,
+   "k": 2
+  },
+  "neo4j_ms": 0.7591000176034868,
+  "postgres_ms": 0.46389998169615865,
+  "neo4j_value": 54,
+  "postgres_value": 54
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 6069,
+   "k": 2
+  },
+  "postgres_ms": 0.6037999992258847,
+  "neo4j_ms": 0.9738999942783266,
+  "postgres_value": 106,
+  "neo4j_value": 106
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 7863,
+   "k": 2
+  },
+  "neo4j_ms": 9.500300016952679,
+  "postgres_ms": 0.606699992204085,
+  "neo4j_value": 38,
+  "postgres_value": 38
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 7417,
+   "k": 2
+  },
+  "postgres_ms": 0.5227000219747424,
+  "neo4j_ms": 1.0068000119645149,
+  "postgres_value": 76,
+  "neo4j_value": 76
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 13536,
+   "k": 2
+  },
+  "neo4j_ms": 0.610099988989532,
+  "postgres_ms": 0.3939000016544014,
+  "neo4j_value": 30,
+  "postgres_value": 30
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 10877,
+   "k": 2
+  },
+  "postgres_ms": 0.4101000085938722,
+  "neo4j_ms": 0.7212999917101115,
+  "postgres_value": 59,
+  "neo4j_value": 59
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 11121,
+   "k": 2
+  },
+  "neo4j_ms": 0.6414999952539802,
+  "postgres_ms": 0.48439999227412045,
+  "neo4j_value": 70,
+  "postgres_value": 70
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 22538,
+   "k": 2
+  },
+  "postgres_ms": 0.3572999848984182,
+  "neo4j_ms": 0.6192000000737607,
+  "postgres_value": 26,
+  "neo4j_value": 26
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 6787,
+   "k": 2
+  },
+  "neo4j_ms": 0.5398000066634268,
+  "postgres_ms": 0.5082999996375293,
+  "neo4j_value": 67,
+  "postgres_value": 67
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 2 collaboration hops",
+  "params": {
+   "a": 6926,
+   "k": 2
+  },
+  "postgres_ms": 0.48169997171498835,
+  "neo4j_ms": 0.674000009894371,
+  "postgres_value": 94,
+  "neo4j_value": 94
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 5033,
+   "k": 4
+  },
+  "postgres_ms": 0.9400999988429248,
+  "neo4j_ms": 1.2929000076837838,
+  "postgres_value": 442,
+  "neo4j_value": 442
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1549,
+   "k": 4
+  },
+  "neo4j_ms": 2.9054000042378902,
+  "postgres_ms": 4.775499983225018,
+  "neo4j_value": 3425,
+  "postgres_value": 3425
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 6050,
+   "k": 4
+  },
+  "postgres_ms": 4.185099998721853,
+  "neo4j_ms": 3.643400006694719,
+  "postgres_value": 2922,
+  "neo4j_value": 2922
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 14914,
+   "k": 4
+  },
+  "neo4j_ms": 2.9015999753028154,
+  "postgres_ms": 5.121700000017881,
+  "neo4j_value": 3744,
+  "postgres_value": 3744
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 12859,
+   "k": 4
+  },
+  "postgres_ms": 4.730499989818782,
+  "neo4j_ms": 2.6362999924458563,
+  "postgres_value": 3420,
+  "neo4j_value": 3420
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 14928,
+   "k": 4
+  },
+  "neo4j_ms": 2.1903000015299767,
+  "postgres_ms": 13.585200009401888,
+  "neo4j_value": 3862,
+  "postgres_value": 3862
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1321,
+   "k": 4
+  },
+  "postgres_ms": 12.42780001484789,
+  "neo4j_ms": 3.2518999942112714,
+  "postgres_value": 3330,
+  "neo4j_value": 3330
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 13846,
+   "k": 4
+  },
+  "neo4j_ms": 15.638800017768517,
+  "postgres_ms": 4.411600006278604,
+  "neo4j_value": 2789,
+  "postgres_value": 2789
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 10519,
+   "k": 4
+  },
+  "postgres_ms": 2.321400010259822,
+  "neo4j_ms": 2.2182999819051474,
+  "postgres_value": 1622,
+  "neo4j_value": 1622
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 8011,
+   "k": 4
+  },
+  "neo4j_ms": 1.6824000049382448,
+  "postgres_ms": 2.48320001992397,
+  "neo4j_value": 1581,
+  "postgres_value": 1581
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 1226,
+   "k": 4
+  },
+  "postgres_ms": 5.265999992843717,
+  "neo4j_ms": 3.145900001982227,
+  "postgres_value": 3997,
+  "neo4j_value": 3997
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 13218,
+   "k": 4
+  },
+  "neo4j_ms": 3.8283000176306814,
+  "postgres_ms": 5.253600014839321,
+  "neo4j_value": 3786,
+  "postgres_value": 3786
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 23462,
+   "k": 4
+  },
+  "postgres_ms": 2.14540000888519,
+  "neo4j_ms": 1.9681999983731657,
+  "postgres_value": 1576,
+  "neo4j_value": 1576
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 11907,
+   "k": 4
+  },
+  "neo4j_ms": 2.081199985696003,
+  "postgres_ms": 4.5455000072252005,
+  "neo4j_value": 3370,
+  "postgres_value": 3370
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 4 collaboration hops",
+  "params": {
+   "a": 24290,
+   "k": 4
+  },
+  "postgres_ms": 3.7919999740552157,
+  "neo4j_ms": 2.59719998575747,
+  "postgres_value": 2901,
+  "neo4j_value": 2901
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 109,
+   "k": 6
+  },
+  "postgres_ms": 367.2369999985676,
+  "neo4j_ms": 50.853900000220165,
+  "postgres_value": 24175,
+  "neo4j_value": 24175
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 313,
+   "k": 6
+  },
+  "neo4j_ms": 27.39760000258684,
+  "postgres_ms": 249.4105999940075,
+  "neo4j_value": 23736,
+  "postgres_value": 23736
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 5723,
+   "k": 6
+  },
+  "postgres_ms": 349.99499999685213,
+  "neo4j_ms": 32.127799990121275,
+  "postgres_value": 23874,
+  "neo4j_value": 23874
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 12885,
+   "k": 6
+  },
+  "neo4j_ms": 14.202999998815358,
+  "postgres_ms": 53.194900014204904,
+  "neo4j_value": 18815,
+  "postgres_value": 18815
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 6061,
+   "k": 6
+  },
+  "postgres_ms": 490.03210000228137,
+  "neo4j_ms": 25.286899995990098,
+  "postgres_value": 24230,
+  "neo4j_value": 24230
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 21529,
+   "k": 6
+  },
+  "neo4j_ms": 29.425100015942007,
+  "postgres_ms": 192.58410000475124,
+  "neo4j_value": 23026,
+  "postgres_value": 23026
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 16989,
+   "k": 6
+  },
+  "postgres_ms": 163.60580001492053,
+  "neo4j_ms": 13.57599999755621,
+  "postgres_value": 20550,
+  "neo4j_value": 20550
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 9974,
+   "k": 6
+  },
+  "neo4j_ms": 38.768600003095344,
+  "postgres_ms": 213.90729999984615,
+  "neo4j_value": 23261,
+  "postgres_value": 23261
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 24245,
+   "k": 6
+  },
+  "postgres_ms": 430.2169000147842,
+  "neo4j_ms": 35.888200014596805,
+  "postgres_value": 24167,
+  "neo4j_value": 24167
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 22372,
+   "k": 6
+  },
+  "neo4j_ms": 14.716899982886389,
+  "postgres_ms": 233.35369999404065,
+  "neo4j_value": 23522,
+  "postgres_value": 23522
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 9567,
+   "k": 6
+  },
+  "postgres_ms": 272.18629998969845,
+  "neo4j_ms": 28.83359999395907,
+  "postgres_value": 23216,
+  "neo4j_value": 23216
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 3973,
+   "k": 6
+  },
+  "neo4j_ms": 26.799799990840256,
+  "postgres_ms": 250.96540001686662,
+  "neo4j_value": 23619,
+  "postgres_value": 23619
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 6024,
+   "k": 6
+  },
+  "postgres_ms": 326.09380001667887,
+  "neo4j_ms": 93.3966999873519,
+  "postgres_value": 23702,
+  "neo4j_value": 23702
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 11041,
+   "k": 6
+  },
+  "neo4j_ms": 28.498300001956522,
+  "postgres_ms": 304.0106999978889,
+  "neo4j_value": 23986,
+  "postgres_value": 23986
+ },
+ {
+  "scale": 1000,
+  "query": "Q4 professors within 6 collaboration hops",
+  "params": {
+   "a": 7358,
+   "k": 6
+  },
+  "postgres_ms": 278.3900999929756,
+  "neo4j_ms": 16.714700002921745,
+  "postgres_value": 23354,
+  "neo4j_value": 23354
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 8920,
+   "b": 23125,
+   "k": 6
+  },
+  "postgres_ms": 350.5943999916781,
+  "neo4j_ms": 2.823499991791323,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 6654,
+   "b": 15643,
+   "k": 6
+  },
+  "neo4j_ms": 1.8075999978464097,
+  "postgres_ms": 182.07969999639317,
+  "neo4j_value": 6,
+  "postgres_value": 6
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 24412,
+   "b": 14568,
+   "k": 6
+  },
+  "postgres_ms": 335.75119997840375,
+  "neo4j_ms": 3.273999987868592,
+  "postgres_value": 5,
+  "neo4j_value": 5
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1919,
+   "b": 4285,
+   "k": 6
+  },
+  "neo4j_ms": 1.7723999917507172,
+  "postgres_ms": 452.59010000154376,
+  "neo4j_value": 5,
+  "postgres_value": 5
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 20806,
+   "b": 1289,
+   "k": 6
+  },
+  "postgres_ms": 210.0497999927029,
+  "neo4j_ms": 2.769300015643239,
+  "postgres_value": 4,
+  "neo4j_value": 4
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1908,
+   "b": 17316,
+   "k": 6
+  },
+  "neo4j_ms": 1.3279999839141965,
+  "postgres_ms": 234.45310001261532,
+  "neo4j_value": 5,
+  "postgres_value": 5
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 9858,
+   "b": 23829,
+   "k": 6
+  },
+  "postgres_ms": 315.41250000009313,
+  "neo4j_ms": 2.049299975624308,
+  "postgres_value": 5,
+  "neo4j_value": 5
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 956,
+   "b": 6138,
+   "k": 6
+  },
+  "neo4j_ms": 13.317799981450662,
+  "postgres_ms": 214.02909999596886,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 2984,
+   "b": 12754,
+   "k": 6
+  },
+  "postgres_ms": 298.5122000100091,
+  "neo4j_ms": 2.062100014882162,
+  "postgres_value": -1,
+  "neo4j_value": -1
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 6082,
+   "b": 9606,
+   "k": 6
+  },
+  "neo4j_ms": 1.0574999905657023,
+  "postgres_ms": 268.4964000072796,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 1014,
+   "b": 17178,
+   "k": 6
+  },
+  "postgres_ms": 325.38099997327663,
+  "neo4j_ms": 2.8108999831601977,
+  "postgres_value": 5,
+  "neo4j_value": 5
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 23748,
+   "b": 7795,
+   "k": 6
+  },
+  "neo4j_ms": 2.296799997566268,
+  "postgres_ms": 228.4390999993775,
+  "neo4j_value": 6,
+  "postgres_value": 6
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 22693,
+   "b": 5669,
+   "k": 6
+  },
+  "postgres_ms": 280.8659999864176,
+  "neo4j_ms": 3.71879999875091,
+  "postgres_value": -1,
+  "neo4j_value": -1
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 22319,
+   "b": 21697,
+   "k": 6
+  },
+  "neo4j_ms": 1.273300003958866,
+  "postgres_ms": 260.5687999748625,
+  "neo4j_value": 4,
+  "postgres_value": 4
+ },
+ {
+  "scale": 1000,
+  "query": "Q5 shortest collaboration path (up to 6 hops)",
+  "params": {
+   "a": 5433,
+   "b": 23644,
+   "k": 6
+  },
+  "postgres_ms": 310.6794999912381,
+  "neo4j_ms": 2.498999994713813,
+  "postgres_value": 6,
+  "neo4j_value": 6
+ }
+]

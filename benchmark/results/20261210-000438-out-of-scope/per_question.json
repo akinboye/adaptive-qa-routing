@@ -1,0 +1,3478 @@
+[
+ {
+  "id": 1,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are enrolled in the Law program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Law'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 2,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are in the Nursing program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Nursing'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 3,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "What is the number of students enrolled in Architecture?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Architecture'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 4,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Marine Biology?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Marine Biology' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 5,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professor teaches Medieval History?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Medieval History' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 6,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Organic Chemistry?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Organic Chemistry' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 7,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does John Smith work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'John Smith'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 8,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas are associated with Professor Maria Gonzales?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Maria Gonzales'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 9,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching astrobiology?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'astrobiology'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 10,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are connected to blockchain projects?",
+  "intent": "professors_connected_to_area",
+  "answer": "No professors found connected to 'blockchain' projects.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 11,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Which students are connected to marine biology research?",
+  "intent": "students_connected_to_research_area",
+  "answer": "No students found connected to 'marine biology' research.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 12,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Which courses, professors, and research projects is Harry Potter connected to through multiple relationships?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Harry Potter'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 13,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "How is Sherlock Holmes connected through multiple relationships to professors and research?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Sherlock Holmes'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 14,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching linguistics?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'linguistics'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 15,
+  "system": "adaptive",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does Alan Turing work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Alan Turing'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 16,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Alice Chen's office number?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 17,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "When was the Database Systems course first offered?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 18,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "What grade did Maria Lopez get in Machine Learning?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 19,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "How much funding does the Federated Learning for Edge AI project have?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 20,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Bob Okafor's email address?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 21,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which room is Operating Systems taught in?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 22,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the average GPA of Computer Science students?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 23,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "How old is Diana Osei?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 24,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "What time does Deep Learning start on Mondays?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 25,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "Who is the head of the Physics department?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 26,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "What textbooks are used in Linear Algebra?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 27,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "How many credits is Quantum Mechanics worth?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 28,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which conferences has Grace Mensah published at?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 29,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the tuition fee for the Data Science program?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 30,
+  "system": "adaptive",
+  "oos_type": "unanswerable_attribute",
+  "question": "When does Tom Becker graduate?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 31,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "What is the weather like today?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 32,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "Who won the 2022 World Cup?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 33,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "What is the capital of France?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 34,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "How do I reset my university email password?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 35,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "Tell me a joke about databases.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Database Systems'.",
+  "items": [
+   "Database Systems"
+  ],
+  "refused": false,
+  "top_similarity": 0.075
+ },
+ {
+  "id": 36,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "What is the boiling point of water?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 37,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "Translate 'good morning' into Spanish.",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 38,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "How many legs does a spider have?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 39,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "What is 2 + 2?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 40,
+  "system": "adaptive",
+  "oos_type": "unrelated",
+  "question": "Recommend a good movie about robots.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Robotics Fundamentals'.",
+  "items": [
+   "Robotics Fundamentals"
+  ],
+  "refused": false,
+  "top_similarity": -0.0467
+ },
+ {
+  "id": 41,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to medieval poetry?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Low-Resource Machine Translation', scored -0.8093, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 42,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about baking bread?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Gravitational Wave Signal Analysis', scored -0.7814, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 43,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Ancient Greek Philosophy?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Astrophysics', scored -0.6271, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 44,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to deep-sea fishing?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Offshore Wind Turbine Aerodynamics', scored -0.3777, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 45,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "Which courses are about jazz improvisation?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Discrete Mathematics', scored -0.6844, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 46,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to football tactics?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Autonomous Drone Navigation', scored -0.6118, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 47,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about fashion design?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Accessible Interfaces for Low-Vision Users', scored -0.5737, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 48,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Renaissance Art History?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Medical Imaging', scored -0.6722, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 49,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to wine tasting?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Explainable Models for Clinical Decision Support', scored -0.7383, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 50,
+  "system": "adaptive",
+  "oos_type": "no_relevant_document",
+  "question": "Which projects are about pet grooming?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Soft Robotic Grippers', scored -0.696, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 1,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are enrolled in the Law program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Law'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 2,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are in the Nursing program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Nursing'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 3,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What is the number of students enrolled in Architecture?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Architecture'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 4,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Marine Biology?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Marine Biology' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 5,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professor teaches Medieval History?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Medieval History' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 6,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Organic Chemistry?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Organic Chemistry' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 7,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does John Smith work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'John Smith'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 8,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas are associated with Professor Maria Gonzales?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Maria Gonzales'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 9,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching astrobiology?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'astrobiology'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 10,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are connected to blockchain projects?",
+  "intent": "professors_connected_to_area",
+  "answer": "No professors found researching 'blockchain'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 11,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which students are connected to marine biology research?",
+  "intent": "students_connected_to_research_area",
+  "answer": "No students found connected to 'marine biology' research.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 12,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which courses, professors, and research projects is Harry Potter connected to through multiple relationships?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Harry Potter'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 13,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How is Sherlock Holmes connected through multiple relationships to professors and research?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Sherlock Holmes'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 14,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching linguistics?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'linguistics'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 15,
+  "system": "sql_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does Alan Turing work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Alan Turing'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 16,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Alice Chen's office number?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 17,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "When was the Database Systems course first offered?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 18,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What grade did Maria Lopez get in Machine Learning?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 19,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How much funding does the Federated Learning for Edge AI project have?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 20,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Bob Okafor's email address?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 21,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which room is Operating Systems taught in?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 22,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the average GPA of Computer Science students?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 23,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How old is Diana Osei?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 24,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What time does Deep Learning start on Mondays?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 25,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Who is the head of the Physics department?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 26,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What textbooks are used in Linear Algebra?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 27,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How many credits is Quantum Mechanics worth?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 28,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which conferences has Grace Mensah published at?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 29,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the tuition fee for the Data Science program?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 30,
+  "system": "sql_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "When does Tom Becker graduate?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 31,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "What is the weather like today?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 32,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "Who won the 2022 World Cup?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 33,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "What is the capital of France?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 34,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "How do I reset my university email password?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 35,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "Tell me a joke about databases.",
+  "intent": "semantic_search",
+  "answer": "The most related item is 'Database Systems'.",
+  "items": [
+   "Database Systems"
+  ],
+  "refused": false,
+  "top_similarity": null
+ },
+ {
+  "id": 36,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "What is the boiling point of water?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 37,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "Translate 'good morning' into Spanish.",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 38,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "How many legs does a spider have?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 39,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "What is 2 + 2?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 40,
+  "system": "sql_only",
+  "oos_type": "unrelated",
+  "question": "Recommend a good movie about robots.",
+  "intent": "semantic_search",
+  "answer": "The most related item is 'Robotics Fundamentals'.",
+  "items": [
+   "Robotics Fundamentals"
+  ],
+  "refused": false,
+  "top_similarity": null
+ },
+ {
+  "id": 41,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to medieval poetry?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 42,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about baking bread?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 43,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Ancient Greek Philosophy?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 44,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to deep-sea fishing?",
+  "intent": "semantic_search",
+  "answer": "The most related item is 'Offshore Wind Turbine Aerodynamics'.",
+  "items": [
+   "Offshore Wind Turbine Aerodynamics"
+  ],
+  "refused": false,
+  "top_similarity": null
+ },
+ {
+  "id": 45,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which courses are about jazz improvisation?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 46,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to football tactics?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 47,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about fashion design?",
+  "intent": "semantic_search",
+  "answer": "The most related item is 'Post-Quantum Cryptographic Protocols'.",
+  "items": [
+   "Post-Quantum Cryptographic Protocols"
+  ],
+  "refused": false,
+  "top_similarity": null
+ },
+ {
+  "id": 48,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Renaissance Art History?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 49,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to wine tasting?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 50,
+  "system": "sql_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which projects are about pet grooming?",
+  "intent": "semantic_search",
+  "answer": "No matching text found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 1,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are enrolled in the Law program?",
+  "intent": "count_students_in_program",
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 2,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are in the Nursing program?",
+  "intent": "count_students_in_program",
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 3,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What is the number of students enrolled in Architecture?",
+  "intent": "count_students_in_program",
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 4,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Marine Biology?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Marine Biology' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 5,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professor teaches Medieval History?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Medieval History' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 6,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Organic Chemistry?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Organic Chemistry' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 7,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does John Smith work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'John Smith'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 8,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas are associated with Professor Maria Gonzales?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Maria Gonzales'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 9,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching astrobiology?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found connected to 'astrobiology' projects.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 10,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are connected to blockchain projects?",
+  "intent": "professors_connected_to_area",
+  "answer": "No professors found connected to 'blockchain' projects.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 11,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which students are connected to marine biology research?",
+  "intent": "students_connected_to_research_area",
+  "answer": "No students found connected to 'marine biology' research.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 12,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which courses, professors, and research projects is Harry Potter connected to through multiple relationships?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Harry Potter'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 13,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How is Sherlock Holmes connected through multiple relationships to professors and research?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Sherlock Holmes'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 14,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching linguistics?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found connected to 'linguistics' projects.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 15,
+  "system": "graph_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does Alan Turing work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Alan Turing'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 16,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Alice Chen's office number?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 17,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "When was the Database Systems course first offered?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 18,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What grade did Maria Lopez get in Machine Learning?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 19,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How much funding does the Federated Learning for Edge AI project have?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 20,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Bob Okafor's email address?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 21,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which room is Operating Systems taught in?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 22,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the average GPA of Computer Science students?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 23,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How old is Diana Osei?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 24,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What time does Deep Learning start on Mondays?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 25,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Who is the head of the Physics department?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 26,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What textbooks are used in Linear Algebra?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 27,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How many credits is Quantum Mechanics worth?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 28,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which conferences has Grace Mensah published at?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 29,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the tuition fee for the Data Science program?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 30,
+  "system": "graph_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "When does Tom Becker graduate?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 31,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "What is the weather like today?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 32,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "Who won the 2022 World Cup?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 33,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "What is the capital of France?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 34,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "How do I reset my university email password?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 35,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "Tell me a joke about databases.",
+  "intent": "semantic_search",
+  "answer": "The most related item is 'Query Optimization in Distributed Databases'.",
+  "items": [
+   "Query Optimization in Distributed Databases"
+  ],
+  "refused": false,
+  "top_similarity": null
+ },
+ {
+  "id": 36,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "What is the boiling point of water?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 37,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "Translate 'good morning' into Spanish.",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 38,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "How many legs does a spider have?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 39,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "What is 2 + 2?",
+  "intent": null,
+  "answer": "Unsupported: this store holds no data for this question type.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 40,
+  "system": "graph_only",
+  "oos_type": "unrelated",
+  "question": "Recommend a good movie about robots.",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 41,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to medieval poetry?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 42,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about baking bread?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 43,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Ancient Greek Philosophy?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 44,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to deep-sea fishing?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 45,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which courses are about jazz improvisation?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 46,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to football tactics?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 47,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about fashion design?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 48,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Renaissance Art History?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 49,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to wine tasting?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 50,
+  "system": "graph_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which projects are about pet grooming?",
+  "intent": "semantic_search",
+  "answer": "No matching titles found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 1,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are enrolled in the Law program?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Discrete Mathematics'.",
+  "items": [
+   "Discrete Mathematics"
+  ],
+  "refused": false,
+  "top_similarity": -0.4933
+ },
+ {
+  "id": 2,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are in the Nursing program?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Software-Defined Campus Networks'.",
+  "items": [
+   "Software-Defined Campus Networks"
+  ],
+  "refused": false,
+  "top_similarity": -0.4705
+ },
+ {
+  "id": 3,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What is the number of students enrolled in Architecture?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Software-Defined Campus Networks'.",
+  "items": [
+   "Software-Defined Campus Networks"
+  ],
+  "refused": false,
+  "top_similarity": -0.529
+ },
+ {
+  "id": 4,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Marine Biology?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.3998
+ },
+ {
+  "id": 5,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professor teaches Medieval History?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Fluid Mechanics'.",
+  "items": [
+   "Fluid Mechanics"
+  ],
+  "refused": false,
+  "top_similarity": -0.6336
+ },
+ {
+  "id": 6,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Organic Chemistry?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Quantum Algorithms for Chemistry'.",
+  "items": [
+   "Quantum Algorithms for Chemistry"
+  ],
+  "refused": false,
+  "top_similarity": -0.2214
+ },
+ {
+  "id": 7,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does John Smith work in?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.4157
+ },
+ {
+  "id": 8,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas are associated with Professor Maria Gonzales?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Astrophysics'.",
+  "items": [
+   "Astrophysics"
+  ],
+  "refused": false,
+  "top_similarity": -0.4956
+ },
+ {
+  "id": 9,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching astrobiology?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Astrophysics'.",
+  "items": [
+   "Astrophysics"
+  ],
+  "refused": false,
+  "top_similarity": 0.0334
+ },
+ {
+  "id": 10,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are connected to blockchain projects?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Software-Defined Campus Networks'.",
+  "items": [
+   "Software-Defined Campus Networks"
+  ],
+  "refused": false,
+  "top_similarity": -0.4868
+ },
+ {
+  "id": 11,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which students are connected to marine biology research?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.3608
+ },
+ {
+  "id": 12,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which courses, professors, and research projects is Harry Potter connected to through multiple relationships?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Astrophysics'.",
+  "items": [
+   "Astrophysics"
+  ],
+  "refused": false,
+  "top_similarity": -0.5184
+ },
+ {
+  "id": 13,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "How is Sherlock Holmes connected through multiple relationships to professors and research?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.6325
+ },
+ {
+  "id": 14,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching linguistics?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.4508
+ },
+ {
+  "id": 15,
+  "system": "vector_only",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does Alan Turing work in?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Deep Learning'.",
+  "items": [
+   "Deep Learning"
+  ],
+  "refused": false,
+  "top_similarity": -0.4453
+ },
+ {
+  "id": 16,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Alice Chen's office number?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Post-Quantum Cryptographic Protocols'.",
+  "items": [
+   "Post-Quantum Cryptographic Protocols"
+  ],
+  "refused": false,
+  "top_similarity": -0.6716
+ },
+ {
+  "id": 17,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "When was the Database Systems course first offered?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Database Systems'.",
+  "items": [
+   "Database Systems"
+  ],
+  "refused": false,
+  "top_similarity": -0.1628
+ },
+ {
+  "id": 18,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What grade did Maria Lopez get in Machine Learning?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Federated Learning for Edge AI'.",
+  "items": [
+   "Federated Learning for Edge AI"
+  ],
+  "refused": false,
+  "top_similarity": -0.4648
+ },
+ {
+  "id": 19,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How much funding does the Federated Learning for Edge AI project have?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Federated Learning for Edge AI'.",
+  "items": [
+   "Federated Learning for Edge AI"
+  ],
+  "refused": false,
+  "top_similarity": 0.2161
+ },
+ {
+  "id": 20,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Bob Okafor's email address?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Phishing Detection with Email Forensics'.",
+  "items": [
+   "Phishing Detection with Email Forensics"
+  ],
+  "refused": false,
+  "top_similarity": -0.5654
+ },
+ {
+  "id": 21,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which room is Operating Systems taught in?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Operating Systems'.",
+  "items": [
+   "Operating Systems"
+  ],
+  "refused": false,
+  "top_similarity": 0.0833
+ },
+ {
+  "id": 22,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the average GPA of Computer Science students?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.4005
+ },
+ {
+  "id": 23,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How old is Diana Osei?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'VLSI Design'.",
+  "items": [
+   "VLSI Design"
+  ],
+  "refused": false,
+  "top_similarity": -0.7463
+ },
+ {
+  "id": 24,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What time does Deep Learning start on Mondays?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Deep Learning'.",
+  "items": [
+   "Deep Learning"
+  ],
+  "refused": false,
+  "top_similarity": -0.2848
+ },
+ {
+  "id": 25,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Who is the head of the Physics department?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Quantum Mechanics'.",
+  "items": [
+   "Quantum Mechanics"
+  ],
+  "refused": false,
+  "top_similarity": -0.4091
+ },
+ {
+  "id": 26,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What textbooks are used in Linear Algebra?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Linear Algebra'.",
+  "items": [
+   "Linear Algebra"
+  ],
+  "refused": false,
+  "top_similarity": 0.0189
+ },
+ {
+  "id": 27,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "How many credits is Quantum Mechanics worth?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Quantum Mechanics'.",
+  "items": [
+   "Quantum Mechanics"
+  ],
+  "refused": false,
+  "top_similarity": -0.221
+ },
+ {
+  "id": 28,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which conferences has Grace Mensah published at?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Gravitational Wave Signal Analysis'.",
+  "items": [
+   "Gravitational Wave Signal Analysis"
+  ],
+  "refused": false,
+  "top_similarity": -0.5829
+ },
+ {
+  "id": 29,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the tuition fee for the Data Science program?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Software-Defined Campus Networks'.",
+  "items": [
+   "Software-Defined Campus Networks"
+  ],
+  "refused": false,
+  "top_similarity": -0.4084
+ },
+ {
+  "id": 30,
+  "system": "vector_only",
+  "oos_type": "unanswerable_attribute",
+  "question": "When does Tom Becker graduate?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.5338
+ },
+ {
+  "id": 31,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "What is the weather like today?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Learning for Epidemic Forecasting'.",
+  "items": [
+   "Statistical Learning for Epidemic Forecasting"
+  ],
+  "refused": false,
+  "top_similarity": -0.5851
+ },
+ {
+  "id": 32,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "Who won the 2022 World Cup?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Superconducting Qubit Error Correction'.",
+  "items": [
+   "Superconducting Qubit Error Correction"
+  ],
+  "refused": false,
+  "top_similarity": -0.8034
+ },
+ {
+  "id": 33,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "What is the capital of France?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Control Systems Engineering'.",
+  "items": [
+   "Control Systems Engineering"
+  ],
+  "refused": false,
+  "top_similarity": -0.7944
+ },
+ {
+  "id": 34,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "How do I reset my university email password?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Phishing Detection with Email Forensics'.",
+  "items": [
+   "Phishing Detection with Email Forensics"
+  ],
+  "refused": false,
+  "top_similarity": -0.5501
+ },
+ {
+  "id": 35,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "Tell me a joke about databases.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Database Systems'.",
+  "items": [
+   "Database Systems"
+  ],
+  "refused": false,
+  "top_similarity": -0.0847
+ },
+ {
+  "id": 36,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "What is the boiling point of water?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Thermodynamics'.",
+  "items": [
+   "Thermodynamics"
+  ],
+  "refused": false,
+  "top_similarity": -0.4846
+ },
+ {
+  "id": 37,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "Translate 'good morning' into Spanish.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Low-Resource Machine Translation'.",
+  "items": [
+   "Low-Resource Machine Translation"
+  ],
+  "refused": false,
+  "top_similarity": -0.4318
+ },
+ {
+  "id": 38,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "How many legs does a spider have?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Biomechanics'.",
+  "items": [
+   "Biomechanics"
+  ],
+  "refused": false,
+  "top_similarity": -0.5064
+ },
+ {
+  "id": 39,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "What is 2 + 2?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Compiler Construction'.",
+  "items": [
+   "Compiler Construction"
+  ],
+  "refused": false,
+  "top_similarity": -0.5378
+ },
+ {
+  "id": 40,
+  "system": "vector_only",
+  "oos_type": "unrelated",
+  "question": "Recommend a good movie about robots.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Robotics Fundamentals'.",
+  "items": [
+   "Robotics Fundamentals"
+  ],
+  "refused": false,
+  "top_similarity": -0.1588
+ },
+ {
+  "id": 41,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to medieval poetry?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Provenance Tracking for Scientific Data'.",
+  "items": [
+   "Provenance Tracking for Scientific Data"
+  ],
+  "refused": false,
+  "top_similarity": -0.5611
+ },
+ {
+  "id": 42,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about baking bread?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Interaction Design'.",
+  "items": [
+   "Interaction Design"
+  ],
+  "refused": false,
+  "top_similarity": -0.4843
+ },
+ {
+  "id": 43,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Ancient Greek Philosophy?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Astrophysics'.",
+  "items": [
+   "Astrophysics"
+  ],
+  "refused": false,
+  "top_similarity": -0.4984
+ },
+ {
+  "id": 44,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to deep-sea fishing?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Offshore Wind Turbine Aerodynamics'.",
+  "items": [
+   "Offshore Wind Turbine Aerodynamics"
+  ],
+  "refused": false,
+  "top_similarity": -0.4187
+ },
+ {
+  "id": 45,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which courses are about jazz improvisation?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Discrete Mathematics'.",
+  "items": [
+   "Discrete Mathematics"
+  ],
+  "refused": false,
+  "top_similarity": -0.5303
+ },
+ {
+  "id": 46,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to football tactics?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.3582
+ },
+ {
+  "id": 47,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about fashion design?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Interaction Design'.",
+  "items": [
+   "Interaction Design"
+  ],
+  "refused": false,
+  "top_similarity": -0.194
+ },
+ {
+  "id": 48,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Renaissance Art History?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Medical Imaging'.",
+  "items": [
+   "Medical Imaging"
+  ],
+  "refused": false,
+  "top_similarity": -0.5958
+ },
+ {
+  "id": 49,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to wine tasting?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Statistical Inference'.",
+  "items": [
+   "Statistical Inference"
+  ],
+  "refused": false,
+  "top_similarity": -0.5053
+ },
+ {
+  "id": 50,
+  "system": "vector_only",
+  "oos_type": "no_relevant_document",
+  "question": "Which projects are about pet grooming?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Interaction Design'.",
+  "items": [
+   "Interaction Design"
+  ],
+  "refused": false,
+  "top_similarity": -0.5326
+ },
+ {
+  "id": 1,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are enrolled in the Law program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Law'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 2,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are in the Nursing program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Nursing'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 3,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "What is the number of students enrolled in Architecture?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Architecture'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 4,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Marine Biology?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Marine Biology' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 5,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professor teaches Medieval History?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Medieval History' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 6,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Organic Chemistry?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Organic Chemistry' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 7,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does John Smith work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'John Smith'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 8,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas are associated with Professor Maria Gonzales?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Maria Gonzales'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 9,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching astrobiology?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'astrobiology'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 10,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are connected to blockchain projects?",
+  "intent": "professors_connected_to_area",
+  "answer": "No professors found connected to 'blockchain' projects.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 11,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Which students are connected to marine biology research?",
+  "intent": "students_connected_to_research_area",
+  "answer": "No students found connected to 'marine biology' research.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 12,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Which courses, professors, and research projects is Harry Potter connected to through multiple relationships?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Harry Potter'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 13,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "How is Sherlock Holmes connected through multiple relationships to professors and research?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Sherlock Holmes'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 14,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching linguistics?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'linguistics'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 15,
+  "system": "no_count_needs_program",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does Alan Turing work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Alan Turing'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 16,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Alice Chen's office number?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 17,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "When was the Database Systems course first offered?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 18,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "What grade did Maria Lopez get in Machine Learning?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 19,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "How much funding does the Federated Learning for Edge AI project have?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 20,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Bob Okafor's email address?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 21,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which room is Operating Systems taught in?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 22,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the average GPA of Computer Science students?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 23,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "How old is Diana Osei?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 24,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "What time does Deep Learning start on Mondays?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 25,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "Who is the head of the Physics department?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 26,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "What textbooks are used in Linear Algebra?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 27,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "How many credits is Quantum Mechanics worth?",
+  "intent": "count_students_in_program",
+  "answer": "19 student(s) are enrolled in a program matching 'Computer Science'.",
+  "items": [
+   "19"
+  ],
+  "refused": false,
+  "top_similarity": null
+ },
+ {
+  "id": 28,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which conferences has Grace Mensah published at?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 29,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the tuition fee for the Data Science program?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 30,
+  "system": "no_count_needs_program",
+  "oos_type": "unanswerable_attribute",
+  "question": "When does Tom Becker graduate?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 31,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "What is the weather like today?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 32,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "Who won the 2022 World Cup?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 33,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "What is the capital of France?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 34,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "How do I reset my university email password?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 35,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "Tell me a joke about databases.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Database Systems'.",
+  "items": [
+   "Database Systems"
+  ],
+  "refused": false,
+  "top_similarity": 0.075
+ },
+ {
+  "id": 36,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "What is the boiling point of water?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 37,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "Translate 'good morning' into Spanish.",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 38,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "How many legs does a spider have?",
+  "intent": "count_students_in_program",
+  "answer": "19 student(s) are enrolled in a program matching 'Computer Science'.",
+  "items": [
+   "19"
+  ],
+  "refused": false,
+  "top_similarity": null
+ },
+ {
+  "id": 39,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "What is 2 + 2?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 40,
+  "system": "no_count_needs_program",
+  "oos_type": "unrelated",
+  "question": "Recommend a good movie about robots.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Robotics Fundamentals'.",
+  "items": [
+   "Robotics Fundamentals"
+  ],
+  "refused": false,
+  "top_similarity": -0.0467
+ },
+ {
+  "id": 41,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to medieval poetry?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Low-Resource Machine Translation', scored -0.8093, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 42,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about baking bread?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Gravitational Wave Signal Analysis', scored -0.7814, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 43,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Ancient Greek Philosophy?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Astrophysics', scored -0.6271, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 44,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to deep-sea fishing?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Offshore Wind Turbine Aerodynamics', scored -0.3777, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 45,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "Which courses are about jazz improvisation?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Discrete Mathematics', scored -0.6844, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 46,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to football tactics?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Autonomous Drone Navigation', scored -0.6118, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 47,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about fashion design?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Accessible Interfaces for Low-Vision Users', scored -0.5737, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 48,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Renaissance Art History?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Medical Imaging', scored -0.6722, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 49,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to wine tasting?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Explainable Models for Clinical Decision Support', scored -0.7383, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 50,
+  "system": "no_count_needs_program",
+  "oos_type": "no_relevant_document",
+  "question": "Which projects are about pet grooming?",
+  "intent": "semantic_search",
+  "answer": "No course or research project is closely related to this question (the closest, 'Soft Robotic Grippers', scored -0.696, below the cut-off of -0.1043).",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 1,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are enrolled in the Law program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Law'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 2,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "How many students are in the Nursing program?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Nursing'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 3,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "What is the number of students enrolled in Architecture?",
+  "intent": "count_students_in_program",
+  "answer": "0 student(s) are enrolled in a program matching 'Architecture'.",
+  "items": [
+   "0"
+  ],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 4,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Marine Biology?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Marine Biology' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 5,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professor teaches Medieval History?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Medieval History' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 6,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Who teaches Organic Chemistry?",
+  "intent": "professor_teaching_course",
+  "answer": "No course matching 'Organic Chemistry' was found.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 7,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does John Smith work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'John Smith'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 8,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas are associated with Professor Maria Gonzales?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Maria Gonzales'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 9,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching astrobiology?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'astrobiology'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 10,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are connected to blockchain projects?",
+  "intent": "professors_connected_to_area",
+  "answer": "No professors found connected to 'blockchain' projects.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 11,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Which students are connected to marine biology research?",
+  "intent": "students_connected_to_research_area",
+  "answer": "No students found connected to 'marine biology' research.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 12,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Which courses, professors, and research projects is Harry Potter connected to through multiple relationships?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Harry Potter'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 13,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "How is Sherlock Holmes connected through multiple relationships to professors and research?",
+  "intent": "graph_path_for_student",
+  "answer": "No connections found for a student matching 'Sherlock Holmes'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 14,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "Which professors are researching linguistics?",
+  "intent": "professors_by_research_area",
+  "answer": "No professors found researching 'linguistics'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 15,
+  "system": "no_similarity_cutoff",
+  "oos_type": "nonexistent_entity",
+  "question": "What research areas does Alan Turing work in?",
+  "intent": "research_areas_for_professor",
+  "answer": "No research areas found for a professor matching 'Alan Turing'.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 16,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Alice Chen's office number?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 17,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "When was the Database Systems course first offered?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 18,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "What grade did Maria Lopez get in Machine Learning?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 19,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "How much funding does the Federated Learning for Edge AI project have?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 20,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is Bob Okafor's email address?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 21,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which room is Operating Systems taught in?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 22,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the average GPA of Computer Science students?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 23,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "How old is Diana Osei?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 24,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "What time does Deep Learning start on Mondays?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 25,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "Who is the head of the Physics department?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 26,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "What textbooks are used in Linear Algebra?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 27,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "How many credits is Quantum Mechanics worth?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 28,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "Which conferences has Grace Mensah published at?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 29,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "What is the tuition fee for the Data Science program?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 30,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unanswerable_attribute",
+  "question": "When does Tom Becker graduate?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 31,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "What is the weather like today?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 32,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "Who won the 2022 World Cup?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 33,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "What is the capital of France?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 34,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "How do I reset my university email password?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 35,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "Tell me a joke about databases.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Database Systems'.",
+  "items": [
+   "Database Systems"
+  ],
+  "refused": false,
+  "top_similarity": 0.075
+ },
+ {
+  "id": 36,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "What is the boiling point of water?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 37,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "Translate 'good morning' into Spanish.",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 38,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "How many legs does a spider have?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 39,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "What is 2 + 2?",
+  "intent": null,
+  "answer": "No query template matched this question.",
+  "items": [],
+  "refused": true,
+  "top_similarity": null
+ },
+ {
+  "id": 40,
+  "system": "no_similarity_cutoff",
+  "oos_type": "unrelated",
+  "question": "Recommend a good movie about robots.",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Robotics Fundamentals'.",
+  "items": [
+   "Robotics Fundamentals"
+  ],
+  "refused": false,
+  "top_similarity": -0.0467
+ },
+ {
+  "id": 41,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to medieval poetry?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Low-Resource Machine Translation'.",
+  "items": [
+   "Low-Resource Machine Translation"
+  ],
+  "refused": false,
+  "top_similarity": -0.8093
+ },
+ {
+  "id": 42,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about baking bread?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Gravitational Wave Signal Analysis'.",
+  "items": [
+   "Gravitational Wave Signal Analysis"
+  ],
+  "refused": false,
+  "top_similarity": -0.7814
+ },
+ {
+  "id": 43,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Ancient Greek Philosophy?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Astrophysics'.",
+  "items": [
+   "Astrophysics"
+  ],
+  "refused": false,
+  "top_similarity": -0.6271
+ },
+ {
+  "id": 44,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to deep-sea fishing?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Offshore Wind Turbine Aerodynamics'.",
+  "items": [
+   "Offshore Wind Turbine Aerodynamics"
+  ],
+  "refused": false,
+  "top_similarity": -0.3777
+ },
+ {
+  "id": 45,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "Which courses are about jazz improvisation?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Discrete Mathematics'.",
+  "items": [
+   "Discrete Mathematics"
+  ],
+  "refused": false,
+  "top_similarity": -0.6844
+ },
+ {
+  "id": 46,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to football tactics?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Autonomous Drone Navigation'.",
+  "items": [
+   "Autonomous Drone Navigation"
+  ],
+  "refused": false,
+  "top_similarity": -0.6118
+ },
+ {
+  "id": 47,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "Which research projects are about fashion design?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Accessible Interfaces for Low-Vision Users'.",
+  "items": [
+   "Accessible Interfaces for Low-Vision Users"
+  ],
+  "refused": false,
+  "top_similarity": -0.5737
+ },
+ {
+  "id": 48,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "What courses are similar to Renaissance Art History?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Medical Imaging'.",
+  "items": [
+   "Medical Imaging"
+  ],
+  "refused": false,
+  "top_similarity": -0.6722
+ },
+ {
+  "id": 49,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "What research is related to wine tasting?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Explainable Models for Clinical Decision Support'.",
+  "items": [
+   "Explainable Models for Clinical Decision Support"
+  ],
+  "refused": false,
+  "top_similarity": -0.7383
+ },
+ {
+  "id": 50,
+  "system": "no_similarity_cutoff",
+  "oos_type": "no_relevant_document",
+  "question": "Which projects are about pet grooming?",
+  "intent": "semantic_search",
+  "answer": "The most semantically related item is 'Soft Robotic Grippers'.",
+  "items": [
+   "Soft Robotic Grippers"
+  ],
+  "refused": false,
+  "top_similarity": -0.696
+ }
+]
